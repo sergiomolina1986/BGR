@@ -1,0 +1,18 @@
+level: log, messages: ================================
+level: log, messages: REQUEST:,Consultar pagos QR
+level: log, messages: STATUS:,200
+level: log, messages: TIME:,1819 ms
+level: log, messages: BODY:
+level: log, messages: {
+  "esExitoso": true,
+  "esFallido": false,
+  "clasificacionCifrado": "A",
+  "data": {
+    "alg": "AES-256-GCM",
+    "nonce": "fCYSlfJoxPs3fmkK",
+    "ciphertext": "Id4V6NksOFh9xJXFLzUV1_QIso27Oucts0zVn4QuTi36dHHPz0hkOEMSzkLGposqUQPbtvgu2dnsmnk5fH0Fxo_seMM1yH1CZEOrDISUZ9UBDOLAg_zTw2icsuCkeJvszd4MMvmols4NfBCzlOieCMXbi5RHEuxK-TGwlVWYGB41lSdojAvqv9BzU-5j6YCU4QEc7Pq3YHusqd7CqGcBW3qV4b3EH0hw5uGPmUyxQU0sgm6oxAGf9c2VURdFqvs9sTg1EDI1K9Zc2xL2niaIlFYi--C-Fq6WOnGKS8IuFA4pFTIDX3oxAFxTxFqLToClsX0UvGtAsGRmCPI1W6yCm2xjEefhbp64ZQE4AAa2dzRXEG0yjpGXXlyKvMqzi1niqW7DndPoS04oYLTLEOozZv-GRDoK",
+    "tag": "Dm_R6AAVlh2gVGNBzB-sgg"
+  }
+}
+level: log, messages: ================================
+level: log, messages: qrEncryptedResponse guardada

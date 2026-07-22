@@ -1,0 +1,16 @@
+{
+    "accept": "application/json",
+    "bgr-codigo-aplicacion": "eQpskDJyfPamhYae5XXOa6CWLirtILAOiBCCQaznNWGpb79gU9Am29XglcMIhqDxNguDkJ5oQCOnnPoz+yoZMfXFihyhPco+KEdMNblJGpyce92zIijsp497tizyldZ1eELb6CMKBgaVpfCnVS80iKoK7478CcQ300jrmmY+gFC5xQQli2MVQukxJ69EhIcPLPXnzV4XAeAnUge/I50aTJA6u8QvggZmyUAeVxDxmSUt/NhrGWNuqMlutDmONpPcALbcfutlHQIvdfYJrX93JyybSnSgoHHC2p2GrOn6ffPOkxQl/8SdBRx9Gyne/KNienZ9pCPzPCOJNVLH1ssPPQ==",
+    "bgr-codigo-encriptacion": "CRL+ht4VVPMUdbR4moa0rXIDwEI6yut+KS3IslhP4COb8KAENUFu0UiJu/XJwsgs7/6H4Zlz508fXeW/Tl8h/gvG0//i01hyUZqk/adcIUGOa07qcIvhTS+wRPol0lD3HjQlALrlPXcFYwkoOQ15qtJ1UHMnNPZ+G4oul4wYjr9a6zdtNl2KevXvVW3ydJ0nqOP6BOgHAa4UqWQRVskD4IL3Xd96cQFbPlozHVaVnhICq7lDeCkkQwZwzo99NguDbvnbISfHWlG4e/H5nK56vUX/ODshAef6O4aIeDsd0mGwghjzEQGRANUJTIReNWWNrlzYK4FMoWq27jeHYFxCjQ==",
+    "bgr-device-fingerprint": "fp-auth-crypto-bruno",
+    "bgr-id-peticion": "2385b844-dd89-41c9-b3cd-8829e0945f06",
+    "bgr-session-id": "b5cd7c71-ffa6-473d-8de8-ce3f521e1f96",
+    "content-type": "application/json",
+    "User-Agent": "PostmanRuntime/7.39.1",
+    "Cache-Control": "no-cache",
+    "Postman-Token": "cc93344a-bce0-4135-907e-578620a3c905",
+    "Host": "d154xfyuwcyls.cloudfront.net",
+    "Accept-Encoding": "gzip, deflate, br",
+    "Connection": "keep-alive",
+    "Content-Length": "1465"
+}

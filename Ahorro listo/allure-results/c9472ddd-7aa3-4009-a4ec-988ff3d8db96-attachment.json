@@ -1,0 +1,11 @@
+{
+    "Content-Length": "0",
+    "Connection": "keep-alive",
+    "Date": "Thu, 09 Jul 2026 17:53:50 GMT",
+    "WWW-Authenticate": "Bearer error=\"invalid_token\"",
+    "Server": "Kestrel",
+    "X-Cache": "Error from cloudfront",
+    "Via": "1.1 aab97f44d1fd9aa4917e5ee232773a52.cloudfront.net (CloudFront)",
+    "X-Amz-Cf-Pop": "MIA3-P5",
+    "X-Amz-Cf-Id": "6DC9yEykdNO2qp-kDKRNDhFy11AhZj9F7ezqzjOaAw8T5P6Q1Oukwg=="
+}

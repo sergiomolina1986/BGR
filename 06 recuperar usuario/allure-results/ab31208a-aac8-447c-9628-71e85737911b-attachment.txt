@@ -1,0 +1,85 @@
+const body = pm.response.json();
+
+const value =
+    body.data ||
+    body.valor ||
+    body.Value ||
+    body.Valor ||
+    {};
+
+// ==========================================
+// VARIABLES RESPONSE
+// ==========================================
+
+const operacionId =
+    value.operacionId ||
+    value.OperacionId ||
+    '';
+
+const operacionDetalleId =
+    value.operacionDetalleId ||
+    value.OperacionDetalleId ||
+    '';
+
+// ==========================================
+// GUARDAR VARIABLES
+// ==========================================
+
+pm.environment.set(
+    'flujoGuardarDatosUsuarioRespuestaOperacionId',
+    operacionId
+);
+
+pm.environment.set(
+    'flujoGuardarDatosUsuarioRespuestaOperacionDetalleId',
+    operacionDetalleId
+);
+
+pm.environment.set(
+    'flujoGuardarDatosUsuarioFactorId',
+    String(
+        value.factorId ||
+        value.FactorId ||
+        ''
+    )
+);
+
+// ==========================================
+// LOGS
+// ==========================================
+
+console.log(
+    'Nuevo operacionId:',
+    operacionId
+);
+
+console.log(
+    'Nuevo operacionDetalleId:',
+    operacionDetalleId
+);
+
+// ==========================================
+// TESTS
+// ==========================================
+
+pm.test(
+    'guardar-datos-usuario-acceso responde 200',
+    function () {
+
+        pm.expect(
+            pm.response.code
+        ).to.equal(200);
+    }
+);
+
+pm.test(
+    'respuesta es Resultado exitoso',
+    function () {
+
+        pm.expect(body)
+            .to.be.an('object');
+
+        pm.expect(body.esExitoso)
+            .to.equal(true);
+    }
+);

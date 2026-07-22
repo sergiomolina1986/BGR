@@ -1,0 +1,8 @@
+{
+"operacionId":"b0604818-f34a-4bc9-96c8-5876376cf467",
+"operacionDetalleId":"0ca7b6d5-c8eb-417f-a9eb-a352677d3900",
+"monto":1,
+"descripcion":"Forward",
+"numeroCuentaOrdenante":"tC2uYrS0YL4e26HWNAOG+hnFLP+NdKNrZxQR3Me66jB2DHRxilg2SrQ6Ygd/4QxDrpLWC+kMx8PbSGhe/SEkJVE4UfrHIIb3gombEL5dfFUrME1T68aQ+TAhUXcqtwakhGkFPXzd7gKOq9Ed11uZM5Sb0O1zUrjrPlVQlRTn6Eh6RCE3rHoyIYloVF9C6kG0bta0t5y9M5ohI+AWamTLzRg0mvf3U9d1nKqEZlS4k+pDQWC9BGvp6O5tZBpwDANtvVh02E8JiuUa5SiHVFV/YdB1mQ5/X4BAuB55i4iFQOq9vgbZPqPqXVNgUwCGFuyp7lVPk7b+9o0KubsIsRNe+g==",
+"codigoTipoCuentaOrdenante":"CA"
+}

@@ -1,0 +1,2278 @@
+{
+  "info": {
+    "_postman_id": "785b76ba-b2a7-46f0-b363-b5ca30eeeb6d",
+    "name": "Procesar transferencias sin enviar campos",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "29460625",
+    "_collection_link": "https://go.postman.co/collection/29460625-785b76ba-b2a7-46f0-b363-b5ca30eeeb6d?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "procesar-transferencia-interbancaria sin enviar Authorization",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 401\", function () {",
+              "    pm.response.to.have.status(401);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuentaOrigen\": \"8659300000\",\n\t\"codigoTipoCuentaOrigen\": \"CC\",\n\t\"numeroCuentaDestino\": \"2204093533\",\n\t\"codigoTipoCuentaDestino\": \"CA\",\n\t\"codigoTipoIdentificacionBeneficiario\": \"01\",\n\t\"identificacionBeneficiario\": \"1756964779\",\n\t\"nombreBeneficiario\": \"Pruebas QA\",\n\t\"codigoBancoDestino\": \"1600022\",\n\t\"nombreBancoDestino\": \"BANCO PICHINCHA\",\n\t\"forzarEnvioSpi\": true,\n\t\"conceptoTransferencia\": null,\n\t\"valorTransaccion\": 1,\n\t\"esPagoQr\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "procesar-transferencia-interbancaria enviar vacio Authorization",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 401\", function () {",
+              "    pm.response.to.have.status(401);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuentaOrigen\": \"8659300000\",\n\t\"codigoTipoCuentaOrigen\": \"CC\",\n\t\"numeroCuentaDestino\": \"2204093533\",\n\t\"codigoTipoCuentaDestino\": \"CA\",\n\t\"codigoTipoIdentificacionBeneficiario\": \"01\",\n\t\"identificacionBeneficiario\": \"1756964779\",\n\t\"nombreBeneficiario\": \"Pruebas QA\",\n\t\"codigoBancoDestino\": \"1600022\",\n\t\"nombreBancoDestino\": \"BANCO PICHINCHA\",\n\t\"forzarEnvioSpi\": true,\n\t\"conceptoTransferencia\": null,\n\t\"valorTransaccion\": 1,\n\t\"esPagoQr\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "procesar-transferencia-interbancaria enviar erroneo Authorization",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 401\", function () {",
+              "    pm.response.to.have.status(401);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLog2inAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuentaOrigen\": \"8659300000\",\n\t\"codigoTipoCuentaOrigen\": \"CC\",\n\t\"numeroCuentaDestino\": \"2204093533\",\n\t\"codigoTipoCuentaDestino\": \"CA\",\n\t\"codigoTipoIdentificacionBeneficiario\": \"01\",\n\t\"identificacionBeneficiario\": \"1756964779\",\n\t\"nombreBeneficiario\": \"Pruebas QA\",\n\t\"codigoBancoDestino\": \"1600022\",\n\t\"nombreBancoDestino\": \"BANCO PICHINCHA\",\n\t\"forzarEnvioSpi\": true,\n\t\"conceptoTransferencia\": null,\n\t\"valorTransaccion\": 1,\n\t\"esPagoQr\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "procesar-transferencia-interbancaria no enviar BGR-DEVICE-FINGERPRINT",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 401\", function () {",
+              "    pm.response.to.have.status(401);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuentaOrigen\": \"8659300000\",\n\t\"codigoTipoCuentaOrigen\": \"CC\",\n\t\"numeroCuentaDestino\": \"2204093533\",\n\t\"codigoTipoCuentaDestino\": \"CA\",\n\t\"codigoTipoIdentificacionBeneficiario\": \"01\",\n\t\"identificacionBeneficiario\": \"1756964779\",\n\t\"nombreBeneficiario\": \"Pruebas QA\",\n\t\"codigoBancoDestino\": \"1600022\",\n\t\"nombreBancoDestino\": \"BANCO PICHINCHA\",\n\t\"forzarEnvioSpi\": true,\n\t\"conceptoTransferencia\": null,\n\t\"valorTransaccion\": 1,\n\t\"esPagoQr\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "procesar-transferencia-interbancaria no enviar BGR-SESSION-ID",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuentaOrigen\": \"8659300000\",\n\t\"codigoTipoCuentaOrigen\": \"CC\",\n\t\"numeroCuentaDestino\": \"2204093533\",\n\t\"codigoTipoCuentaDestino\": \"CA\",\n\t\"codigoTipoIdentificacionBeneficiario\": \"01\",\n\t\"identificacionBeneficiario\": \"1756964779\",\n\t\"nombreBeneficiario\": \"Pruebas QA\",\n\t\"codigoBancoDestino\": \"1600022\",\n\t\"nombreBancoDestino\": \"BANCO PICHINCHA\",\n\t\"forzarEnvioSpi\": true,\n\t\"conceptoTransferencia\": null,\n\t\"valorTransaccion\": 1,\n\t\"esPagoQr\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "procesar-transferencia-interbancaria no enviar BGR-ID-PETICION",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuentaOrigen\": \"8659300000\",\n\t\"codigoTipoCuentaOrigen\": \"CC\",\n\t\"numeroCuentaDestino\": \"2204093533\",\n\t\"codigoTipoCuentaDestino\": \"CA\",\n\t\"codigoTipoIdentificacionBeneficiario\": \"01\",\n\t\"identificacionBeneficiario\": \"1756964779\",\n\t\"nombreBeneficiario\": \"Pruebas QA\",\n\t\"codigoBancoDestino\": \"1600022\",\n\t\"nombreBancoDestino\": \"BANCO PICHINCHA\",\n\t\"forzarEnvioSpi\": true,\n\t\"conceptoTransferencia\": null,\n\t\"valorTransaccion\": 1,\n\t\"esPagoQr\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "procesar-transferencia-interbancaria no enviar BGR-CODIGO-APLICACION",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuentaOrigen\": \"8659300000\",\n\t\"codigoTipoCuentaOrigen\": \"CC\",\n\t\"numeroCuentaDestino\": \"2204093533\",\n\t\"codigoTipoCuentaDestino\": \"CA\",\n\t\"codigoTipoIdentificacionBeneficiario\": \"01\",\n\t\"identificacionBeneficiario\": \"1756964779\",\n\t\"nombreBeneficiario\": \"Pruebas QA\",\n\t\"codigoBancoDestino\": \"1600022\",\n\t\"nombreBancoDestino\": \"BANCO PICHINCHA\",\n\t\"forzarEnvioSpi\": true,\n\t\"conceptoTransferencia\": null,\n\t\"valorTransaccion\": 1,\n\t\"esPagoQr\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "procesar-transferencia-interbancaria no enviar numeroCuentaOrigen",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\n\t\"codigoTipoCuentaOrigen\": \"CC\",\n\t\"numeroCuentaDestino\": \"2204093533\",\n\t\"codigoTipoCuentaDestino\": \"CA\",\n\t\"codigoTipoIdentificacionBeneficiario\": \"01\",\n\t\"identificacionBeneficiario\": \"1756964779\",\n\t\"nombreBeneficiario\": \"Pruebas QA\",\n\t\"codigoBancoDestino\": \"1600022\",\n\t\"nombreBancoDestino\": \"BANCO PICHINCHA\",\n\t\"forzarEnvioSpi\": true,\n\t\"conceptoTransferencia\": null,\n\t\"valorTransaccion\": 1,\n\t\"esPagoQr\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "procesar-transferencia-interbancaria no enviar codigoTipoCuentaOrigen",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuentaOrigen\": \"8659300000\",\n\t\n\t\"numeroCuentaDestino\": \"2204093533\",\n\t\"codigoTipoCuentaDestino\": \"CA\",\n\t\"codigoTipoIdentificacionBeneficiario\": \"01\",\n\t\"identificacionBeneficiario\": \"1756964779\",\n\t\"nombreBeneficiario\": \"Pruebas QA\",\n\t\"codigoBancoDestino\": \"1600022\",\n\t\"nombreBancoDestino\": \"BANCO PICHINCHA\",\n\t\"forzarEnvioSpi\": true,\n\t\"conceptoTransferencia\": null,\n\t\"valorTransaccion\": 1,\n\t\"esPagoQr\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "procesar-transferencia-interbancaria no enviar numeroCuentaDestino",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuentaOrigen\": \"8659300000\",\n\t\"codigoTipoCuentaOrigen\": \"CC\",\n\t\n\t\"codigoTipoCuentaDestino\": \"CA\",\n\t\"codigoTipoIdentificacionBeneficiario\": \"01\",\n\t\"identificacionBeneficiario\": \"1756964779\",\n\t\"nombreBeneficiario\": \"Pruebas QA\",\n\t\"codigoBancoDestino\": \"1600022\",\n\t\"nombreBancoDestino\": \"BANCO PICHINCHA\",\n\t\"forzarEnvioSpi\": true,\n\t\"conceptoTransferencia\": null,\n\t\"valorTransaccion\": 1,\n\t\"esPagoQr\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "procesar-transferencia-interbancaria no enviar codigoTipoCuentaDestino",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuentaOrigen\": \"8659300000\",\n\t\"codigoTipoCuentaOrigen\": \"CC\",\n\t\"numeroCuentaDestino\": \"2204093533\",\n\t\n\t\"codigoTipoIdentificacionBeneficiario\": \"01\",\n\t\"identificacionBeneficiario\": \"1756964779\",\n\t\"nombreBeneficiario\": \"Pruebas QA\",\n\t\"codigoBancoDestino\": \"1600022\",\n\t\"nombreBancoDestino\": \"BANCO PICHINCHA\",\n\t\"forzarEnvioSpi\": true,\n\t\"conceptoTransferencia\": null,\n\t\"valorTransaccion\": 1,\n\t\"esPagoQr\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "procesar-transferencia-interbancaria no enviar codigoTipoIdentificacionBeneficiario",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuentaOrigen\": \"8659300000\",\n\t\"codigoTipoCuentaOrigen\": \"CC\",\n\t\"numeroCuentaDestino\": \"2204093533\",\n\t\"codigoTipoCuentaDestino\": \"CA\",\n\t\n\t\"identificacionBeneficiario\": \"1756964779\",\n\t\"nombreBeneficiario\": \"Pruebas QA\",\n\t\"codigoBancoDestino\": \"1600022\",\n\t\"nombreBancoDestino\": \"BANCO PICHINCHA\",\n\t\"forzarEnvioSpi\": true,\n\t\"conceptoTransferencia\": null,\n\t\"valorTransaccion\": 1,\n\t\"esPagoQr\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "procesar-transferencia-interbancaria no enviar identificacionBeneficiario",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuentaOrigen\": \"8659300000\",\n\t\"codigoTipoCuentaOrigen\": \"CC\",\n\t\"numeroCuentaDestino\": \"2204093533\",\n\t\"codigoTipoCuentaDestino\": \"CA\",\n\t\"codigoTipoIdentificacionBeneficiario\": \"01\",\n\t\n\t\"nombreBeneficiario\": \"Pruebas QA\",\n\t\"codigoBancoDestino\": \"1600022\",\n\t\"nombreBancoDestino\": \"BANCO PICHINCHA\",\n\t\"forzarEnvioSpi\": true,\n\t\"conceptoTransferencia\": null,\n\t\"valorTransaccion\": 1,\n\t\"esPagoQr\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "procesar-transferencia-interbancaria no enviar nombreBeneficiario",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuentaOrigen\": \"8659300000\",\n\t\"codigoTipoCuentaOrigen\": \"CC\",\n\t\"numeroCuentaDestino\": \"2204093533\",\n\t\"codigoTipoCuentaDestino\": \"CA\",\n\t\"codigoTipoIdentificacionBeneficiario\": \"01\",\n\t\"identificacionBeneficiario\": \"1756964779\",\n\t\n\t\"codigoBancoDestino\": \"1600022\",\n\t\"nombreBancoDestino\": \"BANCO PICHINCHA\",\n\t\"forzarEnvioSpi\": true,\n\t\"conceptoTransferencia\": null,\n\t\"valorTransaccion\": 1,\n\t\"esPagoQr\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "procesar-transferencia-interbancaria no enviar codigoBancoDestino",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuentaOrigen\": \"8659300000\",\n\t\"codigoTipoCuentaOrigen\": \"CC\",\n\t\"numeroCuentaDestino\": \"2204093533\",\n\t\"codigoTipoCuentaDestino\": \"CA\",\n\t\"codigoTipoIdentificacionBeneficiario\": \"01\",\n\t\"identificacionBeneficiario\": \"1756964779\",\n\t\"nombreBeneficiario\": \"Pruebas QA\",\n\t\n\t\"nombreBancoDestino\": \"BANCO PICHINCHA\",\n\t\"forzarEnvioSpi\": true,\n\t\"conceptoTransferencia\": null,\n\t\"valorTransaccion\": 1,\n\t\"esPagoQr\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "procesar-transferencia-interbancaria no enviar nombreBancoDestino",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuentaOrigen\": \"8659300000\",\n\t\"codigoTipoCuentaOrigen\": \"CC\",\n\t\"numeroCuentaDestino\": \"2204093533\",\n\t\"codigoTipoCuentaDestino\": \"CA\",\n\t\"codigoTipoIdentificacionBeneficiario\": \"01\",\n\t\"identificacionBeneficiario\": \"1756964779\",\n\t\"nombreBeneficiario\": \"Pruebas QA\",\n\t\"codigoBancoDestino\": \"1600022\",\n\t\n\t\"forzarEnvioSpi\": true,\n\t\"conceptoTransferencia\": null,\n\t\"valorTransaccion\": 1,\n\t\"esPagoQr\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "procesar-transferencia-interbancaria no enviar forzarEnvioSpi",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuentaOrigen\": \"8659300000\",\n\t\"codigoTipoCuentaOrigen\": \"CC\",\n\t\"numeroCuentaDestino\": \"2204093533\",\n\t\"codigoTipoCuentaDestino\": \"CA\",\n\t\"codigoTipoIdentificacionBeneficiario\": \"01\",\n\t\"identificacionBeneficiario\": \"1756964779\",\n\t\"nombreBeneficiario\": \"Pruebas QA\",\n\t\"codigoBancoDestino\": \"1600022\",\n\t\"nombreBancoDestino\": \"BANCO PICHINCHA\",\n\t\n\t\"conceptoTransferencia\": null,\n\t\"valorTransaccion\": 1,\n\t\"esPagoQr\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "procesar-transferencia-interbancaria no enviar valorTransaccion",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuentaOrigen\": \"8659300000\",\n\t\"codigoTipoCuentaOrigen\": \"CC\",\n\t\"numeroCuentaDestino\": \"2204093533\",\n\t\"codigoTipoCuentaDestino\": \"CA\",\n\t\"codigoTipoIdentificacionBeneficiario\": \"01\",\n\t\"identificacionBeneficiario\": \"1756964779\",\n\t\"nombreBeneficiario\": \"Pruebas QA\",\n\t\"codigoBancoDestino\": \"1600022\",\n\t\"nombreBancoDestino\": \"BANCO PICHINCHA\",\n\t\"forzarEnvioSpi\": true,\n\t\"conceptoTransferencia\": null,\n\t\n\t\"esPagoQr\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "procesar-transferencia-interbancaria no enviar esPagoQr",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuentaOrigen\": \"8659300000\",\n\t\"codigoTipoCuentaOrigen\": \"CC\",\n\t\"numeroCuentaDestino\": \"2204093533\",\n\t\"codigoTipoCuentaDestino\": \"CA\",\n\t\"codigoTipoIdentificacionBeneficiario\": \"01\",\n\t\"identificacionBeneficiario\": \"1756964779\",\n\t\"nombreBeneficiario\": \"Pruebas QA\",\n\t\"codigoBancoDestino\": \"1600022\",\n\t\"nombreBancoDestino\": \"BANCO PICHINCHA\",\n\t\"forzarEnvioSpi\": true,\n\t\"conceptoTransferencia\": null,\n\t\"valorTransaccion\": 1,\n\t\"esPagoQr\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "procesar-transferencia-interbancaria tipo XML",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 415\", function () {",
+              "    pm.response.to.have.status(415);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuenta\": \"{{numeroCuentaPruebaCifrada}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "procesar-transferencia-interbancaria tipo javascritpt",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 415\", function () {",
+              "    pm.response.to.have.status(415);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuenta\": \"{{numeroCuentaPruebaCifrada}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "javascript"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "procesar-transferencia-interbancaria tipo HTML",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 415\", function () {",
+              "    pm.response.to.have.status(415);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuenta\": \"{{numeroCuentaPruebaCifrada}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "html"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "procesar-transferencia-interbancaria tipo text",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 415\", function () {",
+              "    pm.response.to.have.status(415);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuenta\": \"{{numeroCuentaPruebaCifrada}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "text"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interbancaria",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interbancaria"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"esExitoso":true,"esFallido":false,"clasificacionCifrado":"C","data":[31,61,91,121,181,365,541]}

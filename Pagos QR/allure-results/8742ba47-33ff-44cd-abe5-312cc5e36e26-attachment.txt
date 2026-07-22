@@ -1,0 +1,8 @@
+{
+"operacionId":"b24aec9e-9f4b-4986-8591-f674d9cc5617",
+"operacionDetalleId":"fd7f1c86-c27f-48ac-9ac5-40031dec6d46",
+"monto":1,
+"descripcion":"Central",
+"numeroCuentaOrdenante":"tC2uYrS0YL4e26HWNAOG+hnFLP+NdKNrZxQR3Me66jB2DHRxilg2SrQ6Ygd/4QxDrpLWC+kMx8PbSGhe/SEkJVE4UfrHIIb3gombEL5dfFUrME1T68aQ+TAhUXcqtwakhGkFPXzd7gKOq9Ed11uZM5Sb0O1zUrjrPlVQlRTn6Eh6RCE3rHoyIYloVF9C6kG0bta0t5y9M5ohI+AWamTLzRg0mvf3U9d1nKqEZlS4k+pDQWC9BGvp6O5tZBpwDANtvVh02E8JiuUa5SiHVFV/YdB1mQ5/X4BAuB55i4iFQOq9vgbZPqPqXVNgUwCGFuyp7lVPk7b+9o0KubsIsRNe+g==",
+"codigoTipoCuentaOrdenante":"54454fdsds"
+}

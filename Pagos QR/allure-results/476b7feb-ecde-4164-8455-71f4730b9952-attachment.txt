@@ -1,0 +1,1 @@
+{"esExitoso":false,"codigo":"TRC-API-VAL-16002","mensaje":"la cuenta no esta activada para transferencias.","reintentoPermitido":true}

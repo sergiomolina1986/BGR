@@ -1,0 +1,1 @@
+level: log, messages: Comisión de certificado bancario consultada correctamente:,[object Object]

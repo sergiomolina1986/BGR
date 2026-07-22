@@ -1,0 +1,1 @@
+{"esExitoso":true,"esFallido":false,"clasificacionCifrado":"C","data":{"numeroInversionGenerado":"8549290610"}}

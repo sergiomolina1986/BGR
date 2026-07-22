@@ -1,0 +1,1 @@
+{"esExitoso":false,"codigo":"AUTH-API-CRY-01010","mensaje":"La llave criptográfica enviada no es válida.","reintentoPermitido":false}

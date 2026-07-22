@@ -1,0 +1,1179 @@
+{
+  "info": {
+    "_postman_id": "db1b18f5-7c00-4915-9a02-3c3b50e6e5cc",
+    "name": "Sin enviar campos validar factor de seguridad",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "29460625"
+  },
+  "item": [
+    {
+      "name": "05-validar-factor-seguridad sin enviar BGR-DEVICE-FINGERPRINT",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"identificacion\": \"{{flujoGuardarDatosUsuarioIdentificacionCifrada}}\",\n  \"codigoOtp\": \"0000\",\n  \"factorId\": 1,\n  \"operacionId\": \"{{flujoRecuperacionOperacionId}}\",\n  \"operacionDetalleId\": \"{{flujoRecuperacionOperacionDetalleId}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{authBaseUrl}}/api/v1/usuario/validacion-factor-seguridad",
+          "host": [
+            "{{authBaseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "usuario",
+            "validacion-factor-seguridad"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "05-validar-factor-seguridad sin enviar BGR-SESSION-ID",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"identificacion\": \"{{flujoGuardarDatosUsuarioIdentificacionCifrada}}\",\n  \"codigoOtp\": \"0000\",\n  \"factorId\": 1,\n  \"operacionId\": \"{{flujoRecuperacionOperacionId}}\",\n  \"operacionDetalleId\": \"{{flujoRecuperacionOperacionDetalleId}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{authBaseUrl}}/api/v1/usuario/validacion-factor-seguridad",
+          "host": [
+            "{{authBaseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "usuario",
+            "validacion-factor-seguridad"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "05-validar-factor-seguridad sin enviar BGR-ID-PETICION",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"identificacion\": \"{{flujoGuardarDatosUsuarioIdentificacionCifrada}}\",\n  \"codigoOtp\": \"0000\",\n  \"factorId\": 1,\n  \"operacionId\": \"{{flujoRecuperacionOperacionId}}\",\n  \"operacionDetalleId\": \"{{flujoRecuperacionOperacionDetalleId}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{authBaseUrl}}/api/v1/usuario/validacion-factor-seguridad",
+          "host": [
+            "{{authBaseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "usuario",
+            "validacion-factor-seguridad"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "05-validar-factor-seguridad sin enviar BGR-CODIGO-APLICACION",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"identificacion\": \"{{flujoGuardarDatosUsuarioIdentificacionCifrada}}\",\n  \"codigoOtp\": \"0000\",\n  \"factorId\": 1,\n  \"operacionId\": \"{{flujoRecuperacionOperacionId}}\",\n  \"operacionDetalleId\": \"{{flujoRecuperacionOperacionDetalleId}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{authBaseUrl}}/api/v1/usuario/validacion-factor-seguridad",
+          "host": [
+            "{{authBaseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "usuario",
+            "validacion-factor-seguridad"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "05-validar-factor-seguridad sin enviar identificacion",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \n  \"codigoOtp\": \"0000\",\n  \"factorId\": 1,\n  \"operacionId\": \"{{flujoRecuperacionOperacionId}}\",\n  \"operacionDetalleId\": \"{{flujoRecuperacionOperacionDetalleId}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{authBaseUrl}}/api/v1/usuario/validacion-factor-seguridad",
+          "host": [
+            "{{authBaseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "usuario",
+            "validacion-factor-seguridad"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "05-validar-factor-seguridad sin enviar codigo OTP",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"identificacion\": \"{{flujoGuardarDatosUsuarioIdentificacionCifrada}}\",\n \n  \"factorId\": 1,\n  \"operacionId\": \"{{flujoRecuperacionOperacionId}}\",\n  \"operacionDetalleId\": \"{{flujoRecuperacionOperacionDetalleId}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{authBaseUrl}}/api/v1/usuario/validacion-factor-seguridad",
+          "host": [
+            "{{authBaseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "usuario",
+            "validacion-factor-seguridad"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "05-validar-factor-seguridad sin enviar factorId",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"identificacion\": \"{{flujoGuardarDatosUsuarioIdentificacionCifrada}}\",\n  \"codigoOtp\": \"0000\",\n  \n  \"operacionId\": \"{{flujoRecuperacionOperacionId}}\",\n  \"operacionDetalleId\": \"{{flujoRecuperacionOperacionDetalleId}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{authBaseUrl}}/api/v1/usuario/validacion-factor-seguridad",
+          "host": [
+            "{{authBaseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "usuario",
+            "validacion-factor-seguridad"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "05-validar-factor-seguridad sin enviar operacionId",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"identificacion\": \"{{flujoGuardarDatosUsuarioIdentificacionCifrada}}\",\n  \"codigoOtp\": \"0000\",\n  \"factorId\": 1,\n \n  \"operacionDetalleId\": \"{{flujoRecuperacionOperacionDetalleId}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{authBaseUrl}}/api/v1/usuario/validacion-factor-seguridad",
+          "host": [
+            "{{authBaseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "usuario",
+            "validacion-factor-seguridad"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "05-validar-factor-seguridad sin enviar operacionDetalleId",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"identificacion\": \"{{flujoGuardarDatosUsuarioIdentificacionCifrada}}\",\n  \"codigoOtp\": \"0000\",\n  \"factorId\": 1,\n  \"operacionId\": \"{{flujoRecuperacionOperacionId}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{authBaseUrl}}/api/v1/usuario/validacion-factor-seguridad",
+          "host": [
+            "{{authBaseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "usuario",
+            "validacion-factor-seguridad"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "05-validar-factor-seguridad tipo javascript",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 415\", function () {",
+              "    pm.response.to.have.status(415);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"identificacion\": \"{{flujoGuardarDatosUsuarioIdentificacionCifrada}}\",\n  \"codigoOtp\": \"0000\",\n  \"factorId\": 1,\n  \"operacionId\": \"{{flujoRecuperacionOperacionId}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "javascript"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{authBaseUrl}}/api/v1/usuario/validacion-factor-seguridad",
+          "host": [
+            "{{authBaseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "usuario",
+            "validacion-factor-seguridad"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "05-validar-factor-seguridad tipo TEXT",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 415\", function () {",
+              "    pm.response.to.have.status(415);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"identificacion\": \"{{flujoGuardarDatosUsuarioIdentificacionCifrada}}\",\n  \"codigoOtp\": \"0000\",\n  \"factorId\": 1,\n  \"operacionId\": \"{{flujoRecuperacionOperacionId}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "text"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{authBaseUrl}}/api/v1/usuario/validacion-factor-seguridad",
+          "host": [
+            "{{authBaseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "usuario",
+            "validacion-factor-seguridad"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "05-validar-factor-seguridad tipo HTML",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 415\", function () {",
+              "    pm.response.to.have.status(415);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"identificacion\": \"{{flujoGuardarDatosUsuarioIdentificacionCifrada}}\",\n  \"codigoOtp\": \"0000\",\n  \"factorId\": 1,\n  \"operacionId\": \"{{flujoRecuperacionOperacionId}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "html"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{authBaseUrl}}/api/v1/usuario/validacion-factor-seguridad",
+          "host": [
+            "{{authBaseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "usuario",
+            "validacion-factor-seguridad"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "05-validar-factor-seguridad tipo XML",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 415\", function () {",
+              "    pm.response.to.have.status(415);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"identificacion\": \"{{flujoGuardarDatosUsuarioIdentificacionCifrada}}\",\n  \"codigoOtp\": \"0000\",\n  \"factorId\": 1,\n  \"operacionId\": \"{{flujoRecuperacionOperacionId}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{authBaseUrl}}/api/v1/usuario/validacion-factor-seguridad",
+          "host": [
+            "{{authBaseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "usuario",
+            "validacion-factor-seguridad"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

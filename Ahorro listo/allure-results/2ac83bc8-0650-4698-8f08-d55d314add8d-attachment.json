@@ -1,0 +1,11 @@
+{
+    "Content-Type": "application/problem+json",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "Date": "Thu, 09 Jul 2026 17:53:51 GMT",
+    "Server": "Kestrel",
+    "X-Cache": "Error from cloudfront",
+    "Via": "1.1 aab97f44d1fd9aa4917e5ee232773a52.cloudfront.net (CloudFront)",
+    "X-Amz-Cf-Pop": "MIA3-P5",
+    "X-Amz-Cf-Id": "gweJELjgANpZHLPxWeOij0eqGt-Zzo2c4fzSXcnvFUoXbqdF8_C5OQ=="
+}

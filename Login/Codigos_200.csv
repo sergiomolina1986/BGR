@@ -1,0 +1,8 @@
+fechaClienteFinal,deviceIdFinal,deviceInfoFinal,sistemaOperativoFinal,versionSistemaOperativoFinal,versionAppFinal,modeloDispositivoFinal,Comentario
+{{fechaClienteFinal}},{{deviceIdFinal}},{{deviceInfoFinal}},{{sistemaOperativoFinal}},{{versionSistemaOperativoFinal}},{{versionAppFinal}},{{modeloDispositivoFinal}},caso completo
+{{fechaClienteFinal}},,{{deviceInfoFinal}},{{sistemaOperativoFinal}},{{versionSistemaOperativoFinal}},{{versionAppFinal}},{{modeloDispositivoFinal}},deviceId vacío
+{{fechaClienteFinal}},{{deviceIdFinal}},,{{sistemaOperativoFinal}},{{versionSistemaOperativoFinal}},{{versionAppFinal}},{{modeloDispositivoFinal}},deviceInfo vacío
+{{fechaClienteFinal}},{{deviceIdFinal}},{{deviceInfoFinal}},,{{versionSistemaOperativoFinal}},{{versionAppFinal}},{{modeloDispositivoFinal}},sistema operativo vacío
+{{fechaClienteFinal}},{{deviceIdFinal}},{{deviceInfoFinal}},{{sistemaOperativoFinal}},,{{versionAppFinal}},{{modeloDispositivoFinal}},version SO vacío
+{{fechaClienteFinal}},{{deviceIdFinal}},{{deviceInfoFinal}},{{sistemaOperativoFinal}},{{versionSistemaOperativoFinal}},,{{modeloDispositivoFinal}},version app vacío
+{{fechaClienteFinal}},{{deviceIdFinal}},{{deviceInfoFinal}},{{sistemaOperativoFinal}},{{versionSistemaOperativoFinal}},{{versionAppFinal}},,modelo dispositivo vacío

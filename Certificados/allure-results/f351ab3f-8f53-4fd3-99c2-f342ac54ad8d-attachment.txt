@@ -1,0 +1,1 @@
+{"esExitoso":true,"esFallido":false,"clasificacionCifrado":"C","data":{"numeroDocumentoOperacion":"0835592240","fechaTransaccionFormateada":"21 jul 2026"}}

@@ -1,0 +1,110 @@
+{
+  "info": {
+    "_postman_id": "f3803b50-7a38-467d-b4aa-e2a5d008b79d",
+    "name": "Transferencias internas",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "29460625",
+    "_collection_link": "https://go.postman.co/collection/29460625-f3803b50-7a38-467d-b4aa-e2a5d008b79d?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Tranferencia interna",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"numeroCuentaOrigen\": \"8659300000\",\n    \"codigoTipoCuentaOrigen\": \"CC\",\n    \"numeroCuentaDestino\": \"8666928700\",\n    \"codigoTipoCuentaDestino\": \"CA\",\n    \"codigoTipoIdentificacionBeneficiario\": \"01\",\n    \"identificacionBeneficiario\": \"0101672251\",\n    \"nombreBeneficiario\": \"HERRERA SANTANA HECTOR ASUNCION\",\n    \"conceptoTransferencia\": null,\n    \"valorTransaccion\": 0.2,\n    \"esPagoQr\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/transferencias/procesar-transferencia-interna",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "transferencias",
+            "procesar-transferencia-interna"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+let fechaISO = new Date().toISOString();
+
+pm.environment.set("fechaActual", fechaISO);
+
+console.log("Fecha generada:", fechaISO);
+
+// UUID compatible con Newman
+function uuid() {
+    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function(c) {
+        const r = Math.random() * 16 | 0;
+        const v = c === 'x' ? r : (r & 0x3 | 0x8);
+        return v.toString(16);
+    });
+}
+
+pm.request.headers.upsert({
+    key: 'bgr-id-peticion',
+    value: uuid()
+});

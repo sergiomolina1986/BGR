@@ -1,0 +1,7 @@
+{
+  "usuario": "Usuario2025",
+  "email": "hdlusrtqavs20623@bgr.com.ec",
+  "password": "Bgr2026.",
+  "alias": "carlos1",
+  "identificacion": "0914049697"
+}

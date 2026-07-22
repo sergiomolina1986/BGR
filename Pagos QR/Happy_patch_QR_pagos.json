@@ -1,0 +1,199 @@
+{
+  "info": {
+    "_postman_id": "329c9af2-bc8c-4cdf-8f0f-31ef7662495a",
+    "name": "Realizar pagos con QR",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "29460625"
+  },
+  "item": [
+    {
+      "name": "Realizar pagos QR",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "const body = pm.response.json();",
+              "",
+              "// ==========================================",
+              "// LOGS",
+              "// ==========================================",
+              "",
+              "console.log('================================');",
+              "console.log('REQUEST:', pm.info.requestName);",
+              "console.log('STATUS:', pm.response.code);",
+              "console.log('TIME:', pm.response.responseTime + ' ms');",
+              "console.log('BODY:');",
+              "console.log(JSON.stringify(body, null, 2));",
+              "console.log('================================');",
+              "",
+              "",
+              "// ==========================================",
+              "// VALIDAR TIEMPO",
+              "// ==========================================",
+              "",
+              "const tiempoMaximo = 5000;",
+              "",
+              "pm.test(",
+              "    'Tiempo de respuesta menor a 5 segundos',",
+              "    function () {",
+              "",
+              "        pm.expect(",
+              "            pm.response.responseTime",
+              "        ).to.be.below(tiempoMaximo);",
+              "    }",
+              ");",
+              "",
+              "// ==========================================",
+              "// REINTENTOS",
+              "// ==========================================",
+              "",
+              "let retryCount =",
+              "    parseInt(",
+              "        pm.environment.get('qrRetryCount') || '0'",
+              "    );",
+              "",
+              "const debeReintentar =",
+              "    pm.response.code !== 200 ||",
+              "    body.esExitoso !== true;",
+              "",
+              "if (",
+              "    debeReintentar &&",
+              "    retryCount < 3",
+              ") {",
+              "",
+              "    retryCount++;",
+              "",
+              "    pm.environment.set(",
+              "        'qrRetryCount',",
+              "        retryCount",
+              "    );",
+              "",
+              "    console.log(",
+              "        `REINTENTO ${retryCount} DE 3`",
+              "    );",
+              "",
+              "    pm.execution.setNextRequest(",
+              "        pm.info.requestName",
+              "    );",
+              "",
+              "} else {",
+              "",
+              "    pm.environment.unset(",
+              "        'qrRetryCount'",
+              "    );",
+              "}",
+              "",
+              "// ==========================================",
+              "// TESTS",
+              "// ==========================================",
+              "",
+              "pm.test(",
+              "    'Status code es 200',",
+              "    function () {",
+              "",
+              "        pm.expect(",
+              "            pm.response.code",
+              "        ).to.equal(200);",
+              "    }",
+              ");",
+              "",
+              "pm.test(",
+              "    'Respuesta exitosa',",
+              "    function () {",
+              "",
+              "        pm.expect(",
+              "            body.esExitoso",
+              "        ).to.equal(true);",
+              "    }",
+              ");"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"operacionId\":\"{{qrOperacionId}}\",\r\n\"operacionDetalleId\":\"{{qrOperacionDetalleId}}\",\r\n\"monto\":1,\r\n\"descripcion\":\"{{$randomJobDescriptor}}\",\r\n\"numeroCuentaOrdenante\":\"{{qrNumeroCuentaOrdenanteCifrada}}\",\r\n\"codigoTipoCuentaOrdenante\":\"CA\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/pagos/pagar-qr",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "pagos",
+            "pagar-qr"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

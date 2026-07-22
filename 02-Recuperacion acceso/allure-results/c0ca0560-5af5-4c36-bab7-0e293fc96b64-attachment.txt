@@ -1,0 +1,1 @@
+{"type":"https://tools.ietf.org/html/rfc9110#section-15.5.1","title":"Cabecera requerida faltante","status":400,"detail":"La petición no cumple con los requisitos de seguridad.","codigoError":"INF-MS-VAL-09001","traceId":"a82f40b8ee21f4d3cdd73e4df2734c1a","bgr_peticion_id":"377202e6-0cb1-4721-9a80-a2eff13777ad","clientTraceId":"377202e6-0cb1-4721-9a80-a2eff13777ad"}

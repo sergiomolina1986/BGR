@@ -1,0 +1,12 @@
+{
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "Date": "Wed, 13 May 2026 14:18:10 GMT",
+    "Server": "Kestrel",
+    "Set-Cookie": "__Secure-BGRDigital.RefreshCsrf=J%2FMcffojEvnRXh5i83sxJauWndK2u4ZGFnuTPLRffPY%3D; path=/api/v1/auth; secure; samesite=strict",
+    "X-Cache": "Miss from cloudfront",
+    "Via": "1.1 ae045a09c544d6454a994246a7c445b6.cloudfront.net (CloudFront)",
+    "X-Amz-Cf-Pop": "IAD61-P10",
+    "X-Amz-Cf-Id": "9dnhjEBdPO_4Zld_-8DX3xBLcF99bXjMhB0JZE13__5cm_7MsZmGBg=="
+}

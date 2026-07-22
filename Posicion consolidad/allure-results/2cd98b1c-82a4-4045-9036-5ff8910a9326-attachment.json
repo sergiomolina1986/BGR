@@ -1,0 +1,17 @@
+{
+    "accept": "application/json",
+    "bgr-codigo-aplicacion": "dsZvDjb7eua26KwfjN/q51Lox3DKmHgUJCxxvVCWc7MQF4pzUYqpiAWkF3Fyik1BSb70eLms3+JMhORkUaB99WWEFvYP7rC9uww5ZWNk1i/wZLp64ic7l5dVuodMaL3ZtYKUKdMDerwjrVh60psLQhX7gM5RhCo86CirUKDoN2LL6f18ABw0SX+LdQ9G4IxblSmQ8WwjvFJRz2RyjosAo4jleNMLrmsxdkJZXG6l7lrywiG2os3eYK3V4GXcFWJdYQCVS3nsgOkfgmK1FDJi3NWv/iMrcWuAsBub2ohQ3Hwa1rkBJ1TnasDzo5jFbvZvyBOqE3UnMarHYGvg/O+Wsg==",
+    "bgr-codigo-encriptacion": "222VeA/3pZYb9D5NbJt7TMLN4sfx+WrjKB6ujfEBycgGQRHjx2C7Lrr5i3OMlbR4JkWWQ0ZHmp6lnGtDD0X+2jw4ONHKKi+9QnfuFhK5qHnPWGzcBeDwnR9zfzC0F3qafLJWNYWtHmvW1BXaEji8PIJT",
+    "bgr-device-fingerprint": "fp-auth-crypto-bruno",
+    "bgr-id-peticion": "2ec0b7f6-f52f-44ed-a1df-c57926bd9f22",
+    "bgr-session-id": "2ec0b7f6-f52f-44ed-a1df-c57926bd9f22",
+    "content-type": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjg1NjU4Ny1lNTc2LTQ5YWItYjk4My03YjhhOWVjYzk1NTYiLCJqdGkiOiI1MWNjYzRiNC1kNDQ3LTRhOGEtOTkyOS1lNjE1NDljNTFmOWQiLCJzaWQiOiJjc19lMmY3Y2MwY2U2MGI0ZTNhOTc0ODZkMjQ2YWM0YjFlYyIsImNoYW5uZWwiOiJXRUIiLCJ0cmFjZUlkIjoiYzFiOTg2MzUtNjU2MC00NTJjLWFmMmUtMDM1MjVkNTJmMWE1IiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiVXN1YXJpbyIsImV4cCI6MTc3OTkxNTIzNiwiaXNzIjoiQkdSRGlnaXRhbC5BdXRlbnRpY2FjaW9uIiwiYXVkIjoiQkdSRGlnaXRhbC5BdXRlbnRpY2FjaW9uIn0.RM6tJjQJfqq3Ie2xFecbh0sPrKQ_aduWoss4LzLq3CY",
+    "User-Agent": "PostmanRuntime/7.39.1",
+    "Cache-Control": "no-cache",
+    "Postman-Token": "59bb0767-3825-4f73-8b6f-391c8433c100",
+    "Host": "d154xfyuwcyls.cloudfront.net",
+    "Accept-Encoding": "gzip, deflate, br",
+    "Connection": "keep-alive",
+    "Content-Length": "0"
+}

@@ -1,0 +1,15 @@
+{
+    "numeroCuentaOrigen": "8659300000",
+    "codigoTipoCuentaOrigen": "CC",
+    "numeroCuentaDestino": "8666928700fd4343",
+    "codigoTipoCuentaDestino": "CA",
+    "codigoTipoIdentificacionBeneficiario": "1",
+    "identificacionBeneficiario": "101672251",
+    "nombreBeneficiario": "HERRERA SANTANA HECTOR ASUNCION",
+    "codigoBancoDestino": "1600022",
+    "nombreBancoDestino": "BANCO PICHINCHA",
+    "forzarEnvioSpi": True,
+    "conceptoTransferencia": Pruebas,
+    "valorTransaccion": 1,
+    "esPagoQr": True
+}

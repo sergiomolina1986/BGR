@@ -1,0 +1,2082 @@
+{
+  "info": {
+    "_postman_id": "888d152d-20a1-407e-940d-f86b241515d0",
+    "name": "Procesar inversiones sin enviar campos",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "29460625",
+    "_collection_link": "https://go.postman.co/collection/29460625-888d152d-20a1-407e-940d-f86b241515d0?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "genera-inversion sin enviar Authorization",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 401\", function () {",
+              "    pm.response.to.have.status(401);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"cuentaDebito\": \"8663641400\",\n\t\"cuentaCredito\": \"8666925500\",\n\t\"fechaVencimiento\": \"2026-07-31\",\n\t\"fechaInicioInversion\": \"2026-06-30\",\n\t\"valorApertura\": 200,\n\t\"impuestoRetencion\": 0.03,\n\t\"interes\": 0.87,\n\t\"numeroPeriodos\": 31,\n\t\"tasaPlazo\": 5.25,\n\t\"aceptaTerminos\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/inversiones/genera-inversion",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "inversiones",
+            "genera-inversion"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "genera-inversion enviar vacio Authorization",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 401\", function () {",
+              "    pm.response.to.have.status(401);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"cuentaDebito\": \"8663641400\",\n\t\"cuentaCredito\": \"8666925500\",\n\t\"fechaVencimiento\": \"2026-07-31\",\n\t\"fechaInicioInversion\": \"2026-06-30\",\n\t\"valorApertura\": 200,\n\t\"impuestoRetencion\": 0.03,\n\t\"interes\": 0.87,\n\t\"numeroPeriodos\": 31,\n\t\"tasaPlazo\": 5.25,\n\t\"aceptaTerminos\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/inversiones/genera-inversion",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "inversiones",
+            "genera-inversion"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "genera-inversion enviar erroneo Authorization",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 401\", function () {",
+              "    pm.response.to.have.status(401);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLog2inAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"cuentaDebito\": \"8663641400\",\n\t\"cuentaCredito\": \"8666925500\",\n\t\"fechaVencimiento\": \"2026-07-31\",\n\t\"fechaInicioInversion\": \"2026-06-30\",\n\t\"valorApertura\": 200,\n\t\"impuestoRetencion\": 0.03,\n\t\"interes\": 0.87,\n\t\"numeroPeriodos\": 31,\n\t\"tasaPlazo\": 5.25,\n\t\"aceptaTerminos\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/inversiones/genera-inversion",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "inversiones",
+            "genera-inversion"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "genera-inversion no enviar BGR-DEVICE-FINGERPRINT",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"cuentaDebito\": \"8663641400\",\n\t\"cuentaCredito\": \"8666925500\",\n\t\"fechaVencimiento\": \"2026-07-31\",\n\t\"fechaInicioInversion\": \"2026-06-30\",\n\t\"valorApertura\": 200,\n\t\"impuestoRetencion\": 0.03,\n\t\"interes\": 0.87,\n\t\"numeroPeriodos\": 31,\n\t\"tasaPlazo\": 5.25,\n\t\"aceptaTerminos\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/inversiones/genera-inversion",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "inversiones",
+            "genera-inversion"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "genera-inversion no enviar BGR-SESSION-ID",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"cuentaDebito\": \"8663641400\",\n\t\"cuentaCredito\": \"8666925500\",\n\t\"fechaVencimiento\": \"2026-07-31\",\n\t\"fechaInicioInversion\": \"2026-06-30\",\n\t\"valorApertura\": 200,\n\t\"impuestoRetencion\": 0.03,\n\t\"interes\": 0.87,\n\t\"numeroPeriodos\": 31,\n\t\"tasaPlazo\": 5.25,\n\t\"aceptaTerminos\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/inversiones/genera-inversion",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "inversiones",
+            "genera-inversion"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "genera-inversion no enviar BGR-ID-PETICION",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"cuentaDebito\": \"8663641400\",\n\t\"cuentaCredito\": \"8666925500\",\n\t\"fechaVencimiento\": \"2026-07-31\",\n\t\"fechaInicioInversion\": \"2026-06-30\",\n\t\"valorApertura\": 200,\n\t\"impuestoRetencion\": 0.03,\n\t\"interes\": 0.87,\n\t\"numeroPeriodos\": 31,\n\t\"tasaPlazo\": 5.25,\n\t\"aceptaTerminos\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/inversiones/genera-inversion",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "inversiones",
+            "genera-inversion"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "genera-inversion no enviar BGR-CODIGO-APLICACION",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"cuentaDebito\": \"8663641400\",\n\t\"cuentaCredito\": \"8666925500\",\n\t\"fechaVencimiento\": \"2026-07-31\",\n\t\"fechaInicioInversion\": \"2026-06-30\",\n\t\"valorApertura\": 200,\n\t\"impuestoRetencion\": 0.03,\n\t\"interes\": 0.87,\n\t\"numeroPeriodos\": 31,\n\t\"tasaPlazo\": 5.25,\n\t\"aceptaTerminos\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/inversiones/genera-inversion",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "inversiones",
+            "genera-inversion"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "genera-inversion no enviar cuentaDebito",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\n\t\"cuentaCredito\": \"8666925500\",\n\t\"fechaVencimiento\": \"2026-07-31\",\n\t\"fechaInicioInversion\": \"2026-06-30\",\n\t\"valorApertura\": 200,\n\t\"impuestoRetencion\": 0.03,\n\t\"interes\": 0.87,\n\t\"numeroPeriodos\": 31,\n\t\"tasaPlazo\": 5.25,\n\t\"aceptaTerminos\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/inversiones/genera-inversion",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "inversiones",
+            "genera-inversion"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "genera-inversion no enviar cuenta credito",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"cuentaDebito\": \"8663641400\",\n\t\n\t\"fechaVencimiento\": \"2026-07-31\",\n\t\"fechaInicioInversion\": \"2026-06-30\",\n\t\"valorApertura\": 200,\n\t\"impuestoRetencion\": 0.03,\n\t\"interes\": 0.87,\n\t\"numeroPeriodos\": 31,\n\t\"tasaPlazo\": 5.25,\n\t\"aceptaTerminos\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/inversiones/genera-inversion",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "inversiones",
+            "genera-inversion"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "genera-inversion no enviar fecha Vencimiento",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"cuentaDebito\": \"8663641400\",\n\t\"cuentaCredito\": \"8666925500\",\n\t\n\t\"fechaInicioInversion\": \"2026-06-30\",\n\t\"valorApertura\": 200,\n\t\"impuestoRetencion\": 0.03,\n\t\"interes\": 0.87,\n\t\"numeroPeriodos\": 31,\n\t\"tasaPlazo\": 5.25,\n\t\"aceptaTerminos\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/inversiones/genera-inversion",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "inversiones",
+            "genera-inversion"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "genera-inversion no enviar fecha inicio inversion",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"cuentaDebito\": \"8663641400\",\n\t\"cuentaCredito\": \"8666925500\",\n\t\"fechaVencimiento\": \"2026-07-31\",\n\t\n\t\"valorApertura\": 200,\n\t\"impuestoRetencion\": 0.03,\n\t\"interes\": 0.87,\n\t\"numeroPeriodos\": 31,\n\t\"tasaPlazo\": 5.25,\n\t\"aceptaTerminos\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/inversiones/genera-inversion",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "inversiones",
+            "genera-inversion"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "genera-inversion no enviar valor apertura",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"cuentaDebito\": \"8663641400\",\n\t\"cuentaCredito\": \"8666925500\",\n\t\"fechaVencimiento\": \"2026-07-31\",\n\t\"fechaInicioInversion\": \"2026-06-30\",\n\t\n\t\"impuestoRetencion\": 0.03,\n\t\"interes\": 0.87,\n\t\"numeroPeriodos\": 31,\n\t\"tasaPlazo\": 5.25,\n\t\"aceptaTerminos\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/inversiones/genera-inversion",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "inversiones",
+            "genera-inversion"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "genera-inversion no enviar impuesto retencion",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"cuentaDebito\": \"8663641400\",\n\t\"cuentaCredito\": \"8666925500\",\n\t\"fechaVencimiento\": \"2026-07-31\",\n\t\"fechaInicioInversion\": \"2026-06-30\",\n\t\"valorApertura\": 200,\n\t\n\t\"interes\": 0.87,\n\t\"numeroPeriodos\": 31,\n\t\"tasaPlazo\": 5.25,\n\t\"aceptaTerminos\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/inversiones/genera-inversion",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "inversiones",
+            "genera-inversion"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "genera-inversion no enviar interes",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"cuentaDebito\": \"8663641400\",\n\t\"cuentaCredito\": \"8666925500\",\n\t\"fechaVencimiento\": \"2026-07-31\",\n\t\"fechaInicioInversion\": \"2026-06-30\",\n\t\"valorApertura\": 200,\n\t\"impuestoRetencion\": 0.03,\n\t\n\t\"numeroPeriodos\": 31,\n\t\"tasaPlazo\": 5.25,\n\t\"aceptaTerminos\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/inversiones/genera-inversion",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "inversiones",
+            "genera-inversion"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "genera-inversion no enviar numero periodos",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"cuentaDebito\": \"8663641400\",\n\t\"cuentaCredito\": \"8666925500\",\n\t\"fechaVencimiento\": \"2026-07-31\",\n\t\"fechaInicioInversion\": \"2026-06-30\",\n\t\"valorApertura\": 200,\n\t\"impuestoRetencion\": 0.03,\n\t\"interes\": 0.87,\n\t\n\t\"tasaPlazo\": 5.25,\n\t\"aceptaTerminos\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/inversiones/genera-inversion",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "inversiones",
+            "genera-inversion"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "genera-inversion no enviar taza plazo",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"cuentaDebito\": \"8663641400\",\n\t\"cuentaCredito\": \"8666925500\",\n\t\"fechaVencimiento\": \"2026-07-31\",\n\t\"fechaInicioInversion\": \"2026-06-30\",\n\t\"valorApertura\": 200,\n\t\"impuestoRetencion\": 0.03,\n\t\"interes\": 0.87,\n\t\"numeroPeriodos\": 31,\n\t\n\t\"aceptaTerminos\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/inversiones/genera-inversion",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "inversiones",
+            "genera-inversion"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "genera-inversion no enviar aceptar terminos",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"cuentaDebito\": \"8663641400\",\n\t\"cuentaCredito\": \"8666925500\",\n\t\"fechaVencimiento\": \"2026-07-31\",\n\t\"fechaInicioInversion\": \"2026-06-30\",\n\t\"valorApertura\": 200,\n\t\"impuestoRetencion\": 0.03,\n\t\"interes\": 0.87,\n\t\"numeroPeriodos\": 31,\n\t\"tasaPlazo\": 5.25\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/inversiones/genera-inversion",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "inversiones",
+            "genera-inversion"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "genera-inversion tipo XML",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 415\", function () {",
+              "    pm.response.to.have.status(415);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"cuentaDebito\": \"8663641400\",\n\t\"cuentaCredito\": \"8666925500\",\n\t\"fechaVencimiento\": \"2026-07-31\",\n\t\"fechaInicioInversion\": \"2026-06-30\",\n\t\"valorApertura\": 200,\n\t\"impuestoRetencion\": 0.03,\n\t\"interes\": 0.87,\n\t\"numeroPeriodos\": 31,\n\t\"tasaPlazo\": 5.25,\n\t\"aceptaTerminos\": true\n}",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/inversiones/genera-inversion",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "inversiones",
+            "genera-inversion"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "genera-inversion tipo javascritpt",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 415\", function () {",
+              "    pm.response.to.have.status(415);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"cuentaDebito\": \"8663641400\",\n\t\"cuentaCredito\": \"8666925500\",\n\t\"fechaVencimiento\": \"2026-07-31\",\n\t\"fechaInicioInversion\": \"2026-06-30\",\n\t\"valorApertura\": 200,\n\t\"impuestoRetencion\": 0.03,\n\t\"interes\": 0.87,\n\t\"numeroPeriodos\": 31,\n\t\"tasaPlazo\": 5.25,\n\t\"aceptaTerminos\": true\n}",
+          "options": {
+            "raw": {
+              "language": "javascript"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/inversiones/genera-inversion",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "inversiones",
+            "genera-inversion"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "genera-inversion tipo HTML",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 415\", function () {",
+              "    pm.response.to.have.status(415);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"cuentaDebito\": \"8663641400\",\n\t\"cuentaCredito\": \"8666925500\",\n\t\"fechaVencimiento\": \"2026-07-31\",\n\t\"fechaInicioInversion\": \"2026-06-30\",\n\t\"valorApertura\": 200,\n\t\"impuestoRetencion\": 0.03,\n\t\"interes\": 0.87,\n\t\"numeroPeriodos\": 31,\n\t\"tasaPlazo\": 5.25,\n\t\"aceptaTerminos\": true\n}",
+          "options": {
+            "raw": {
+              "language": "html"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/inversiones/genera-inversion",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "inversiones",
+            "genera-inversion"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "genera-inversion tipo text",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 415\", function () {",
+              "    pm.response.to.have.status(415);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"cuentaDebito\": \"8663641400\",\n\t\"cuentaCredito\": \"8666925500\",\n\t\"fechaVencimiento\": \"2026-07-31\",\n\t\"fechaInicioInversion\": \"2026-06-30\",\n\t\"valorApertura\": 200,\n\t\"impuestoRetencion\": 0.03,\n\t\"interes\": 0.87,\n\t\"numeroPeriodos\": 31,\n\t\"tasaPlazo\": 5.25,\n\t\"aceptaTerminos\": true\n}",
+          "options": {
+            "raw": {
+              "language": "text"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/inversiones/genera-inversion",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "inversiones",
+            "genera-inversion"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

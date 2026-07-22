@@ -1,0 +1,1626 @@
+{
+  "info": {
+    "_postman_id": "9ff2f300-503b-4259-a092-9f4860d8f9ad",
+    "name": "Sin enviar campos Refresh token",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "29460625",
+    "_collection_link": "https://go.postman.co/collection/29460625-9ff2f300-503b-4259-a092-9f4860d8f9ad?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Refresh sin enviar bgr-codigo-aplicacion",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {\r",
+              "    pm.response.to.have.status(400);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              "if (pm.environment.get(\"authCryptoRefreshReady\") !== \"true\") {\r",
+              "    throw new Error(\"❌ Login no inicializado correctamente\");\r",
+              "}\r",
+              "\r",
+              "const refreshToken = pm.environment.get(\"authCryptoReplayRefreshToken\");\r",
+              "const csrf = pm.environment.get(\"authCryptoRefreshCsrfToken\");\r",
+              "const kid = pm.environment.get(\"authCryptoRefreshKid\");\r",
+              "\r",
+              "if (!refreshToken || !csrf || !kid) {\r",
+              "    throw new Error(\"❌ Contexto crypto incompleto en refresh\");\r",
+              "}\r",
+              "\r",
+              "// =========================\r",
+              "// COOKIE HEADER\r",
+              "// =========================\r",
+              "\r",
+              "const cookieHeader =\r",
+              "    `__Secure-BGRDigital.RefreshToken=${refreshToken}; ` +\r",
+              "    `__Secure-BGRDigital.RefreshCsrf=${csrf}`;\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"Cookie\",\r",
+              "    value: cookieHeader\r",
+              "});\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-csrf\",\r",
+              "    value: csrf\r",
+              "});\r",
+              "\r",
+              "// =========================\r",
+              "// REQUEST ID\r",
+              "// =========================\r",
+              "\r",
+              "function uuid() {\r",
+              "    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => {\r",
+              "        const r = Math.random() * 16 | 0;\r",
+              "        const v = c === 'x' ? r : (r & 0x3 | 0x8);\r",
+              "        return v.toString(16);\r",
+              "    });\r",
+              "}\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-id-peticion\",\r",
+              "    value: uuid()\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "bgr-codigo-aplicacion",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "disabled": true
+          },
+          {
+            "key": "bgr-codigo-encriptacion",
+            "value": "{{authCryptoLoginAesWrapped}}"
+          },
+          {
+            "key": "bgr-device-fingerprint",
+            "value": "{{authCryptoFingerprint}}"
+          },
+          {
+            "key": "bgr-id-peticion",
+            "value": "{{authCryptoLastRequestId}}"
+          },
+          {
+            "key": "bgr-session-id",
+            "value": "{{authCryptoSessionId}}"
+          },
+          {
+            "key": "Cookie",
+            "value": "__Secure-BGRDigital.RefreshToken={{authCryptoReplayRefreshToken}}; __Secure-BGRDigital.RefreshCsrf={{authCryptoRefreshCsrfToken}}"
+          },
+          {
+            "key": "bgr-csrf",
+            "value": "{{authCryptoRefreshCsrfToken}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"kid\": \"{{authCryptoRefreshKid}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/authentication/api/v1/auth/refresh",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "authentication",
+            "api",
+            "v1",
+            "auth",
+            "refresh"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Refresh sin enviar bgr-codigo-encriptacion",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {\r",
+              "    pm.response.to.have.status(400);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              "if (pm.environment.get(\"authCryptoRefreshReady\") !== \"true\") {\r",
+              "    throw new Error(\"❌ Login no inicializado correctamente\");\r",
+              "}\r",
+              "\r",
+              "const refreshToken = pm.environment.get(\"authCryptoReplayRefreshToken\");\r",
+              "const csrf = pm.environment.get(\"authCryptoRefreshCsrfToken\");\r",
+              "const kid = pm.environment.get(\"authCryptoRefreshKid\");\r",
+              "\r",
+              "if (!refreshToken || !csrf || !kid) {\r",
+              "    throw new Error(\"❌ Contexto crypto incompleto en refresh\");\r",
+              "}\r",
+              "\r",
+              "// =========================\r",
+              "// COOKIE HEADER\r",
+              "// =========================\r",
+              "\r",
+              "const cookieHeader =\r",
+              "    `__Secure-BGRDigital.RefreshToken=${refreshToken}; ` +\r",
+              "    `__Secure-BGRDigital.RefreshCsrf=${csrf}`;\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"Cookie\",\r",
+              "    value: cookieHeader\r",
+              "});\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-csrf\",\r",
+              "    value: csrf\r",
+              "});\r",
+              "\r",
+              "// =========================\r",
+              "// REQUEST ID\r",
+              "// =========================\r",
+              "\r",
+              "function uuid() {\r",
+              "    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => {\r",
+              "        const r = Math.random() * 16 | 0;\r",
+              "        const v = c === 'x' ? r : (r & 0x3 | 0x8);\r",
+              "        return v.toString(16);\r",
+              "    });\r",
+              "}\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-id-peticion\",\r",
+              "    value: uuid()\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "bgr-codigo-aplicacion",
+            "value": "{{authCryptoCodigoAplicacion}}"
+          },
+          {
+            "key": "bgr-codigo-encriptacion",
+            "value": "{{authCryptoLoginAesWrapped}}",
+            "disabled": true
+          },
+          {
+            "key": "bgr-device-fingerprint",
+            "value": "{{authCryptoFingerprint}}"
+          },
+          {
+            "key": "bgr-id-peticion",
+            "value": "{{authCryptoLastRequestId}}"
+          },
+          {
+            "key": "bgr-session-id",
+            "value": "{{authCryptoSessionId}}"
+          },
+          {
+            "key": "Cookie",
+            "value": "__Secure-BGRDigital.RefreshToken={{authCryptoReplayRefreshToken}}; __Secure-BGRDigital.RefreshCsrf={{authCryptoRefreshCsrfToken}}"
+          },
+          {
+            "key": "bgr-csrf",
+            "value": "{{authCryptoRefreshCsrfToken}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"kid\": \"{{authCryptoRefreshKid}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/authentication/api/v1/auth/refresh",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "authentication",
+            "api",
+            "v1",
+            "auth",
+            "refresh"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Refresh sin enviar bgr-device-fingerprint",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {\r",
+              "    pm.response.to.have.status(400);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              "if (pm.environment.get(\"authCryptoRefreshReady\") !== \"true\") {\r",
+              "    throw new Error(\"❌ Login no inicializado correctamente\");\r",
+              "}\r",
+              "\r",
+              "const refreshToken = pm.environment.get(\"authCryptoReplayRefreshToken\");\r",
+              "const csrf = pm.environment.get(\"authCryptoRefreshCsrfToken\");\r",
+              "const kid = pm.environment.get(\"authCryptoRefreshKid\");\r",
+              "\r",
+              "if (!refreshToken || !csrf || !kid) {\r",
+              "    throw new Error(\"❌ Contexto crypto incompleto en refresh\");\r",
+              "}\r",
+              "\r",
+              "// =========================\r",
+              "// COOKIE HEADER\r",
+              "// =========================\r",
+              "\r",
+              "const cookieHeader =\r",
+              "    `__Secure-BGRDigital.RefreshToken=${refreshToken}; ` +\r",
+              "    `__Secure-BGRDigital.RefreshCsrf=${csrf}`;\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"Cookie\",\r",
+              "    value: cookieHeader\r",
+              "});\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-csrf\",\r",
+              "    value: csrf\r",
+              "});\r",
+              "\r",
+              "// =========================\r",
+              "// REQUEST ID\r",
+              "// =========================\r",
+              "\r",
+              "function uuid() {\r",
+              "    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => {\r",
+              "        const r = Math.random() * 16 | 0;\r",
+              "        const v = c === 'x' ? r : (r & 0x3 | 0x8);\r",
+              "        return v.toString(16);\r",
+              "    });\r",
+              "}\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-id-peticion\",\r",
+              "    value: uuid()\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "bgr-codigo-aplicacion",
+            "value": "{{authCryptoCodigoAplicacion}}"
+          },
+          {
+            "key": "bgr-codigo-encriptacion",
+            "value": "{{authCryptoLoginAesWrapped}}"
+          },
+          {
+            "key": "bgr-device-fingerprint",
+            "value": "{{authCryptoFingerprint}}",
+            "disabled": true
+          },
+          {
+            "key": "bgr-id-peticion",
+            "value": "{{authCryptoLastRequestId}}"
+          },
+          {
+            "key": "bgr-session-id",
+            "value": "{{authCryptoSessionId}}"
+          },
+          {
+            "key": "Cookie",
+            "value": "__Secure-BGRDigital.RefreshToken={{authCryptoReplayRefreshToken}}; __Secure-BGRDigital.RefreshCsrf={{authCryptoRefreshCsrfToken}}"
+          },
+          {
+            "key": "bgr-csrf",
+            "value": "{{authCryptoRefreshCsrfToken}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"kid\": \"{{authCryptoRefreshKid}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/authentication/api/v1/auth/refresh",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "authentication",
+            "api",
+            "v1",
+            "auth",
+            "refresh"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Refresh sin enviar bgr-id-peticion",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {\r",
+              "    pm.response.to.have.status(400);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              "if (pm.environment.get(\"authCryptoRefreshReady\") !== \"true\") {\r",
+              "    throw new Error(\"❌ Login no inicializado correctamente\");\r",
+              "}\r",
+              "\r",
+              "const refreshToken = pm.environment.get(\"authCryptoReplayRefreshToken\");\r",
+              "const csrf = pm.environment.get(\"authCryptoRefreshCsrfToken\");\r",
+              "const kid = pm.environment.get(\"authCryptoRefreshKid\");\r",
+              "\r",
+              "if (!refreshToken || !csrf || !kid) {\r",
+              "    throw new Error(\"❌ Contexto crypto incompleto en refresh\");\r",
+              "}\r",
+              "\r",
+              "// =========================\r",
+              "// COOKIE HEADER\r",
+              "// =========================\r",
+              "\r",
+              "const cookieHeader =\r",
+              "    `__Secure-BGRDigital.RefreshToken=${refreshToken}; ` +\r",
+              "    `__Secure-BGRDigital.RefreshCsrf=${csrf}`;\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"Cookie\",\r",
+              "    value: cookieHeader\r",
+              "});\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-csrf\",\r",
+              "    value: csrf\r",
+              "});\r",
+              "\r",
+              "// =========================\r",
+              "// REQUEST ID\r",
+              "// =========================\r",
+              "\r",
+              "function uuid() {\r",
+              "    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => {\r",
+              "        const r = Math.random() * 16 | 0;\r",
+              "        const v = c === 'x' ? r : (r & 0x3 | 0x8);\r",
+              "        return v.toString(16);\r",
+              "    });\r",
+              "}\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-id-peticion\",\r",
+              "    value: uuid()\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "bgr-codigo-aplicacion",
+            "value": "{{authCryptoCodigoAplicacion}}"
+          },
+          {
+            "key": "bgr-codigo-encriptacion",
+            "value": "{{authCryptoLoginAesWrapped}}"
+          },
+          {
+            "key": "bgr-device-fingerprint",
+            "value": "{{authCryptoFingerprint}}"
+          },
+          {
+            "key": "bgr-id-peticion",
+            "value": "{{authCryptoLastRequestId}}",
+            "disabled": true
+          },
+          {
+            "key": "bgr-session-id",
+            "value": "{{authCryptoSessionId}}"
+          },
+          {
+            "key": "Cookie",
+            "value": "__Secure-BGRDigital.RefreshToken={{authCryptoReplayRefreshToken}}; __Secure-BGRDigital.RefreshCsrf={{authCryptoRefreshCsrfToken}}"
+          },
+          {
+            "key": "bgr-csrf",
+            "value": "{{authCryptoRefreshCsrfToken}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"kid\": \"{{authCryptoRefreshKid}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/authentication/api/v1/auth/refresh",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "authentication",
+            "api",
+            "v1",
+            "auth",
+            "refresh"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Refresh sin enviar bgr-session-id",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {\r",
+              "    pm.response.to.have.status(400);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              "if (pm.environment.get(\"authCryptoRefreshReady\") !== \"true\") {\r",
+              "    throw new Error(\"❌ Login no inicializado correctamente\");\r",
+              "}\r",
+              "\r",
+              "const refreshToken = pm.environment.get(\"authCryptoReplayRefreshToken\");\r",
+              "const csrf = pm.environment.get(\"authCryptoRefreshCsrfToken\");\r",
+              "const kid = pm.environment.get(\"authCryptoRefreshKid\");\r",
+              "\r",
+              "if (!refreshToken || !csrf || !kid) {\r",
+              "    throw new Error(\"❌ Contexto crypto incompleto en refresh\");\r",
+              "}\r",
+              "\r",
+              "// =========================\r",
+              "// COOKIE HEADER\r",
+              "// =========================\r",
+              "\r",
+              "const cookieHeader =\r",
+              "    `__Secure-BGRDigital.RefreshToken=${refreshToken}; ` +\r",
+              "    `__Secure-BGRDigital.RefreshCsrf=${csrf}`;\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"Cookie\",\r",
+              "    value: cookieHeader\r",
+              "});\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-csrf\",\r",
+              "    value: csrf\r",
+              "});\r",
+              "\r",
+              "// =========================\r",
+              "// REQUEST ID\r",
+              "// =========================\r",
+              "\r",
+              "function uuid() {\r",
+              "    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => {\r",
+              "        const r = Math.random() * 16 | 0;\r",
+              "        const v = c === 'x' ? r : (r & 0x3 | 0x8);\r",
+              "        return v.toString(16);\r",
+              "    });\r",
+              "}\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-id-peticion\",\r",
+              "    value: uuid()\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "bgr-codigo-aplicacion",
+            "value": "{{authCryptoCodigoAplicacion}}"
+          },
+          {
+            "key": "bgr-codigo-encriptacion",
+            "value": "{{authCryptoLoginAesWrapped}}"
+          },
+          {
+            "key": "bgr-device-fingerprint",
+            "value": "{{authCryptoFingerprint}}"
+          },
+          {
+            "key": "bgr-id-peticion",
+            "value": "{{authCryptoLastRequestId}}"
+          },
+          {
+            "key": "bgr-session-id",
+            "value": "{{authCryptoSessionId}}",
+            "disabled": true
+          },
+          {
+            "key": "Cookie",
+            "value": "__Secure-BGRDigital.RefreshToken={{authCryptoReplayRefreshToken}}; __Secure-BGRDigital.RefreshCsrf={{authCryptoRefreshCsrfToken}}"
+          },
+          {
+            "key": "bgr-csrf",
+            "value": "{{authCryptoRefreshCsrfToken}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"kid\": \"{{authCryptoRefreshKid}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/authentication/api/v1/auth/refresh",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "authentication",
+            "api",
+            "v1",
+            "auth",
+            "refresh"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Refresh sin enviar Cookie",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {\r",
+              "    pm.response.to.have.status(400);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              "if (pm.environment.get(\"authCryptoRefreshReady\") !== \"true\") {\r",
+              "    throw new Error(\"❌ Login no inicializado correctamente\");\r",
+              "}\r",
+              "\r",
+              "const refreshToken = pm.environment.get(\"authCryptoReplayRefreshToken\");\r",
+              "const csrf = pm.environment.get(\"authCryptoRefreshCsrfToken\");\r",
+              "const kid = pm.environment.get(\"authCryptoRefreshKid\");\r",
+              "\r",
+              "if (!refreshToken || !csrf || !kid) {\r",
+              "    throw new Error(\"❌ Contexto crypto incompleto en refresh\");\r",
+              "}\r",
+              "\r",
+              "// =========================\r",
+              "// COOKIE HEADER\r",
+              "// =========================\r",
+              "\r",
+              "const cookieHeader =\r",
+              "    `__Secure-BGRDigital.RefreshToken=${refreshToken}; ` +\r",
+              "    `__Secure-BGRDigital.RefreshCsrf=${csrf}`;\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"Cookie\",\r",
+              "    value: cookieHeader\r",
+              "});\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-csrf\",\r",
+              "    value: csrf\r",
+              "});\r",
+              "\r",
+              "// =========================\r",
+              "// REQUEST ID\r",
+              "// =========================\r",
+              "\r",
+              "function uuid() {\r",
+              "    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => {\r",
+              "        const r = Math.random() * 16 | 0;\r",
+              "        const v = c === 'x' ? r : (r & 0x3 | 0x8);\r",
+              "        return v.toString(16);\r",
+              "    });\r",
+              "}\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-id-peticion\",\r",
+              "    value: uuid()\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "bgr-codigo-aplicacion",
+            "value": "{{authCryptoCodigoAplicacion}}"
+          },
+          {
+            "key": "bgr-codigo-encriptacion",
+            "value": "{{authCryptoLoginAesWrapped}}"
+          },
+          {
+            "key": "bgr-device-fingerprint",
+            "value": "{{authCryptoFingerprint}}"
+          },
+          {
+            "key": "bgr-id-peticion",
+            "value": "{{authCryptoLastRequestId}}"
+          },
+          {
+            "key": "bgr-session-id",
+            "value": "{{authCryptoSessionId}}"
+          },
+          {
+            "key": "Cookie",
+            "value": "__Secure-BGRDigital.RefreshToken={{authCryptoReplayRefreshToken}}; __Secure-BGRDigital.RefreshCsrf={{authCryptoRefreshCsrfToken}}",
+            "disabled": true
+          },
+          {
+            "key": "bgr-csrf",
+            "value": "{{authCryptoRefreshCsrfToken}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"kid\": \"{{authCryptoRefreshKid}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/authentication/api/v1/auth/refresh",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "authentication",
+            "api",
+            "v1",
+            "auth",
+            "refresh"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Refresh sin enviar bgr-csrf",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {\r",
+              "    pm.response.to.have.status(400);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              "if (pm.environment.get(\"authCryptoRefreshReady\") !== \"true\") {\r",
+              "    throw new Error(\"❌ Login no inicializado correctamente\");\r",
+              "}\r",
+              "\r",
+              "const refreshToken = pm.environment.get(\"authCryptoReplayRefreshToken\");\r",
+              "const csrf = pm.environment.get(\"authCryptoRefreshCsrfToken\");\r",
+              "const kid = pm.environment.get(\"authCryptoRefreshKid\");\r",
+              "\r",
+              "if (!refreshToken || !csrf || !kid) {\r",
+              "    throw new Error(\"❌ Contexto crypto incompleto en refresh\");\r",
+              "}\r",
+              "\r",
+              "// =========================\r",
+              "// COOKIE HEADER\r",
+              "// =========================\r",
+              "\r",
+              "const cookieHeader =\r",
+              "    `__Secure-BGRDigital.RefreshToken=${refreshToken}; ` +\r",
+              "    `__Secure-BGRDigital.RefreshCsrf=${csrf}`;\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"Cookie\",\r",
+              "    value: cookieHeader\r",
+              "});\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-csrf\",\r",
+              "    value: csrf\r",
+              "});\r",
+              "\r",
+              "// =========================\r",
+              "// REQUEST ID\r",
+              "// =========================\r",
+              "\r",
+              "function uuid() {\r",
+              "    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => {\r",
+              "        const r = Math.random() * 16 | 0;\r",
+              "        const v = c === 'x' ? r : (r & 0x3 | 0x8);\r",
+              "        return v.toString(16);\r",
+              "    });\r",
+              "}\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-id-peticion\",\r",
+              "    value: uuid()\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "bgr-codigo-aplicacion",
+            "value": "{{authCryptoCodigoAplicacion}}"
+          },
+          {
+            "key": "bgr-codigo-encriptacion",
+            "value": "{{authCryptoLoginAesWrapped}}"
+          },
+          {
+            "key": "bgr-device-fingerprint",
+            "value": "{{authCryptoFingerprint}}"
+          },
+          {
+            "key": "bgr-id-peticion",
+            "value": "{{authCryptoLastRequestId}}"
+          },
+          {
+            "key": "bgr-session-id",
+            "value": "{{authCryptoSessionId}}"
+          },
+          {
+            "key": "Cookie",
+            "value": "__Secure-BGRDigital.RefreshToken={{authCryptoReplayRefreshToken}}; __Secure-BGRDigital.RefreshCsrf={{authCryptoRefreshCsrfToken}}"
+          },
+          {
+            "key": "bgr-csrf",
+            "value": "{{authCryptoRefreshCsrfToken}}",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"kid\": \"{{authCryptoRefreshKid}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/authentication/api/v1/auth/refresh",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "authentication",
+            "api",
+            "v1",
+            "auth",
+            "refresh"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Refresh sin enviar kid",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {\r",
+              "    pm.response.to.have.status(400);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              "if (pm.environment.get(\"authCryptoRefreshReady\") !== \"true\") {\r",
+              "    throw new Error(\"❌ Login no inicializado correctamente\");\r",
+              "}\r",
+              "\r",
+              "const refreshToken = pm.environment.get(\"authCryptoReplayRefreshToken\");\r",
+              "const csrf = pm.environment.get(\"authCryptoRefreshCsrfToken\");\r",
+              "const kid = pm.environment.get(\"authCryptoRefreshKid\");\r",
+              "\r",
+              "if (!refreshToken || !csrf || !kid) {\r",
+              "    throw new Error(\"❌ Contexto crypto incompleto en refresh\");\r",
+              "}\r",
+              "\r",
+              "// =========================\r",
+              "// COOKIE HEADER\r",
+              "// =========================\r",
+              "\r",
+              "const cookieHeader =\r",
+              "    `__Secure-BGRDigital.RefreshToken=${refreshToken}; ` +\r",
+              "    `__Secure-BGRDigital.RefreshCsrf=${csrf}`;\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"Cookie\",\r",
+              "    value: cookieHeader\r",
+              "});\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-csrf\",\r",
+              "    value: csrf\r",
+              "});\r",
+              "\r",
+              "// =========================\r",
+              "// REQUEST ID\r",
+              "// =========================\r",
+              "\r",
+              "function uuid() {\r",
+              "    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => {\r",
+              "        const r = Math.random() * 16 | 0;\r",
+              "        const v = c === 'x' ? r : (r & 0x3 | 0x8);\r",
+              "        return v.toString(16);\r",
+              "    });\r",
+              "}\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-id-peticion\",\r",
+              "    value: uuid()\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "bgr-codigo-aplicacion",
+            "value": "{{authCryptoCodigoAplicacion}}"
+          },
+          {
+            "key": "bgr-codigo-encriptacion",
+            "value": "{{authCryptoLoginAesWrapped}}"
+          },
+          {
+            "key": "bgr-device-fingerprint",
+            "value": "{{authCryptoFingerprint}}"
+          },
+          {
+            "key": "bgr-id-peticion",
+            "value": "{{authCryptoLastRequestId}}"
+          },
+          {
+            "key": "bgr-session-id",
+            "value": "{{authCryptoSessionId}}"
+          },
+          {
+            "key": "Cookie",
+            "value": "__Secure-BGRDigital.RefreshToken={{authCryptoReplayRefreshToken}}; __Secure-BGRDigital.RefreshCsrf={{authCryptoRefreshCsrfToken}}"
+          },
+          {
+            "key": "bgr-csrf",
+            "value": "{{authCryptoRefreshCsrfToken}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/authentication/api/v1/auth/refresh",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "authentication",
+            "api",
+            "v1",
+            "auth",
+            "refresh"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Refresh enviar tipo Text",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 415\", function () {\r",
+              "    pm.response.to.have.status(415);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              "if (pm.environment.get(\"authCryptoRefreshReady\") !== \"true\") {\r",
+              "    throw new Error(\"❌ Login no inicializado correctamente\");\r",
+              "}\r",
+              "\r",
+              "const refreshToken = pm.environment.get(\"authCryptoReplayRefreshToken\");\r",
+              "const csrf = pm.environment.get(\"authCryptoRefreshCsrfToken\");\r",
+              "const kid = pm.environment.get(\"authCryptoRefreshKid\");\r",
+              "\r",
+              "if (!refreshToken || !csrf || !kid) {\r",
+              "    throw new Error(\"❌ Contexto crypto incompleto en refresh\");\r",
+              "}\r",
+              "\r",
+              "// =========================\r",
+              "// COOKIE HEADER\r",
+              "// =========================\r",
+              "\r",
+              "const cookieHeader =\r",
+              "    `__Secure-BGRDigital.RefreshToken=${refreshToken}; ` +\r",
+              "    `__Secure-BGRDigital.RefreshCsrf=${csrf}`;\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"Cookie\",\r",
+              "    value: cookieHeader\r",
+              "});\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-csrf\",\r",
+              "    value: csrf\r",
+              "});\r",
+              "\r",
+              "// =========================\r",
+              "// REQUEST ID\r",
+              "// =========================\r",
+              "\r",
+              "function uuid() {\r",
+              "    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => {\r",
+              "        const r = Math.random() * 16 | 0;\r",
+              "        const v = c === 'x' ? r : (r & 0x3 | 0x8);\r",
+              "        return v.toString(16);\r",
+              "    });\r",
+              "}\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-id-peticion\",\r",
+              "    value: uuid()\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "bgr-codigo-aplicacion",
+            "value": "{{authCryptoCodigoAplicacion}}"
+          },
+          {
+            "key": "bgr-codigo-encriptacion",
+            "value": "{{authCryptoLoginAesWrapped}}"
+          },
+          {
+            "key": "bgr-device-fingerprint",
+            "value": "{{authCryptoFingerprint}}"
+          },
+          {
+            "key": "bgr-id-peticion",
+            "value": "{{authCryptoLastRequestId}}"
+          },
+          {
+            "key": "bgr-session-id",
+            "value": "{{authCryptoSessionId}}"
+          },
+          {
+            "key": "Cookie",
+            "value": "__Secure-BGRDigital.RefreshToken={{authCryptoReplayRefreshToken}}; __Secure-BGRDigital.RefreshCsrf={{authCryptoRefreshCsrfToken}}"
+          },
+          {
+            "key": "bgr-csrf",
+            "value": "{{authCryptoRefreshCsrfToken}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n   \"kid\": \"{{authCryptoRefreshKid}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "text"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/authentication/api/v1/auth/refresh",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "authentication",
+            "api",
+            "v1",
+            "auth",
+            "refresh"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Refresh enviar tipo java script",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 415\", function () {\r",
+              "    pm.response.to.have.status(415);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              "if (pm.environment.get(\"authCryptoRefreshReady\") !== \"true\") {\r",
+              "    throw new Error(\"❌ Login no inicializado correctamente\");\r",
+              "}\r",
+              "\r",
+              "const refreshToken = pm.environment.get(\"authCryptoReplayRefreshToken\");\r",
+              "const csrf = pm.environment.get(\"authCryptoRefreshCsrfToken\");\r",
+              "const kid = pm.environment.get(\"authCryptoRefreshKid\");\r",
+              "\r",
+              "if (!refreshToken || !csrf || !kid) {\r",
+              "    throw new Error(\"❌ Contexto crypto incompleto en refresh\");\r",
+              "}\r",
+              "\r",
+              "// =========================\r",
+              "// COOKIE HEADER\r",
+              "// =========================\r",
+              "\r",
+              "const cookieHeader =\r",
+              "    `__Secure-BGRDigital.RefreshToken=${refreshToken}; ` +\r",
+              "    `__Secure-BGRDigital.RefreshCsrf=${csrf}`;\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"Cookie\",\r",
+              "    value: cookieHeader\r",
+              "});\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-csrf\",\r",
+              "    value: csrf\r",
+              "});\r",
+              "\r",
+              "// =========================\r",
+              "// REQUEST ID\r",
+              "// =========================\r",
+              "\r",
+              "function uuid() {\r",
+              "    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => {\r",
+              "        const r = Math.random() * 16 | 0;\r",
+              "        const v = c === 'x' ? r : (r & 0x3 | 0x8);\r",
+              "        return v.toString(16);\r",
+              "    });\r",
+              "}\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-id-peticion\",\r",
+              "    value: uuid()\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "bgr-codigo-aplicacion",
+            "value": "{{authCryptoCodigoAplicacion}}"
+          },
+          {
+            "key": "bgr-codigo-encriptacion",
+            "value": "{{authCryptoLoginAesWrapped}}"
+          },
+          {
+            "key": "bgr-device-fingerprint",
+            "value": "{{authCryptoFingerprint}}"
+          },
+          {
+            "key": "bgr-id-peticion",
+            "value": "{{authCryptoLastRequestId}}"
+          },
+          {
+            "key": "bgr-session-id",
+            "value": "{{authCryptoSessionId}}"
+          },
+          {
+            "key": "Cookie",
+            "value": "__Secure-BGRDigital.RefreshToken={{authCryptoReplayRefreshToken}}; __Secure-BGRDigital.RefreshCsrf={{authCryptoRefreshCsrfToken}}"
+          },
+          {
+            "key": "bgr-csrf",
+            "value": "{{authCryptoRefreshCsrfToken}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n   \"kid\": \"{{authCryptoRefreshKid}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "javascript"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/authentication/api/v1/auth/refresh",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "authentication",
+            "api",
+            "v1",
+            "auth",
+            "refresh"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Refresh enviar tipo HTML",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 415\", function () {\r",
+              "    pm.response.to.have.status(415);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              "if (pm.environment.get(\"authCryptoRefreshReady\") !== \"true\") {\r",
+              "    throw new Error(\"❌ Login no inicializado correctamente\");\r",
+              "}\r",
+              "\r",
+              "const refreshToken = pm.environment.get(\"authCryptoReplayRefreshToken\");\r",
+              "const csrf = pm.environment.get(\"authCryptoRefreshCsrfToken\");\r",
+              "const kid = pm.environment.get(\"authCryptoRefreshKid\");\r",
+              "\r",
+              "if (!refreshToken || !csrf || !kid) {\r",
+              "    throw new Error(\"❌ Contexto crypto incompleto en refresh\");\r",
+              "}\r",
+              "\r",
+              "// =========================\r",
+              "// COOKIE HEADER\r",
+              "// =========================\r",
+              "\r",
+              "const cookieHeader =\r",
+              "    `__Secure-BGRDigital.RefreshToken=${refreshToken}; ` +\r",
+              "    `__Secure-BGRDigital.RefreshCsrf=${csrf}`;\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"Cookie\",\r",
+              "    value: cookieHeader\r",
+              "});\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-csrf\",\r",
+              "    value: csrf\r",
+              "});\r",
+              "\r",
+              "// =========================\r",
+              "// REQUEST ID\r",
+              "// =========================\r",
+              "\r",
+              "function uuid() {\r",
+              "    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => {\r",
+              "        const r = Math.random() * 16 | 0;\r",
+              "        const v = c === 'x' ? r : (r & 0x3 | 0x8);\r",
+              "        return v.toString(16);\r",
+              "    });\r",
+              "}\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-id-peticion\",\r",
+              "    value: uuid()\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "bgr-codigo-aplicacion",
+            "value": "{{authCryptoCodigoAplicacion}}"
+          },
+          {
+            "key": "bgr-codigo-encriptacion",
+            "value": "{{authCryptoLoginAesWrapped}}"
+          },
+          {
+            "key": "bgr-device-fingerprint",
+            "value": "{{authCryptoFingerprint}}"
+          },
+          {
+            "key": "bgr-id-peticion",
+            "value": "{{authCryptoLastRequestId}}"
+          },
+          {
+            "key": "bgr-session-id",
+            "value": "{{authCryptoSessionId}}"
+          },
+          {
+            "key": "Cookie",
+            "value": "__Secure-BGRDigital.RefreshToken={{authCryptoReplayRefreshToken}}; __Secure-BGRDigital.RefreshCsrf={{authCryptoRefreshCsrfToken}}"
+          },
+          {
+            "key": "bgr-csrf",
+            "value": "{{authCryptoRefreshCsrfToken}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n   \"kid\": \"{{authCryptoRefreshKid}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "html"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/authentication/api/v1/auth/refresh",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "authentication",
+            "api",
+            "v1",
+            "auth",
+            "refresh"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Refresh enviar tipo XML",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 415\", function () {\r",
+              "    pm.response.to.have.status(415);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              "if (pm.environment.get(\"authCryptoRefreshReady\") !== \"true\") {\r",
+              "    throw new Error(\"❌ Login no inicializado correctamente\");\r",
+              "}\r",
+              "\r",
+              "const refreshToken = pm.environment.get(\"authCryptoReplayRefreshToken\");\r",
+              "const csrf = pm.environment.get(\"authCryptoRefreshCsrfToken\");\r",
+              "const kid = pm.environment.get(\"authCryptoRefreshKid\");\r",
+              "\r",
+              "if (!refreshToken || !csrf || !kid) {\r",
+              "    throw new Error(\"❌ Contexto crypto incompleto en refresh\");\r",
+              "}\r",
+              "\r",
+              "// =========================\r",
+              "// COOKIE HEADER\r",
+              "// =========================\r",
+              "\r",
+              "const cookieHeader =\r",
+              "    `__Secure-BGRDigital.RefreshToken=${refreshToken}; ` +\r",
+              "    `__Secure-BGRDigital.RefreshCsrf=${csrf}`;\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"Cookie\",\r",
+              "    value: cookieHeader\r",
+              "});\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-csrf\",\r",
+              "    value: csrf\r",
+              "});\r",
+              "\r",
+              "// =========================\r",
+              "// REQUEST ID\r",
+              "// =========================\r",
+              "\r",
+              "function uuid() {\r",
+              "    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => {\r",
+              "        const r = Math.random() * 16 | 0;\r",
+              "        const v = c === 'x' ? r : (r & 0x3 | 0x8);\r",
+              "        return v.toString(16);\r",
+              "    });\r",
+              "}\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: \"bgr-id-peticion\",\r",
+              "    value: uuid()\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "bgr-codigo-aplicacion",
+            "value": "{{authCryptoCodigoAplicacion}}"
+          },
+          {
+            "key": "bgr-codigo-encriptacion",
+            "value": "{{authCryptoLoginAesWrapped}}"
+          },
+          {
+            "key": "bgr-device-fingerprint",
+            "value": "{{authCryptoFingerprint}}"
+          },
+          {
+            "key": "bgr-id-peticion",
+            "value": "{{authCryptoLastRequestId}}"
+          },
+          {
+            "key": "bgr-session-id",
+            "value": "{{authCryptoSessionId}}"
+          },
+          {
+            "key": "Cookie",
+            "value": "__Secure-BGRDigital.RefreshToken={{authCryptoReplayRefreshToken}}; __Secure-BGRDigital.RefreshCsrf={{authCryptoRefreshCsrfToken}}"
+          },
+          {
+            "key": "bgr-csrf",
+            "value": "{{authCryptoRefreshCsrfToken}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n   \"kid\": \"{{authCryptoRefreshKid}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/authentication/api/v1/auth/refresh",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "authentication",
+            "api",
+            "v1",
+            "auth",
+            "refresh"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

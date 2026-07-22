@@ -1,0 +1,122 @@
+const fs = require('fs');
+const helper = require('./auth-crypto');
+
+// ========================================
+// CARGAR ENVIRONMENT
+// ========================================
+
+const env = JSON.parse(
+    fs.readFileSync(
+        'runtime_environment.json',
+        'utf8'
+    )
+);
+
+// ========================================
+// GET VAR
+// ========================================
+
+function getVar(key) {
+
+    const found =
+        env.values.find(
+            item => item.key === key
+        );
+
+    return found
+        ? found.value
+        : null;
+}
+
+// ========================================
+// SET VAR
+// ========================================
+
+function setVar(key, value) {
+
+    const found =
+        env.values.find(
+            item => item.key === key
+        );
+
+    if (found) {
+
+        found.value = value;
+
+    } else {
+
+        env.values.push({
+            key,
+            value,
+            enabled: true
+        });
+    }
+}
+
+// ========================================
+// OBTENER CLAVE PUBLICA
+// ========================================
+
+const publicKey =
+    getVar(
+        'authCryptoActivePublicKey'
+    );
+
+if (!publicKey) {
+
+    throw new Error(
+        'No existe authCryptoActivePublicKey'
+    );
+}
+
+// ========================================
+// CIFRAR CUENTA ORDENANTE
+// ========================================
+
+const numeroCuentaOrdenantePlano =
+    '8663654100';
+
+const numeroCuentaOrdenanteCifrada =
+    helper.rsaEncryptUtf8(
+        numeroCuentaOrdenantePlano,
+        publicKey
+    );
+
+// ========================================
+// GUARDAR VARIABLES
+// ========================================
+
+setVar(
+    'qrNumeroCuentaOrdenantePlano',
+    numeroCuentaOrdenantePlano
+);
+
+setVar(
+    'qrNumeroCuentaOrdenanteCifrada',
+    numeroCuentaOrdenanteCifrada
+);
+
+// ========================================
+// GUARDAR ENVIRONMENT
+// ========================================
+
+fs.writeFileSync(
+    'runtime_environment.json',
+    JSON.stringify(
+        env,
+        null,
+        2
+    )
+);
+
+console.log(
+    'Cuenta ordenante cifrada generada'
+);
+
+console.log(
+    'Variable: qrNumeroCuentaOrdenanteCifrada'
+);
+
+console.log(
+    numeroCuentaOrdenanteCifrada
+);

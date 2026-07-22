@@ -1,0 +1,18 @@
+{
+    "bgr-codigo-aplicacion": "Qn+u3zkGHq2ZSx3MRHI4O5tBbX2eIbY2YGpWH2iGaOkv23R51bTieg4xT5Gzi0OLWPV6pDpEEZTGPdlmCo1Qnj1Rre5LIdK1j9vqI9SQibVrv0k5tGnNw95SEhW4iiI8n7dxaAnkrSsIYF/shRefjyVrqf5/Aw99zyy6j1zePhoUV/PFH1FXz09//xhwnBNDXz286iJ1EWAZ1sQiLs/6ilQp4VXgquIykqOupBxqiQgwvfOU1av56mOrFv55AjN6eDzx8QhhfP66uJhEzU1KIpXa+/wrCseeajIOy/z+xjLNLrh8oQjEXmUiyIKBXwEP6zHvjYTGFskqkgK/0aGCjg==",
+    "bgr-codigo-encriptacion": "ezzePLJ7PRVk7HkzWfBtYEFsSvupPLyW8g/OJmMDQgaMsA0lErRmu5YOOx8LQ+dfun1cz+IeLNWM/q96DCCo36/d2Smzp2JsqLd40Ne0ruw40B589dfCFPUFoj8uGO4SHn63GngJcSaemVmROTY2246KPZua4LUwRYEeytHFwyxj2Hxw8uS+CwFNj+eo1roD7YwZVY65ksgwa/VQDEpSs2I9kqJnCCijiJLi+JxMnSvqZl33eQptPzxHqEzESfm8PdYAqE1mKu2BJ+vEP1gJiS9MLXRETL4Ukc0QpEnyI8uayOkIJHohMN4GhG9PmheMwxh1+cKS5mJXC8yNbjMugg==",
+    "bgr-device-fingerprint": "fp-auth-crypto-bruno",
+    "bgr-id-peticion": "7d033521-bd4d-42b0-b951-f310c047101e",
+    "bgr-session-id": "bc90d9b9-821b-4b37-a54d-14461ada1047",
+    "Cookie": "__Secure-BGRDigital.RefreshToken=; __Secure-BGRDigital.RefreshCsrf=",
+    "bgr-csrf": "",
+    "Content-Type": "application/json",
+    "User-Agent": "PostmanRuntime/7.39.1",
+    "Accept": "*/*",
+    "Cache-Control": "no-cache",
+    "Postman-Token": "e74e4dd2-1a7c-4e07-b4cb-29011dacbe0f",
+    "Host": "d154xfyuwcyls.cloudfront.net",
+    "Accept-Encoding": "gzip, deflate, br",
+    "Connection": "keep-alive",
+    "Content-Length": "15"
+}

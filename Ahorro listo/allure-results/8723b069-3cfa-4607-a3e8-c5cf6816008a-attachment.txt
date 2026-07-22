@@ -1,0 +1,1 @@
+{"type":"https://tools.ietf.org/html/rfc9110#section-15.5.10","title":"Conflicto de idempotencia","status":409,"detail":"El identificador de petición ya fue utilizado con un cuerpo diferente.","traceId":"1c52ee98dadd622d53aa46c106c2d1e9","bgr_peticion_id":"aa70c112-ee4a-4aa9-9b64-61a42e2e2789","clientTraceId":"aa70c112-ee4a-4aa9-9b64-61a42e2e2789"}

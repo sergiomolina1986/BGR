@@ -1,0 +1,1212 @@
+{
+  "info": {
+    "_postman_id": "619d7551-a80a-42d0-afa4-f78cf47b52cb",
+    "name": "Consultar pagos QR sin enviar campos",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "29460625",
+    "_collection_link": "https://go.postman.co/collection/29460625-619d7551-a80a-42d0-afa4-f78cf47b52cb?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Consultar pagos sin enviar Authorization",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 401\", function () {",
+              "    pm.response.to.have.status(401);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"urlPagoDuna\": \"v9pmRvagEiSX6KWL0S8Pu+6531rX8dtX59oAZH+RAdPHStroKTpLPX/m7ha8c5LvCZ4zBb+TJe8VpU45eZKG7Vk+mI8w7cGW3Ee5o3G9mX7iaaj0JLAJAozbxptS1LDIzmB1juXsVmGxr80WIiYQ8cxrykQAIbU0L8T5evvM2IgFiaDKWa+1xADDGQkG7GSA3/N9qShNu1lhJUe09zgvdX+4VgqMrciJCyJUebqB8P72Z6EDtuH6Tz6ngmz8fOcSZj9VR7tcHbrOKeH8ofB3/Ng5R4Vbxjo3qgF7flrfHR9ibygnNXDrj3lxy1cMQSv8z9TXnHgs8ynBrlJLOK2tTA==\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/pagos/qr",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+
+            "pagos",
+            "qr"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Consultar pagos enviar vacio Authorization",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 401\", function () {",
+              "    pm.response.to.have.status(401);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"urlPagoDuna\": \"v9pmRvagEiSX6KWL0S8Pu+6531rX8dtX59oAZH+RAdPHStroKTpLPX/m7ha8c5LvCZ4zBb+TJe8VpU45eZKG7Vk+mI8w7cGW3Ee5o3G9mX7iaaj0JLAJAozbxptS1LDIzmB1juXsVmGxr80WIiYQ8cxrykQAIbU0L8T5evvM2IgFiaDKWa+1xADDGQkG7GSA3/N9qShNu1lhJUe09zgvdX+4VgqMrciJCyJUebqB8P72Z6EDtuH6Tz6ngmz8fOcSZj9VR7tcHbrOKeH8ofB3/Ng5R4Vbxjo3qgF7flrfHR9ibygnNXDrj3lxy1cMQSv8z9TXnHgs8ynBrlJLOK2tTA==\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/pagos/qr",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+
+            "pagos",
+            "qr"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Consultar pagos enviar erroneo Authorization",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 401\", function () {",
+              "    pm.response.to.have.status(401);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLog2inAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"urlPagoDuna\": \"v9pmRvagEiSX6KWL0S8Pu+6531rX8dtX59oAZH+RAdPHStroKTpLPX/m7ha8c5LvCZ4zBb+TJe8VpU45eZKG7Vk+mI8w7cGW3Ee5o3G9mX7iaaj0JLAJAozbxptS1LDIzmB1juXsVmGxr80WIiYQ8cxrykQAIbU0L8T5evvM2IgFiaDKWa+1xADDGQkG7GSA3/N9qShNu1lhJUe09zgvdX+4VgqMrciJCyJUebqB8P72Z6EDtuH6Tz6ngmz8fOcSZj9VR7tcHbrOKeH8ofB3/Ng5R4Vbxjo3qgF7flrfHR9ibygnNXDrj3lxy1cMQSv8z9TXnHgs8ynBrlJLOK2tTA==\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/pagos/qr",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+
+            "pagos",
+            "qr"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Consultar pagos no enviar BGR-DEVICE-FINGERPRINT",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 401\", function () {",
+              "    pm.response.to.have.status(401);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"urlPagoDuna\": \"v9pmRvagEiSX6KWL0S8Pu+6531rX8dtX59oAZH+RAdPHStroKTpLPX/m7ha8c5LvCZ4zBb+TJe8VpU45eZKG7Vk+mI8w7cGW3Ee5o3G9mX7iaaj0JLAJAozbxptS1LDIzmB1juXsVmGxr80WIiYQ8cxrykQAIbU0L8T5evvM2IgFiaDKWa+1xADDGQkG7GSA3/N9qShNu1lhJUe09zgvdX+4VgqMrciJCyJUebqB8P72Z6EDtuH6Tz6ngmz8fOcSZj9VR7tcHbrOKeH8ofB3/Ng5R4Vbxjo3qgF7flrfHR9ibygnNXDrj3lxy1cMQSv8z9TXnHgs8ynBrlJLOK2tTA==\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/pagos/qr",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+
+            "pagos",
+            "qr"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Consultar pagos no enviar BGR-SESSION-ID",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"urlPagoDuna\": \"v9pmRvagEiSX6KWL0S8Pu+6531rX8dtX59oAZH+RAdPHStroKTpLPX/m7ha8c5LvCZ4zBb+TJe8VpU45eZKG7Vk+mI8w7cGW3Ee5o3G9mX7iaaj0JLAJAozbxptS1LDIzmB1juXsVmGxr80WIiYQ8cxrykQAIbU0L8T5evvM2IgFiaDKWa+1xADDGQkG7GSA3/N9qShNu1lhJUe09zgvdX+4VgqMrciJCyJUebqB8P72Z6EDtuH6Tz6ngmz8fOcSZj9VR7tcHbrOKeH8ofB3/Ng5R4Vbxjo3qgF7flrfHR9ibygnNXDrj3lxy1cMQSv8z9TXnHgs8ynBrlJLOK2tTA==\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/pagos/qr",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+
+            "pagos",
+            "qr"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Consultar pagos no enviar BGR-ID-PETICION",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"urlPagoDuna\": \"v9pmRvagEiSX6KWL0S8Pu+6531rX8dtX59oAZH+RAdPHStroKTpLPX/m7ha8c5LvCZ4zBb+TJe8VpU45eZKG7Vk+mI8w7cGW3Ee5o3G9mX7iaaj0JLAJAozbxptS1LDIzmB1juXsVmGxr80WIiYQ8cxrykQAIbU0L8T5evvM2IgFiaDKWa+1xADDGQkG7GSA3/N9qShNu1lhJUe09zgvdX+4VgqMrciJCyJUebqB8P72Z6EDtuH6Tz6ngmz8fOcSZj9VR7tcHbrOKeH8ofB3/Ng5R4Vbxjo3qgF7flrfHR9ibygnNXDrj3lxy1cMQSv8z9TXnHgs8ynBrlJLOK2tTA==\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/pagos/qr",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+
+            "pagos",
+            "qr"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Consultar pagos no enviar BGR-CODIGO-APLICACION",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"urlPagoDuna\": \"v9pmRvagEiSX6KWL0S8Pu+6531rX8dtX59oAZH+RAdPHStroKTpLPX/m7ha8c5LvCZ4zBb+TJe8VpU45eZKG7Vk+mI8w7cGW3Ee5o3G9mX7iaaj0JLAJAozbxptS1LDIzmB1juXsVmGxr80WIiYQ8cxrykQAIbU0L8T5evvM2IgFiaDKWa+1xADDGQkG7GSA3/N9qShNu1lhJUe09zgvdX+4VgqMrciJCyJUebqB8P72Z6EDtuH6Tz6ngmz8fOcSZj9VR7tcHbrOKeH8ofB3/Ng5R4Vbxjo3qgF7flrfHR9ibygnNXDrj3lxy1cMQSv8z9TXnHgs8ynBrlJLOK2tTA==\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/pagos/qr",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+
+            "pagos",
+            "qr"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Consultar pagos no enviar urlPagoDuna",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\n\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/pagos/qr",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+
+            "pagos",
+            "qr"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Consultar pagos tipo XML",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 415\", function () {",
+              "    pm.response.to.have.status(415);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"urlPagoDuna\": \"v9pmRvagEiSX6KWL0S8Pu+6531rX8dtX59oAZH+RAdPHStroKTpLPX/m7ha8c5LvCZ4zBb+TJe8VpU45eZKG7Vk+mI8w7cGW3Ee5o3G9mX7iaaj0JLAJAozbxptS1LDIzmB1juXsVmGxr80WIiYQ8cxrykQAIbU0L8T5evvM2IgFiaDKWa+1xADDGQkG7GSA3/N9qShNu1lhJUe09zgvdX+4VgqMrciJCyJUebqB8P72Z6EDtuH6Tz6ngmz8fOcSZj9VR7tcHbrOKeH8ofB3/Ng5R4Vbxjo3qgF7flrfHR9ibygnNXDrj3lxy1cMQSv8z9TXnHgs8ynBrlJLOK2tTA==\"\n}",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/pagos/qr",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+
+            "pagos",
+            "qr"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Consultar pagos tipo javascritpt",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 415\", function () {",
+              "    pm.response.to.have.status(415);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"urlPagoDuna\": \"v9pmRvagEiSX6KWL0S8Pu+6531rX8dtX59oAZH+RAdPHStroKTpLPX/m7ha8c5LvCZ4zBb+TJe8VpU45eZKG7Vk+mI8w7cGW3Ee5o3G9mX7iaaj0JLAJAozbxptS1LDIzmB1juXsVmGxr80WIiYQ8cxrykQAIbU0L8T5evvM2IgFiaDKWa+1xADDGQkG7GSA3/N9qShNu1lhJUe09zgvdX+4VgqMrciJCyJUebqB8P72Z6EDtuH6Tz6ngmz8fOcSZj9VR7tcHbrOKeH8ofB3/Ng5R4Vbxjo3qgF7flrfHR9ibygnNXDrj3lxy1cMQSv8z9TXnHgs8ynBrlJLOK2tTA==\"\n}",
+          "options": {
+            "raw": {
+              "language": "javascript"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/pagos/qr",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+
+            "pagos",
+            "qr"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Consultar pagos tipo HTML",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 415\", function () {",
+              "    pm.response.to.have.status(415);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"urlPagoDuna\": \"v9pmRvagEiSX6KWL0S8Pu+6531rX8dtX59oAZH+RAdPHStroKTpLPX/m7ha8c5LvCZ4zBb+TJe8VpU45eZKG7Vk+mI8w7cGW3Ee5o3G9mX7iaaj0JLAJAozbxptS1LDIzmB1juXsVmGxr80WIiYQ8cxrykQAIbU0L8T5evvM2IgFiaDKWa+1xADDGQkG7GSA3/N9qShNu1lhJUe09zgvdX+4VgqMrciJCyJUebqB8P72Z6EDtuH6Tz6ngmz8fOcSZj9VR7tcHbrOKeH8ofB3/Ng5R4Vbxjo3qgF7flrfHR9ibygnNXDrj3lxy1cMQSv8z9TXnHgs8ynBrlJLOK2tTA==\"\n}",
+          "options": {
+            "raw": {
+              "language": "html"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/pagos/qr",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+
+            "pagos",
+            "qr"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Consultar pagos tipo text",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 415\", function () {",
+              "    pm.response.to.have.status(415);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"urlPagoDuna\": \"v9pmRvagEiSX6KWL0S8Pu+6531rX8dtX59oAZH+RAdPHStroKTpLPX/m7ha8c5LvCZ4zBb+TJe8VpU45eZKG7Vk+mI8w7cGW3Ee5o3G9mX7iaaj0JLAJAozbxptS1LDIzmB1juXsVmGxr80WIiYQ8cxrykQAIbU0L8T5evvM2IgFiaDKWa+1xADDGQkG7GSA3/N9qShNu1lhJUe09zgvdX+4VgqMrciJCyJUebqB8P72Z6EDtuH6Tz6ngmz8fOcSZj9VR7tcHbrOKeH8ofB3/Ng5R4Vbxjo3qgF7flrfHR9ibygnNXDrj3lxy1cMQSv8z9TXnHgs8ynBrlJLOK2tTA==\"\n}",
+          "options": {
+            "raw": {
+              "language": "text"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/pagos/qr",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+
+            "pagos",
+            "qr"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

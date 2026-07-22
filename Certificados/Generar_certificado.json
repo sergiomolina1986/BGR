@@ -1,0 +1,278 @@
+{
+  "info": {
+    "_postman_id": "37374306-b442-4681-bc1b-25a1c424033b",
+    "name": "Generar certificado",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "29460625",
+    "_collection_link": "https://go.postman.co/collection/29460625-37374306-b442-4681-bc1b-25a1c424033b?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "01-consultar-comision-certificado",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "const body = pm.response.json();",
+              "const value = body.data || body.valor || body.Value || body.Valor || {};",
+              "",
+              "pm.variables.set('consultarComisionCertificadoLastResponseBody', JSON.stringify(body));",
+              "",
+              "if (body.esExitoso && value !== null && value !== undefined) {",
+              "\tpm.environment.set('comisionCertificadoPrueba', value);",
+              "\tconsole.log('Comisión de certificado bancario consultada correctamente:', value);",
+              "}",
+              "",
+              "// Tests",
+              "pm.test(\"consultar-comision-certificado responde 200\", function() {",
+              "\tpm.expect(pm.response.code).to.equal(200);",
+              "});",
+              "",
+              "pm.test(\"respuesta es Resultado exitoso\", function() {",
+              "\tconst body = pm.response.json();",
+              "\tpm.expect(body).to.be.an(\"object\");",
+              "\tpm.expect(body.esExitoso).to.equal(true);",
+              "});",
+              "",
+              "pm.test(\"retorna comisión como número mayor o igual a cero\", function() {",
+              "\tconst body = pm.response.json();",
+              "\tconst value = body.data || body.valor || body.Value || body.Valor;",
+              "",
+              "\tpm.expect(value).to.be.a(\"number\");",
+              "\tpm.expect(value).to.be.at.least(0);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuenta\": \"{{numeroCuentaPruebaCifrada}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/usuario/consultar-comision-certificado",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "usuario",
+            "consultar-comision-certificado"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "02-generar-certificado-bancario",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "const body = pm.response.json();",
+              "const value = body.data || body.valor || body.Value || body.Valor || {};",
+              "",
+              "pm.variables.set('generarCertificadoLastResponseBody', JSON.stringify(body));",
+              "",
+              "if (body.esExitoso && value !== null && value !== undefined) {",
+              "\tconst numeroDocumento = value.numeroDocumento || value.NumeroDocumento;",
+              "\tconst fechaTransaccion = value.fechaTransaccion || value.FechaTransaccion;",
+              "\tconst fechaTransaccionFormateada = value.fechaTransaccionFormateada || value.FechaTransaccionFormateada;",
+              "",
+              "\tpm.environment.set('certificadoNumeroDocumento', numeroDocumento);",
+              "\tpm.environment.set('certificadoFechaTransaccion', fechaTransaccion);",
+              "\tpm.environment.set('certificadoFechaTransaccionFormateada', fechaTransaccionFormateada);",
+              "",
+              "\tconsole.log('Certificado generado correctamente');",
+              "\tconsole.log('  - Número documento:', numeroDocumento);",
+              "\tconsole.log('  - Fecha transacción:', fechaTransaccionFormateada);",
+              "}",
+              "",
+              "// Tests",
+              "pm.test(\"generar-certificado-bancario responde 200\", function() {",
+              "\tpm.expect(pm.response.code).to.equal(200);",
+              "});",
+              "",
+              "pm.test(\"respuesta es Resultado exitoso\", function() {",
+              "\tconst body = pm.response.json();",
+              "\tpm.expect(body).to.be.an(\"object\");",
+              "\tpm.expect(body.esExitoso).to.equal(true);",
+              "});",
+              "",
+              "pm.test(\"retorna datos del certificado generado\", function() {",
+              "\tconst body = pm.response.json();",
+              "\tconst value = body.data || body.valor || body.Value || body.Valor;",
+              "",
+              "\tpm.expect(value).to.be.an(\"object\");",
+              "",
+              "\tconst numeroDocumento = value.numeroDocumento || value.NumeroDocumento;",
+              "\tconst fechaTransaccion = value.fechaTransaccion || value.FechaTransaccion;",
+              "\tconst fechaTransaccionFormateada = value.fechaTransaccionFormateada || value.FechaTransaccionFormateada;",
+              "",
+              "\tpm.expect(numeroDocumento).to.be.a(\"string\");",
+              "\tpm.expect(numeroDocumento.trim().length).to.be.greaterThan(0);",
+              "",
+              "\tpm.expect(fechaTransaccion).to.be.a(\"string\");",
+              "\tpm.expect(Number.isNaN(Date.parse(fechaTransaccion))).to.equal(false);",
+              "",
+              "\tpm.expect(fechaTransaccionFormateada).to.be.a(\"string\");",
+              "\tpm.expect(fechaTransaccionFormateada.trim().length).to.be.greaterThan(0);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{authCryptoLoginAccessToken}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"numeroCuenta\": \"{{numeroCuentaPruebaCifrada}}\",\n\t\"nombreDestinatario\": \"{{generarCertificadoNombreDestinatarioCifrado}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/cliente/api/v1/usuario/generar-certificado",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "cliente",
+            "api",
+            "v1",
+            "usuario",
+            "generar-certificado"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

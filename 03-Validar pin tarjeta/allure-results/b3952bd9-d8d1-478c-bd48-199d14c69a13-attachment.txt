@@ -1,0 +1,1 @@
+{"esExitoso":false,"codigo":"VPT-API-VAL-08888","mensaje":"PIN ingresado incorrecto. Por favor verifica que estés colocando el PIN correcto, recuerda que debes colocar la clave de tu primera tarjeta de débito.","reintentoPermitido":false}

@@ -1,0 +1,5 @@
+{
+  "factorFlujoId":"1",
+  "claveTarjeta": "fgfdsfdsfds",
+  "identificacion": "wm7OJxtkyfx+6+PEj9JfDEy5PYvOJeSySlJD7PwbmfgvDC1K89qJ+s227aX6Ufi0aWlRoG98ZkdoUhieWn47St3ez7FM698b1NaGaIO5O4niNPA543hr+2/gZjVH66jhX59D1EZPwZeRFaZIfXp8JA3Fy7FKSOw8nTFXRYPc/59BO5a6DklkOlYb29gLIkumJrNkQ0p0DTusmYxoi6TZiGcj/NQXEdBLEgVuvfX2JC25fMDt8xKuBujiW2LaGCJgQljXvZeGm+0v2yzBJW8UaeTO4ULmo/cBw9g57j4Lt2I5fDavrA972HNlcMk0MAFWp6R9v1Iludw48XbcgA/00Q=="
+}

@@ -1,0 +1,15 @@
+{
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "BGR-DEVICE-FINGERPRINT": "fp-auth-crypto-bruno",
+    "BGR-SESSION-ID": "8a04ecb5-9c07-4e9a-a14e-82519de4b217-82519de4b217-82519de4b217",
+    "BGR-ID-PETICION": "9340a568-f149-47c9-8fe9-cf0875f4c97c",
+    "BGR-CODIGO-APLICACION": "",
+    "User-Agent": "PostmanRuntime/7.39.1",
+    "Cache-Control": "no-cache",
+    "Postman-Token": "a975eef5-adaf-4d71-abd5-4f4d4fb24416",
+    "Host": "d154xfyuwcyls.cloudfront.net",
+    "Accept-Encoding": "gzip, deflate, br",
+    "Connection": "keep-alive",
+    "Content-Length": "370"
+}

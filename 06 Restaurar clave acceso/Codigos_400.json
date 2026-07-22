@@ -1,0 +1,135 @@
+{
+  "info": {
+    "_postman_id": "a85b0459-a07f-4f39-9c9e-f18576e814c7",
+    "name": "Codigos_400_restaurar-clave-acceso",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "39885081",
+    "_collection_link": "https://go.postman.co/collection/39885081-a85b0459-a07f-4f39-9c9e-f18576e814c7?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "06-restaurar-clave-acceso",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              "const helper = require('./BGRDigital.Autenticacion.Api/AuthCrypto/auth-crypto.js');",
+              "const publicKey = pm.variables.get('authCryptoActivePublicKey');",
+              "const kid = pm.variables.get('authCryptoActiveKid');",
+              "",
+              "if (!publicKey || !kid) {",
+              "  throw new Error('Ejecuta 01-keyset-publico antes de 06-restaurar-clave-acceso.');",
+              "}",
+              "",
+              "const operacionId =",
+              "  pm.variables.get('flujoValidarFactorSeguridadRespuestaOperacionId') ||",
+              "  pm.variables.get('flujoValidarFactorSeguridadOperacionId') ||",
+              "  pm.variables.get('flujoGuardarDatosRecuperacionOperacionId');",
+              "",
+              "const operacionDetalleId =",
+              "  pm.variables.get('flujoValidarFactorSeguridadRespuestaOperacionDetalleId') ||",
+              "  pm.variables.get('flujoValidarFactorSeguridadOperacionDetalleId');",
+              "",
+              "if (!operacionId || !operacionDetalleId) {",
+              "  throw new Error('Faltan operacionId y/o operacionDetalleId de validacion-factor-seguridad. Ejecuta antes 05-validar-factor-seguridad.');",
+              "}",
+              "",
+              "helper.applyStandardHeaders(req, bru);",
+              "",
+              "pm.variables.set('flujoRestaurarClaveOperacionId', operacionId);",
+              "pm.variables.set('flujoRestaurarClaveOperacionDetalleId', operacionDetalleId);"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "const body = pm.response.json();",
+              "",
+              "pm.variables.set('flujoRestaurarClaveLastResponseBody', JSON.stringify(body));",
+              "",
+              "// Tests",
+              "pm.test('restaurar-clave-acceso responde 200', function() {",
+              "  pm.expect(pm.response.code).to.equal(200);",
+              "});",
+              "",
+              "pm.test('respuesta es Resultado exitoso', function() {",
+              "  const body = pm.response.json();",
+              "  pm.expect(body).to.be.an('object');",
+              "  pm.expect(body.esExitoso).to.equal(true);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{BGR-DEVICE-FINGERPRINT}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{BGR-SESSION-ID}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{BGR-ID-PETICION}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{BGR-CODIGO-APLICACION}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"operacionId\": \"{{operacionId}}\",\n  \"operacionDetalleId\": \"{{operacionDetalleId}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{authBaseUrl}}/api/v1/usuario/restaurar-clave-acceso",
+          "host": [
+            "{{authBaseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "usuario",
+            "restaurar-clave-acceso"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

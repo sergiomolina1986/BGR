@@ -1,0 +1,7 @@
+{
+  "identificacion": "n+bvv9xNumRDdGFLUtdKHyrxReZFMDs8Db9uHYCJFI82eFV5w6GDcuy9t106yYgLbhDFvnnTUYhXXe39S+BAWCMLfgI0Rgz/uIfsJWro0hC3P9jXZYxtlze4IjrVCyzFAxbc+iyPbBufomju0bsstBduh1QgL2gSH48z6rEJZLpSpzmrqeI4ObNnvKe7cjNq7+stV/KLimSjeeEwrRFjb6oXZAQwV66a+NpceQLqK0urWCMSl1CsToF8C3mSXfKMwkmLRS7XqpWepobN5XZV42z3p33qPiCLXcPkUA62xF6xw45q7pdEao25wKJ5du0i7KLlfvKNTX1x/KsI/9AMow==",
+  "codigoOtp": "0000",
+  "factorId": 1,
+  "operacionId": "",
+  "operacionDetalleId": ""
+}

@@ -1,0 +1,279 @@
+{
+  "_": {
+    "postman_variable_scope": "environment",
+    "postman_exported_at": "2026-07-21T20:53:18.946Z",
+    "postman_exported_using": "Newman/6.2.2"
+  },
+  "id": "auth-crypto-env",
+  "name": "Auth Crypto Environment",
+  "values": [
+    {
+      "type": "any",
+      "value": "https://d154xfyuwcyls.cloudfront.net/authentication",
+      "key": "authBaseUrl"
+    },
+    {
+      "type": "any",
+      "value": "UsuarioTest4",
+      "key": "authCryptoUsuario"
+    },
+    {
+      "type": "any",
+      "value": "Bgr2026.",
+      "key": "authCryptoPassword"
+    },
+    {
+      "type": "any",
+      "value": "hdlusrtqavs@bgr.com.ec",
+      "key": "authCryptoEmail"
+    },
+    {
+      "type": "any",
+      "value": "Nicolas",
+      "key": "authCryptoAlias"
+    },
+    {
+      "type": "any",
+      "value": "0101672251",
+      "key": "authCryptoIdentificacion"
+    },
+    {
+      "type": "any",
+      "value": "Herrera Santana Hector Asuncion",
+      "key": "authCryptoNombreCompleto"
+    },
+    {
+      "type": "any",
+      "value": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA78XEfoBkITG/0cp8EWJUzVSI0Y+doIAZdR5Df8WKiy2GO3c7QxXwEPeQaTaF2yNkI3puBeApbKZpDRZtm9/JEvvIvpcnb8lBjetOI4FRzwF9rl70orSSqii+MMGPuz6RHQKA84lOMKJfmRFp4pS9eEmphRpfidJPMnsUfyDcBN13Iq8iR+5uMI3M3aBtwFDusTowjuNqn4ElVm0DVdrum0/lLwpxdUDuL7lG7KLbUCRJ4/GdejB9pAzYEyTt5uPaC/zGqcd3Fms3d1jIBnQCK7zjmXRWvFgxJFaOWB1Wc8Osul1k1xDLWyn6/ynxWhzhzuyJzpc+z76mwCuaH6GKTQIDAQAB",
+      "key": "authCryptoActivePublicKey"
+    },
+    {
+      "type": "any",
+      "value": "rsa-auth-default",
+      "key": "authCryptoActiveKid"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "authCryptoSignatureKeyId"
+    },
+    {
+      "type": "any",
+      "value": "Rs4M8H/iadaNjLdz0eYXDRO9Ecv87yAHb0Pp+kYjGZY+Cscjh9Re5DvSoEcUt8JLrwInH+gtgRX1QSUeVCe9q9ow+oA3ixAUbGLv+a/8iaeX3X3t5Gd3CBy24xklYUmdUvp8MA5XT2Ku/+YFZiohrkKRu+0219yXhsFEjBOsoE3J1VOGbJ8DrL16ffpmW6ntmjYQEaSheD74+bkiYL2WFtaepjkt8/r/S9NbvAP9OYoaTCiF5n/Hd4pcy+VhmXLDG9qcSI5Qlac3gEUHR/47HgMlFSbv9McESrfaS8zHJA3KC4LAstT2GkXktDcfRClEh1KGgFizvpQ4SQfVjBYBqg==",
+      "key": "authCryptoLoginUsuario"
+    },
+    {
+      "type": "any",
+      "value": "oALQhssM3wjjJB/vVLc745KBjqPhhtYRX75K/tDZ+Xh8yUhpd+A94kPXvhBU5EsLzZPHVVC+Wlmo9O8l6M9oW8V57aihlC+GxQn7rgpihS0UI7RmmnmGqfTB2CsP8aVXJPtKYLb3LJIsK5qIU8mPzLCXnhngTiiigw+/H1DPKcxGd7NJKlOQD+suRKpxkm3PV1fXmw/g4O1FeFmtdAfrhAJapogjkOCrS7Id/ZOBH1akOcwW0YPcfTL13xCfq6R5zfCn3qarfPEFMHwb9ERlhel9OsFXGoPJbZrO1WQ+u/ImZttBlAI99EJdhfMjEraFV5UhLU71w0FsgxmGSd2cbQ==",
+      "key": "authCryptoLoginPassword"
+    },
+    {
+      "type": "any",
+      "value": "rsa-auth-default",
+      "key": "authCryptoLoginKid"
+    },
+    {
+      "type": "any",
+      "value": "CRL+ht4VVPMUdbR4moa0rXIDwEI6yut+KS3IslhP4COb8KAENUFu0UiJu/XJwsgs7/6H4Zlz508fXeW/Tl8h/gvG0//i01hyUZqk/adcIUGOa07qcIvhTS+wRPol0lD3HjQlALrlPXcFYwkoOQ15qtJ1UHMnNPZ+G4oul4wYjr9a6zdtNl2KevXvVW3ydJ0nqOP6BOgHAa4UqWQRVskD4IL3Xd96cQFbPlozHVaVnhICq7lDeCkkQwZwzo99NguDbvnbISfHWlG4e/H5nK56vUX/ODshAef6O4aIeDsd0mGwghjzEQGRANUJTIReNWWNrlzYK4FMoWq27jeHYFxCjQ==",
+      "key": "authCryptoLoginAesWrapped"
+    },
+    {
+      "type": "any",
+      "value": "y+RAeZKdCHC7E9WDH7aAWdrJ8QRYWBPkmd1F8eQB+LA=",
+      "key": "authCryptoLoginAesRawBase64"
+    },
+    {
+      "type": "any",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI0MTAyNzk2NC02YzkwLTRkNDAtOWFlZC1iMjUzN2VkYzFhODciLCJqdGkiOiJmMTI3M2RmYS0yOTA0LTRlNGItOWI0My1iZmRmZDNjMDc4MWEiLCJzaWQiOiJjc180ZWJiNDZlNmM5MWE0YWZhYmJiMDI2OWIzZDNiNmUyOCIsImNoYW5uZWwiOiJXRUIiLCJ0cmFjZUlkIjoiMjM4NWI4NDQtZGQ4OS00MWM5LWIzY2QtODgyOWUwOTQ1ZjA2IiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiVXN1YXJpbyIsImV4cCI6MTc4NDY2NzQzMSwiaXNzIjoiQkdSRGlnaXRhbC5BdXRlbnRpY2FjaW9uIiwiYXVkIjoiQkdSRGlnaXRhbC5BdXRlbnRpY2FjaW9uIn0.ic8Sj-SeRx1zrnu86XUrM-6czn-m-SGN1pxMOwEMYcg",
+      "key": "authCryptoLoginAccessToken"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "authCryptoReplayRefreshToken"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "authCryptoLatestRefreshToken"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "authCryptoRefreshCsrfToken"
+    },
+    {
+      "type": "any",
+      "value": "__Secure-BGRDigital.RefreshToken",
+      "key": "authCryptoRefreshCookieName"
+    },
+    {
+      "type": "any",
+      "value": "__Secure-BGRDigital.RefreshCsrf",
+      "key": "authCryptoRefreshCsrfCookieName"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "authCryptoRefreshKid"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "authCryptoRefreshAesWrapped"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "authCryptoRefreshAesRawBase64"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "authCryptoRefreshAccessToken"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "bgr-csrf"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "fechaActual"
+    },
+    {
+      "type": "any",
+      "value": "b5cd7c71-ffa6-473d-8de8-ce3f521e1f96",
+      "key": "authCryptoDispositivoId"
+    },
+    {
+      "type": "any",
+      "value": "Postman Runner",
+      "key": "authCryptoDispositivoInfo"
+    },
+    {
+      "type": "any",
+      "value": "Windows",
+      "key": "authCryptoSistemaOperativo"
+    },
+    {
+      "type": "any",
+      "value": "11",
+      "key": "authCryptoVersionSistemaOperativo"
+    },
+    {
+      "type": "any",
+      "value": "qa-auth-crypto",
+      "key": "authCryptoVersionApp"
+    },
+    {
+      "type": "any",
+      "value": "Desktop",
+      "key": "authCryptoModeloDispositivo"
+    },
+    {
+      "type": "any",
+      "value": "b5cd7c71-ffa6-473d-8de8-ce3f521e1f96",
+      "key": "authCryptoSessionId"
+    },
+    {
+      "type": "any",
+      "value": "f031fa20-42e5-4861-8895-95cc9f4e928e",
+      "key": "authCryptoLastRequestId"
+    },
+    {
+      "type": "any",
+      "value": "fp-auth-crypto-bruno",
+      "key": "authCryptoFingerprint"
+    },
+    {
+      "type": "any",
+      "value": "1",
+      "key": "authCryptoCodigoAplicacionPlano"
+    },
+    {
+      "type": "any",
+      "value": "eQpskDJyfPamhYae5XXOa6CWLirtILAOiBCCQaznNWGpb79gU9Am29XglcMIhqDxNguDkJ5oQCOnnPoz+yoZMfXFihyhPco+KEdMNblJGpyce92zIijsp497tizyldZ1eELb6CMKBgaVpfCnVS80iKoK7478CcQ300jrmmY+gFC5xQQli2MVQukxJ69EhIcPLPXnzV4XAeAnUge/I50aTJA6u8QvggZmyUAeVxDxmSUt/NhrGWNuqMlutDmONpPcALbcfutlHQIvdfYJrX93JyybSnSgoHHC2p2GrOn6ffPOkxQl/8SdBRx9Gyne/KNienZ9pCPzPCOJNVLH1ssPPQ==",
+      "key": "authCryptoCodigoAplicacion"
+    },
+    {
+      "type": "any",
+      "value": "rsa-oaep-256",
+      "key": "authCryptoCodigoAplicacionHeaderMode"
+    },
+    {
+      "type": "any",
+      "value": "2026-07-21T20:53:15.045Z",
+      "key": "authCryptoFechaCliente"
+    },
+    {
+      "type": "any",
+      "value": "{\"accessToken\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI0MTAyNzk2NC02YzkwLTRkNDAtOWFlZC1iMjUzN2VkYzFhODciLCJqdGkiOiJmMTI3M2RmYS0yOTA0LTRlNGItOWI0My1iZmRmZDNjMDc4MWEiLCJzaWQiOiJjc180ZWJiNDZlNmM5MWE0YWZhYmJiMDI2OWIzZDNiNmUyOCIsImNoYW5uZWwiOiJXRUIiLCJ0cmFjZUlkIjoiMjM4NWI4NDQtZGQ4OS00MWM5LWIzY2QtODgyOWUwOTQ1ZjA2IiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiVXN1YXJpbyIsImV4cCI6MTc4NDY2NzQzMSwiaXNzIjoiQkdSRGlnaXRhbC5BdXRlbnRpY2FjaW9uIiwiYXVkIjoiQkdSRGlnaXRhbC5BdXRlbnRpY2FjaW9uIn0.ic8Sj-SeRx1zrnu86XUrM-6czn-m-SGN1pxMOwEMYcg\",\"expiresIn\":300}",
+      "key": "authCryptoLoginEncryptedPayload"
+    },
+    {
+      "type": "any",
+      "value": "cs_4ebb46e6c91a4afabbb0269b3d3b6e28",
+      "key": "authCryptoLoginCryptoSessionId"
+    },
+    {
+      "type": "any",
+      "value": "{\"esExitoso\":true,\"esFallido\":false,\"clasificacionCifrado\":\"A\",\"data\":{\"alg\":\"AES-256-GCM\",\"nonce\":\"fCYSlfJoxPs3fmkK\",\"ciphertext\":\"Id4V6NksOFh9xJXFLzUV1_QIso27Oucts0zVn4QuTi36dHHPz0hkOEMSzkLGposqUQPbtvgu2dnsmnk5fH0Fxo_seMM1yH1CZEOrDISUZ9UBDOLAg_zTw2icsuCkeJvszd4MMvmols4NfBCzlOieCMXbi5RHEuxK-TGwlVWYGB41lSdojAvqv9BzU-5j6YCU4QEc7Pq3YHusqd7CqGcBW3qV4b3EH0hw5uGPmUyxQU0sgm6oxAGf9c2VURdFqvs9sTg1EDI1K9Zc2xL2niaIlFYi--C-Fq6WOnGKS8IuFA4pFTIDX3oxAFxTxFqLToClsX0UvGtAsGRmCPI1W6yCm2xjEefhbp64ZQE4AAa2dzRXEG0yjpGXXlyKvMqzi1niqW7DndPoS04oYLTLEOozZv-GRDoK\",\"tag\":\"Dm_R6AAVlh2gVGNBzB-sgg\"}}",
+      "key": "qrEncryptedResponse"
+    },
+    {
+      "type": "any",
+      "value": "8663523100",
+      "key": "qrNumeroCuentaOrdenantePlano"
+    },
+    {
+      "type": "any",
+      "value": "M1K2KyuRsZeHfIMGjbjncsa764r26QOftMp/6FR2fXMbMf75IZMKmNE28pv24oPjs4do2xb0hbfizfWoPwWhNVjskeyx546KsphCYHWpB0eQT37E2/jCmW8wu7Puwja2kZsUdT7HFj2RZ43nKX7EXUXDzzjBANXlfTcYFgITOsuu0MggJ5zdGOeVmlnx897xvoCUzKUWPiGioEpaiYBnZIwcid/eMHDzCpxmspN6WTCnLFqG5a94k6kPzl5WNF/eIhiaf7ilNjp9g5fGZa5stRhuU2l6KyaHOB+pADLkp25h65RX74bKQiiW1SGuIsQ1nuJRf/MwBGBvafM0or8OwA==",
+      "key": "qrNumeroCuentaOrdenanteCifrada"
+    },
+    {
+      "type": "any",
+      "value": "019f8673-5a13-7469-9f64-dc793a20c4fa",
+      "key": "qrOperacionId"
+    },
+    {
+      "type": "any",
+      "value": "019f8673-5a13-7813-b7f5-1f926285a62f",
+      "key": "qrOperacionDetalleId"
+    },
+    {
+      "type": "any",
+      "value": "019f8673-5a13-7469-9f64-dc793a20c4fa",
+      "key": "qrIdTransaccion"
+    },
+    {
+      "type": "any",
+      "value": "019f8673-5a13-7813-b7f5-1f926285a62f",
+      "key": "qrIdSeguimiento"
+    },
+    {
+      "type": "any",
+      "value": "200",
+      "key": "qrLimiteTransaccional"
+    },
+    {
+      "type": "any",
+      "value": "Tienda Lili",
+      "key": "qrCuentaNombre"
+    },
+    {
+      "type": "any",
+      "value": "******8894",
+      "key": "qrCuentaNumero"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "qrCuentaTipo"
+    }
+  ],
+  "_postman_variable_scope": "environment",
+  "_postman_exported_at": "2026-07-21T20:53:28.979Z",
+  "_postman_exported_using": "Newman/6.2.2"
+}

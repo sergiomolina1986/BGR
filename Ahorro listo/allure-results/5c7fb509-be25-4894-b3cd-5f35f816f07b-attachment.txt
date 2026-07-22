@@ -1,0 +1,7 @@
+{
+  
+  "numeroCuentaDebito": "A1PIGnR7cWzYRiKvASPmWC9Un+RFNSbSrWLTdS6OWGrcGLH/BP5ZxQQpV7wPn4+o5ck5ZwZNx0R7d1Qtvq6/qS1zzVTw6C25VyybXQF5zuN3vySPJMmg8nhSBIqrlspQltrKhnnP9pLa4iWAHym64IeqHAAoBKhFjKrESDquDsSs9+wtG2I4Mvslww8j9wL7qtHQv9a5hri3nnaTo2oPhWh9FsId8H1FSfTNF8Ddi05vvwTUlTNLuTfYymHfURcSU1Pgnmsa/QwcyJvIpYVOPUYL5dGWSkEkGWS151WP1sG9pfvxKzld6Ws8eng+QWV4RokQ9YasEEgSk2ECJcz6sA==",
+  "diaDebito": 10,
+  "valorCuotaMensual": 0.6,
+  "debitoProgramado": true
+}

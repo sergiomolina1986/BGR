@@ -1,0 +1,4 @@
+{
+	"numeroCuenta": "h/thTFHa9kCLCuajj2qTOGVb1JiwDZ0PQoG9iRjY+OvXD4S5+TgDedPfnHsdx3LnQnqpUC2Fbi/WFe67eoiFq4V1LsHfqs4CeV+MAR6Ds7ZPSMk32aefXxgpBinDuY0c2WE=",
+	"nombreDestinatario": ""
+}

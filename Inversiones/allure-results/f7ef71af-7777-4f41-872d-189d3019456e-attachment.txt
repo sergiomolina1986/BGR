@@ -1,0 +1,5 @@
+{
+    "montoInversion": 200,
+    "numeroPeriodosDias": 31,
+    "fechaInicioInversion": "2026-07-20T16:31:55.842Z"
+}

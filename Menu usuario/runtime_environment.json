@@ -1,0 +1,221 @@
+{
+  "id": "auth-crypto-env",
+  "name": "Auth Crypto Environment",
+  "values": [
+    {
+      "key": "authBaseUrl",
+      "value": "https://d154xfyuwcyls.cloudfront.net/authentication",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoUsuario",
+      "value": "UsuarioTest4",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoPassword",
+      "value": "Bgr2026.",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoEmail",
+      "value": "hdlusrtqavs@bgr.com.ec",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoAlias",
+      "value": "Nicolas",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoIdentificacion",
+      "value": "0101672251",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoNombreCompleto",
+      "value": "Herrera Santana Hector Asuncion",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoActivePublicKey",
+      "value": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA78XEfoBkITG/0cp8EWJUzVSI0Y+doIAZdR5Df8WKiy2GO3c7QxXwEPeQaTaF2yNkI3puBeApbKZpDRZtm9/JEvvIvpcnb8lBjetOI4FRzwF9rl70orSSqii+MMGPuz6RHQKA84lOMKJfmRFp4pS9eEmphRpfidJPMnsUfyDcBN13Iq8iR+5uMI3M3aBtwFDusTowjuNqn4ElVm0DVdrum0/lLwpxdUDuL7lG7KLbUCRJ4/GdejB9pAzYEyTt5uPaC/zGqcd3Fms3d1jIBnQCK7zjmXRWvFgxJFaOWB1Wc8Osul1k1xDLWyn6/ynxWhzhzuyJzpc+z76mwCuaH6GKTQIDAQAB",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoActiveKid",
+      "value": "rsa-auth-default",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoSignatureKeyId",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoLoginUsuario",
+      "value": "XKMwKpwVBnlc+KTEF/QJ9R5BLfcO4fB4hjTVep4sxe5Z+fL2wG48+RWRvXT907M+gvnHxWOrT7RVjmUeNqhvRvFRTc3HsXGzRVDcQXB/vW8k3x5yg9YgLosiyRiWpWTS3t1beQK2Fn3QVC/3zS5WPr8UkynnyTvP5oSwTzO+18eNcTHCsrbFQCt/ES4cq2h+c5wMkRnwnBdtrAAnx6HtzhIrrEmKRx8mNCXH0g48rAO5jBn0ziz0VimrSpqBu8vLthIgONf9PktDrNbEwul/I1G2DKNpxd1LRDu3VbhYKaYeiA3hs9s84l1svrkkTclnXL10LYu+rGmy7zNKMonuoA==",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoLoginPassword",
+      "value": "zYrTCGSQfjOsuKNaFkOAr48fHxfdQMIs0OPgJBrafrr7utqVjMzEmp2A/1CoQCh4tzNX9DSWwNaYVod80boMWLHBLNq6rJVF35VwoBicpAClRRZliyvhP7DK3p9W+c1ciJyjsqYpH9YOZR/6Ou2ijP5Y/nXzC+odFrpKiEVLqYkyWRMLuPEa5pgecYSUs6uOmuB0uZbmuP/re4dgAnUimLNIQ/eehSWkjt7ciie9SBznFEHEyvhrn/WMyPR6ZkTGalc/QD49IoKyIfpSh700hCQgJwmccfXctoXVmWLagE/ALfEpNz+UMVM09g1di4QxyIDLRu/BcYGzaNwVYaXR+g==",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoLoginKid",
+      "value": "rsa-auth-default",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoLoginAesWrapped",
+      "value": "JZYQ4z0KXoe5q32HdJfuBqsWd6aIewhfeVT2qHdGqts6wdFSiPsw0qR24rXnNrrWqfPDKqrdKk1O6I36b9SBAHcZi6CPnjd8ifnXt92WWw7aIRm98UD2hw7vqXU4zcw6Twl0VNKz0Jj8ho+boB5dzBPmSANJOJshHZoKQ71cYqLDj5ZzG2Q2p/8w4ERO96OxAaO2r7E5CU8kNW52qMgaZu7JuAAMT2/LLuaLhWVNI9CfadmpJCfPlBSoJUDz59X4yfkqhKQ0gzV4eq6ERWSh++ErA8dv6Po6ie9I4KaffY8ezq9qGAyh6tHDu+C4j6j7/ndrvjv9RGKBBivfqcF5yg==",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoLoginAesRawBase64",
+      "value": "z5OvBKvMmtN1gK4y5E1DzR87aRzKWntJGJI3ofbSmoY=",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoLoginAccessToken",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI0MTAyNzk2NC02YzkwLTRkNDAtOWFlZC1iMjUzN2VkYzFhODciLCJqdGkiOiI2MjE4YTMyMS1lYmExLTQ2OGQtYTU4My05Y2NiNmNhZWZlZGQiLCJzaWQiOiJjc19hZGQ2MjE4OGRhMmY0OWZmYTVhNmIyODE0M2YyZjVlZCIsImNoYW5uZWwiOiJXRUIiLCJ0cmFjZUlkIjoiNTAwN2QzMjItN2Y1Ny00Mjc1LWJlY2YtY2I4ZDM3ODI2ZjY2IiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiVXN1YXJpbyIsImV4cCI6MTc4NDU4NTcyNSwiaXNzIjoiQkdSRGlnaXRhbC5BdXRlbnRpY2FjaW9uIiwiYXVkIjoiQkdSRGlnaXRhbC5BdXRlbnRpY2FjaW9uIn0.rsTZeUg1b3VFIM9ejB5oVqVSn4XoC6Gn6HmJQpmCMqw",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoReplayRefreshToken",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoLatestRefreshToken",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoRefreshCsrfToken",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoRefreshCookieName",
+      "value": "__Secure-BGRDigital.RefreshToken",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoRefreshCsrfCookieName",
+      "value": "__Secure-BGRDigital.RefreshCsrf",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoRefreshKid",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoRefreshAesWrapped",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoRefreshAesRawBase64",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoRefreshAccessToken",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "bgr-csrf",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "fechaActual",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoDispositivoId",
+      "value": "f1e526a5-fea7-4ba3-bdb1-cd655641d82c",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoDispositivoInfo",
+      "value": "Postman Runner",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoSistemaOperativo",
+      "value": "Windows",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoVersionSistemaOperativo",
+      "value": "11",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoVersionApp",
+      "value": "qa-auth-crypto",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoModeloDispositivo",
+      "value": "Desktop",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoSessionId",
+      "value": "f1e526a5-fea7-4ba3-bdb1-cd655641d82c",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoLastRequestId",
+      "value": "fe5448d6-55e5-4c5e-a187-932d222aea37",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoFingerprint",
+      "value": "fp-auth-crypto-bruno",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoCodigoAplicacionPlano",
+      "value": "1",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoCodigoAplicacion",
+      "value": "PWjx2tfKE4FFSt+udroWjTHGwaSOZg9mi7G6cxrsmqoXVmC85jDrNlJ2U9+TuTSxjIDudrCs/jWlxIdSP0pAXc6nk3OagBJffMsTrQEjTiFDhd5SY376l8tEtl7zDaJVWs1JLXbJAGPmq2OU9ZNtOXa71o/kbD+ZfrfcmgoSMHUjRP1hsdgwfcinshsl+JVXBd1abKAszRXPWEFfY8E/LqFnbmq/tNpQnqwD4KW7FuMH+dKf/NIt/wHR/k8vH4PC/3lgk4w87eUvfolU5qvfrJSHNTiKfcp1NMQnzsrn3r8Vqu5L6KUZGUTnMmIDGn38CMEd325+Vf8lfBAHm75t6w==",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoCodigoAplicacionHeaderMode",
+      "value": "rsa-oaep-256",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoFechaCliente",
+      "value": "2026-07-20T22:11:28.002Z",
+      "enabled": true
+    },
+    {
+      "key": "generarCertificadoNombreDestinatarioCifrado",
+      "value": "UzRG6oR7suwLuujxk24xbcH/b91VjhvqLw/CbzhApG/o40t99ijhEjYlzypSzBDHO3t4uqB/VQkXORDVd9YGR/CgtXaX/VqLdEx1KhxWJBfOfkIQlk/gHFeXOZLn9Y+dRkSzTesraNdIDL91utryOUdiysyHhlrY7MBpUgGvI86t+vFouPp2wOD+ItAzgYHOWdl6wrNPzDos/T5MLVFQ+3ZveVIxnrTly7oOVJQ2RpoOKJ7C7Fb4YH+nDtAxdO9JIveHTTbOoKSKLT1rRGqV0qokw2NE+ypc3Ori8roVz7y0/xpB6LpvRe9HdrcIBULzvRT7xVn9Y3Z5dXxZQ5OYcw==",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoLoginEncryptedPayload",
+      "value": "{\"accessToken\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI0MTAyNzk2NC02YzkwLTRkNDAtOWFlZC1iMjUzN2VkYzFhODciLCJqdGkiOiI2MjE4YTMyMS1lYmExLTQ2OGQtYTU4My05Y2NiNmNhZWZlZGQiLCJzaWQiOiJjc19hZGQ2MjE4OGRhMmY0OWZmYTVhNmIyODE0M2YyZjVlZCIsImNoYW5uZWwiOiJXRUIiLCJ0cmFjZUlkIjoiNTAwN2QzMjItN2Y1Ny00Mjc1LWJlY2YtY2I4ZDM3ODI2ZjY2IiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiVXN1YXJpbyIsImV4cCI6MTc4NDU4NTcyNSwiaXNzIjoiQkdSRGlnaXRhbC5BdXRlbnRpY2FjaW9uIiwiYXVkIjoiQkdSRGlnaXRhbC5BdXRlbnRpY2FjaW9uIn0.rsTZeUg1b3VFIM9ejB5oVqVSn4XoC6Gn6HmJQpmCMqw\",\"expiresIn\":300}",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoLoginCryptoSessionId",
+      "value": "cs_add62188da2f49ffa5a6b28143f2f5ed",
+      "enabled": true
+    }
+  ]
+}

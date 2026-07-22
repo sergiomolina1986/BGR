@@ -1,0 +1,9 @@
+{
+    "NumeroCuentaAhorroListo": "hDAW9Y4qtiwxbenAoTXJDb65yt0nN4JHC1i5fSdYjRBkgrTpBtHEZHmhWpT/qo/P2+yJh/YP4I+d1wyM1uKtmwD55ajY5RM7XG5YSjedRerooz1mjIGUkt/Sb4ODUX2At3YbNZJ8pxvq3kmoxw96FVr2yh5Wc4j2GfW1lg0vBmGjx1ZjYaQo7+qkcQZzvqbDNRLo2Y+QqgUlGPU8rbFDcRHNZKcChaziV7RT3v0WrMp5gwjcIVxY5h4MgOHOPc0se1bqIgg6KShEHzvZD+LkvYTeuaPTnQZtQSC9MfrbstSp6VrBB/m0G+A7V0Kg11e9p7XgCsy7bs4Bs59/hxP5BQ==",
+  "numeroCuentaDebito": "A1PIGnR7cWzYRiKvASPmWC9Un+RFNSbSrWLTdS6OWGrcGLH/BP5ZxQQpV7wPn4+o5ck5ZwZNx0R7d1Qtvq6/qS1zzVTw6C25VyybXQF5zuN3vySPJMmg8nhSBIqrlspQltrKhnnP9pLa4iWAHym64IeqHAAoBKhFjKrESDquDsSs9+wtG2I4Mvslww8j9wL7qtHQv9a5hri3nnaTo2oPhWh9FsId8H1FSfTNF8Ddi05vvwTUlTNLuTfYymHfURcSU1Pgnmsa/QwcyJvIpYVOPUYL5dGWSkEkGWS151WP1sG9pfvxKzld6Ws8eng+QWV4RokQ9YasEEgSk2ECJcz6sA==",
+  "diaDebito": 10,
+  "valorCuotaMensual": 0.6,
+  "debitoProgramado": true
+  
+}
+

@@ -1,0 +1,1 @@
+{"esExitoso":false,"codigo":"CFG-TRC-VAL-08707","mensaje":"La operación no existe.","reintentoPermitido":false}

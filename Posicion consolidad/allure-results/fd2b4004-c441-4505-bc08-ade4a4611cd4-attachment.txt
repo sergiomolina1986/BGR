@@ -1,0 +1,8 @@
+pm.test("Login OK", function () {
+    pm.response.to.have.status(200);
+});
+
+// =========================
+// COOKIES
+
+

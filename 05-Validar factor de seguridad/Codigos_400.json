@@ -1,0 +1,136 @@
+{
+  "info": {
+    "_postman_id": "32e230c0-5678-4644-9fbf-16ef1fb74590",
+    "name": "Validar factor de seguridad Codigos 400",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "29460625"
+  },
+  "item": [
+    {
+      "name": "05-validar-factor-seguridad codigos 400",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});",
+              "// Imprimir el comentario en la consola de Newman",
+              "console.log(\"Comentario del caso de prueba: \", pm.iterationData.get(\"Comentario\"));",
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              "const helper = require('./BGRDigital.Autenticacion.Api/AuthCrypto/auth-crypto.js');",
+              "const publicKey = pm.variables.get('authCryptoActivePublicKey');",
+              "const kid = pm.variables.get('authCryptoActiveKid');",
+              "",
+              "if (!publicKey || !kid) {",
+              "  throw new Error('Ejecuta 01-keyset-publico antes de 05-validar-factor-seguridad.');",
+              "}",
+              "",
+              "const operacionId =",
+              "  pm.variables.get('flujoGuardarDatosRecuperacionOperacionId') ||",
+              "  pm.variables.get('flujoRecuperacionOperacionId');",
+              "const operacionDetalleId =",
+              "  pm.variables.get('flujoGuardarDatosRecuperacionOperacionDetalleId') ||",
+              "  pm.variables.get('flujoRecuperacionOperacionDetalleId');",
+              "",
+              "if (!operacionId || !operacionDetalleId) {",
+              "  throw new Error('Faltan flujoRecuperacionOperacionId y/o flujoGuardarDatosRecuperacionOperacionDetalleId. Ejecuta antes 04-guardar-datos-recuperacion-acceso.');",
+              "}",
+              "",
+              "helper.applyStandardHeaders(req, bru);",
+              "",
+              "const identificacionPlano = '0101218006';",
+              "const codigoOtpPlano = pm.environment.get('flujoValidarFactorSeguridadCodigoOtpPlano') || '123456';",
+              "const factorId = Number(pm.variables.get('flujoGuardarDatosRecuperacionFactorId') || pm.environment.get('flujoValidarFactorSeguridadFactorId') || '1');",
+              "",
+              "const identificacionCifrada = helper.rsaEncryptUtf8(identificacionPlano, publicKey);",
+              "const codigoOtpCifrado = helper.rsaEncryptUtf8(codigoOtpPlano, publicKey);",
+              "",
+              "pm.variables.set('flujoValidarFactorSeguridadOperacionId', operacionId);",
+              "pm.variables.set('flujoValidarFactorSeguridadOperacionDetalleId', operacionDetalleId);",
+              "pm.variables.set('flujoValidarFactorSeguridadIdentificacionPlano', identificacionPlano);",
+              "pm.variables.set('flujoValidarFactorSeguridadCodigoOtpPlano', codigoOtpPlano);",
+              "pm.variables.set('flujoValidarFactorSeguridadFactorId', String(factorId));",
+              "pm.variables.set('flujoValidarFactorSeguridadIdentificacionCifrada', identificacionCifrada);",
+              "pm.variables.set('flujoValidarFactorSeguridadCodigoOtpCifrado', codigoOtpCifrado);"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{BGR-DEVICE-FINGERPRINT}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{BGR-SESSION-ID}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{BGR-ID-PETICION}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{BGR-CODIGO-APLICACION}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"identificacion\": \"{{IDENTIFICACION}}\",\n  \"codigoOtp\": \"{{CODIGOOTP}}\",\n  \"factorId\": {{FACTORID}},\n  \"operacionId\": \"{{OPERACIONID}}\",\n  \"operacionDetalleId\": \"{{OPERACIONDETALLEID}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{authBaseUrl}}/api/v1/usuario/validacion-factor-seguridad",
+          "host": [
+            "{{authBaseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "usuario",
+            "validacion-factor-seguridad"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

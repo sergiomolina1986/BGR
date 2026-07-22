@@ -1,0 +1,54 @@
+const refreshToken = pm.environment.get('authCryptoReplayRefreshToken');
+const csrf = pm.environment.get('authCryptoRefreshCsrfToken');
+const kid = pm.environment.get('authCryptoRefreshKid');
+
+if (!refreshToken) {
+    throw new Error("❌ Refresh token vacío");
+}
+
+if (!csrf) {
+    throw new Error("❌ CSRF vacío");
+}
+
+if (!kid) {
+    throw new Error("❌ KID no disponible");
+}
+
+// =========================
+// COOKIE
+// =========================
+
+const cookieHeader =
+    `__Secure-BGRDigital.RefreshToken=${refreshToken}; ` +
+    `__Secure-BGRDigital.RefreshCsrf=${csrf}`;
+
+pm.request.headers.upsert({
+    key: "Cookie",
+    value: cookieHeader
+});
+
+// =========================
+// CSRF HEADER
+// =========================
+
+pm.request.headers.upsert({
+    key: "bgr-csrf",
+    value: csrf
+});
+
+// =========================
+// REQUEST ID (SAFE NEWMAN)
+// =========================
+
+function uuid() {
+    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => {
+        const r = Math.random() * 16 | 0;
+        const v = c === 'x' ? r : (r & 0x3 | 0x8);
+        return v.toString(16);
+    });
+}
+
+pm.request.headers.upsert({
+    key: "bgr-id-peticion",
+    value: uuid()
+});

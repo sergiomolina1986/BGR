@@ -1,0 +1,1 @@
+{"type":"https://tools.ietf.org/html/rfc9110#section-15.5.1","title":"Petición inválida","status":400,"detail":"La petición no cumple con los requisitos de seguridad.","codigoError":"INF-MS-VAL-09002","traceId":"6e37b94d86a4921b07d395600616125a","bgr_peticion_id":"310fb77c-d974-43dc-98b9-bac22520b5e5","clientTraceId":"310fb77c-d974-43dc-98b9-bac22520b5e5"}

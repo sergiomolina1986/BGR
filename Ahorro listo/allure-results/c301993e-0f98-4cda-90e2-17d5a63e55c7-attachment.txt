@@ -1,0 +1,1 @@
+{"esExitoso":false,"codigo":"CUE-DOM-VAL-00203","mensaje":"Debe colocar el número de la cuenta","reintentoPermitido":true}

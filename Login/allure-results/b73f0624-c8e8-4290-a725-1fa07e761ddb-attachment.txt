@@ -1,0 +1,11 @@
+{
+  "kid": "rsa-auth-default",
+  "usuario": "ogR7UUiXy57kfcbbWeSqcPY4JRszCst4I7m2t3sbdn75UzDo72+mtGfNepOgudjA3BuTeczZ7RN6yMeSK11Hb117vlhPjhyFRj2cI+Ay0QD84tSnenhRVLdce5S1I4nzaaNRYq1eZt8nyoT4XyUtUPt1tc0aK9yMS8Vq+B5m9BPc4yE7ilWQ7IeAFF6X82KNxSuHlUMQ1gx7E35mmi/KADKhftx4Wl6D58Bf5T9yVAVA+h0AQHpy2v1b7R6vscA1fyLHrEaTNkmplP2/ndlJGMIhzg4JPtRZDsqOy0zuQAV4q88CS/SnTB2Ib5LQ8XgPpIPokfF6GFv4TU0wHT7YEw==",
+  "password": "hVIA0OCR59/LVUwhgjUhhd8HFrOdRfyFOoTECqVDgbNE/SYWkOc+Ku2unNCP/S5rrWLbcDZK1p1qQwbKcOzqqqcmkd3vzuBGUnIsk6Y4J9buNAzXpixS+vTIKaQ6h3UMjAxsgfaJJujDQzA29yOcPGByxLRhWDBGmpUGzoXwNjdqCP7y/661FK2A8KAPbP7/tFVdombokPIRPiTsa8+mE25xQ64UEx/8ewCYbEu/QuwQKp0FW9LHGjjx7+LnKdM7LHzv5V1PPdafjCZoUZlbr16IkeuKAs8j4z4hxn4rweap5ahV22A107Zo6hGKzwJM6xp3LCJKglNeq/ytgGt5sg==",
+  "auditoria": {
+    "fechaCliente": "2026-07-20T14:35:12.113Z",
+    "dispositivo": {
+      
+    }
+  }
+}

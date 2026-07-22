@@ -1,0 +1,384 @@
+{
+  "info": {
+    "_postman_id": "7160d770-9a6e-47f8-b490-34ced6e982cf",
+    "name": "Validar pin tarjeta",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "29460625",
+    "_collection_link": "https://go.postman.co/collection/29460625-7160d770-9a6e-47f8-b490-34ced6e982cf?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Clave Publica",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json"
+          },
+          {
+            "key": "bgr-codigo-aplicacion",
+            "value": "eSdexAEjaUH3igOinGWa9YOSclRbkgtHV2oqR2AAzQ0KJUUrTAyDHS1O0zn6e08ZnnPwRHwWAOxMupiROTkwIHxAkySHdtj3djh9VNJ5QJk2iB/CkduHfXCBEmtof+P0kPuTxKVjQzrdqC3KXH0pqOmixh3cEEmgou+Z2/xg/eaJAqjg0B5/hQ3fXSv9iIXtD6PzS5Gy+sEptUGElDcVWEV6s919lU4y++zTNIXlcpWePN1Wqm3ZvmJRpHTH5uAYYTFATS6LvcDKsivnFb97DEauhg1FVGiwI12KJQ4xsEY4O8uBUmmucr66HXjito8bNQDdqQDvvWv/tRp6cg0YWg=="
+          },
+          {
+            "key": "bgr-device-fingerprint",
+            "value": "fp-auth-crypto-bruno"
+          },
+          {
+            "key": "bgr-id-peticion",
+            "value": "b6d798e4-095b-4a05-ae4c-f7b4cd7be09b"
+          },
+          {
+            "key": "bgr-session-id",
+            "value": "aa63047b-c702-4f6a-aaa8-79636c30c922"
+          }
+        ],
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/authentication/.well-known/jwks.json",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "authentication",
+            ".well-known",
+            "jwks.json"
+          ]
+        },
+        "description": "Generated from cURL: curl --request GET \\\r\n  --url https://d154xfyuwcyls.cloudfront.net/authentication/.well-known/jwks.json \\\r\n  --header 'accept: application/json' \\\r\n  --header 'bgr-codigo-aplicacion: eSdexAEjaUH3igOinGWa9YOSclRbkgtHV2oqR2AAzQ0KJUUrTAyDHS1O0zn6e08ZnnPwRHwWAOxMupiROTkwIHxAkySHdtj3djh9VNJ5QJk2iB/CkduHfXCBEmtof+P0kPuTxKVjQzrdqC3KXH0pqOmixh3cEEmgou+Z2/xg/eaJAqjg0B5/hQ3fXSv9iIXtD6PzS5Gy+sEptUGElDcVWEV6s919lU4y++zTNIXlcpWePN1Wqm3ZvmJRpHTH5uAYYTFATS6LvcDKsivnFb97DEauhg1FVGiwI12KJQ4xsEY4O8uBUmmucr66HXjito8bNQDdqQDvvWv/tRp6cg0YWg==' \\\r\n  --header 'bgr-device-fingerprint: fp-auth-crypto-bruno' \\\r\n  --header 'bgr-id-peticion: b6d798e4-095b-4a05-ae4c-f7b4cd7be09b' \\\r\n  --header 'bgr-session-id: aa63047b-c702-4f6a-aaa8-79636c30c922'"
+      },
+      "response": []
+    },
+    {
+      "name": "02-obtener-opciones-recuperacion-acceso Copy",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "const body = pm.response.json();",
+              "pm.variables.set('flujoOpcionesRecuperacionLastResponseBody', JSON.stringify(body));",
+              "",
+              "// Tests",
+              "pm.test('obtener-opciones-recuperacion-acceso responde 200', function() {",
+              "  pm.expect(pm.response.code).to.equal(200);",
+              "});",
+              "",
+              "pm.test('respuesta es un Resultado exitoso', function() {",
+              "  const body = pm.response.json();",
+              "  pm.expect(body).to.be.an('object');",
+              "  pm.expect(body.esExitoso).to.equal(true);",
+              "  pm.expect(body.clasificacionCifrado).to.equal('C');",
+              "});",
+              "",
+              "pm.test('incluye estructura de opciones de recuperación', function() {",
+              "  const body = pm.response.json();",
+              "  const value = body.data || body.valor || body.Value || body.Valor;",
+              "",
+              "  pm.expect(value).to.be.an('object');",
+              "  pm.expect(value.permiteOnboarding ?? value.PermiteOnboarding).to.be.a('boolean');",
+              "  pm.expect(value.permitePin ?? value.PermitePin).to.be.a('boolean');",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"identificacion\": \"{{flujoOpcionesRecuperacionIdentificacionCifrada}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/authentication/api/v1/usuario/obtener-opciones-recuperacion-acceso",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "authentication",
+            "api",
+            "v1",
+            "usuario",
+            "obtener-opciones-recuperacion-acceso"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "03-validar-pin-tarjeta",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "const body = pm.response.json();",
+              "",
+              "const value =",
+              "    body.data ||",
+              "    body.valor ||",
+              "    body.Value ||",
+              "    body.Valor ||",
+              "    {};",
+              "",
+              "// ==========================================",
+              "// GUARDAR VARIABLES",
+              "// ==========================================",
+              "",
+              "pm.environment.set(",
+              "    'flujoValidarPinLastResponseBody',",
+              "    JSON.stringify(body)",
+              ");",
+              "",
+              "pm.environment.set(",
+              "    'flujoRecuperacionOperacionId',",
+              "    value.operacionId ||",
+              "    value.OperacionId ||",
+              "    ''",
+              ");",
+              "",
+              "pm.environment.set(",
+              "    'flujoGuardarDatosUsuarioOperacionId',",
+              "    value.operacionId ||",
+              "    value.OperacionId ||",
+              "    ''",
+              ");",
+              "",
+              "pm.environment.set(",
+              "    'flujoRecuperacionOperacionDetalleId',",
+              "    value.operacionDetalleId ||",
+              "    value.OperacionDetalleId ||",
+              "    ''",
+              ");",
+              "",
+              "// ==========================================",
+              "// LOGS",
+              "// ==========================================",
+              "",
+              "console.log(",
+              "    'OPERACION ID:',",
+              "    pm.environment.get(",
+              "        'flujoGuardarDatosUsuarioOperacionId'",
+              "    )",
+              ");",
+              "",
+              "console.log(",
+              "    'OPERACION DETALLE ID:',",
+              "    pm.environment.get(",
+              "        'flujoRecuperacionOperacionDetalleId'",
+              "    )",
+              ");",
+              "",
+              "// ==========================================",
+              "// TESTS",
+              "// ==========================================",
+              "",
+              "pm.test(",
+              "    'validar-pin-tarjeta responde 200',",
+              "    function () {",
+              "",
+              "        pm.expect(",
+              "            pm.response.code",
+              "        ).to.equal(200);",
+              "    }",
+              ");",
+              "",
+              "pm.test(",
+              "    'respuesta es Resultado exitoso',",
+              "    function () {",
+              "",
+              "        pm.expect(body)",
+              "            .to.be.an('object');",
+              "",
+              "        pm.expect(body.esExitoso)",
+              "            .to.equal(true);",
+              "    }",
+              ");",
+              "",
+              "pm.test(",
+              "    'retorna operacionId y operacionDetalleId',",
+              "    function () {",
+              "",
+              "        pm.expect(value)",
+              "            .to.be.an('object');",
+              "",
+              "        pm.expect(",
+              "            value.operacionId ??",
+              "            value.OperacionId",
+              "        ).to.be.a('string');",
+              "",
+              "        pm.expect(",
+              "            value.operacionDetalleId ??",
+              "            value.OperacionDetalleId",
+              "        ).to.be.a('string');",
+              "    }",
+              ");",
+              "",
+              "pm.test(",
+              "    'guarda variable flujoGuardarDatosUsuarioOperacionId',",
+              "    function () {",
+              "",
+              "        pm.expect(",
+              "            pm.environment.get(",
+              "                'flujoGuardarDatosUsuarioOperacionId'",
+              "            )",
+              "        ).to.not.be.empty;",
+              "    }",
+              ");"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"factorFlujoId\": 1,\n  \"claveTarjeta\": \"{{flujoValidarPinClaveTarjetaCifrada}}\",\n  \"identificacion\": \"{{flujoValidarPinIdentificacionCifrada}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/authentication/api/v1/usuario/validar-pin-tarjeta",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "authentication",
+            "api",
+            "v1",
+            "usuario",
+            "validar-pin-tarjeta"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "identificacion": "cEX5hgbznGU9iib2Up9vYBqPbYtRh85HD7GXnbA8UBh/hTTzhSD24E/f09SsseMush3pBGcn8n1mbmALtxE3axXcYJciy9qRdh2ZUOBP8IM/Kx+pZLfrm77pJoM2sWIilx2hZAdRfI+RBNNgZ5rIPtZFMK3QJLmgN7D3hYzanTgTSFKF//unINT1bS5RVS+YCcQ5mRBkByDoky5yLAmZ90pi6htIatqVxEm/E3U0DcqUqBF2BLZ+W+Rayorq/srvs2nMSyiPxBpiOLNI7GM+PoJX7RLNfcAswMVvAU4tqQvWKrFVMdOChyBAlxO+0HRexvnK3V2WR6inmX62SFvivQ==",
+ 
+  "factorId": 1,
+  "operacionId": "",
+  "operacionDetalleId": ""
+}

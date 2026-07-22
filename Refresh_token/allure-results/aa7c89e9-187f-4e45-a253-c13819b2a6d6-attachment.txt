@@ -1,0 +1,1 @@
+{"esExitoso":false,"codigo":"AUTH-API-VAL-01005","mensaje":"La petición no cumple con los requisitos de seguridad.","reintentoPermitido":false}

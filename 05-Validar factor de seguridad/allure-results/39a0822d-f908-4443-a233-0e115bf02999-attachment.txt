@@ -1,0 +1,7 @@
+{
+  "identificacion": "",
+  "codigoOtp": "1111",
+  "factorId": 1,
+  "operacionId": "",
+  "operacionDetalleId": "019e518b-9421-77d0-a9a1-eae2c3213873"
+}

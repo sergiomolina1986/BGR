@@ -1,0 +1,4 @@
+{
+  "operacionId": "{{flujoRestaurarClaveOperacionId}}",
+  "operacionDetalleId": "{{flujoRestaurarClaveOperacionDetalleId}}"
+}

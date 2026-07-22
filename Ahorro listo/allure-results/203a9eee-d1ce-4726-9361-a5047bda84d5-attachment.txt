@@ -1,0 +1,5 @@
+{
+  "codigo": "wtqlsXyWGWTYIyUqhqsi0Y8G1P3X3qx5gxxvvQaMqiHSq6shgoKzme9SCw39EUqRnAxgyydZcFxOCDCl5JJ5ZCs3BTbPq/KlIliDlZ1s7/BaXI9sMD9PP/EXkXUZyu7xD6Hy5vPuLxGFEvJ/oujXWaY9xgoff1FoZw46CX+8u3tiEK+3K4qlVpFrE8U5zqo1q9dgB/tpo1PHzLM8uXLzDeUDTfXt2ZDZAYSO26UIV/MBajQOnK7KU/VRGr6Ic609dCEZhrsafPH0Nfd3+EDO5mV6T98+n8o2G+nqdpDgbSigcNCEg4v6ILY9YdzQC25tupgiYzsclLNMo5JLNoXUkA==",
+  "operacionId": "{{operacionId}}",
+  "operacionDetalleId": "{{operacionDetalleId}}"
+}

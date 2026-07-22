@@ -1,0 +1,2 @@
+level: log, messages: operacionId:,019f47e0-0de1-7ce9-abb8-6562fbbc6d40
+level: log, messages: operacionDetalleId:,019f47e0-0de1-73ba-b462-1304b0a5a7af

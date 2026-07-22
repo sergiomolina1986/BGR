@@ -1,0 +1,46 @@
+if (pm.environment.get("authCryptoRefreshReady") !== "true") {
+    throw new Error("❌ Login no inicializado correctamente");
+}
+
+const refreshToken = pm.environment.get("authCryptoReplayRefreshToken");
+const csrf = pm.environment.get("authCryptoRefreshCsrfToken");
+const kid = pm.environment.get("authCryptoRefreshKid");
+
+if (!refreshToken || !csrf || !kid) {
+    throw new Error("❌ Contexto crypto incompleto en refresh");
+}
+
+// =========================
+// COOKIE HEADER
+// =========================
+
+const cookieHeader =
+    `__Secure-BGRDigital.RefreshToken=${refreshToken}; ` +
+    `__Secure-BGRDigital.RefreshCsrf=${csrf}`;
+
+pm.request.headers.upsert({
+    key: "Cookie",
+    value: cookieHeader
+});
+
+pm.request.headers.upsert({
+    key: "bgr-csrf",
+    value: csrf
+});
+
+// =========================
+// REQUEST ID
+// =========================
+
+function uuid() {
+    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => {
+        const r = Math.random() * 16 | 0;
+        const v = c === 'x' ? r : (r & 0x3 | 0x8);
+        return v.toString(16);
+    });
+}
+
+pm.request.headers.upsert({
+    key: "bgr-id-peticion",
+    value: uuid()
+});

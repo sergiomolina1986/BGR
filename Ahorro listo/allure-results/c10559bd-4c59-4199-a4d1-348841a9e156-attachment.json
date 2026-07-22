@@ -1,0 +1,16 @@
+{
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "BGR-DEVICE-FINGERPRINT": "fp-auth-crypto-bruno",
+    "BGR-SESSION-ID": "7ad15cba-a3c1-4a36-8df8-2f3048fab3a8",
+    "BGR-ID-PETICION": "310fb77c-d974-43dc-98b9-bac22520b5e5",
+    "BGR-CODIGO-APLICACION": "XD4RS9gG9jlC8XR2ufNgCYEAgvswf893k1AawMZNzfEeuIxEDUflRinxNHJR3g/pzCd21f4OnmqGIOIp8INuKSHjMdefVg4VifYaucOlxnxZu+rQSXlLIdFfoMPLdTKZTVvDujrQ2oQKcry6QxtMoPSeAg21XyrXVA90o0M/4AiCJAH/2zGkVFJne3JUDWfye68II+6dp7Kn+JW/OgAV9Iff9KpDMyLMB/zk/8ibwx0fvqIM3L+dlnlTg+eEDKj4Fr1vwFGcprctLJIZcwhbyUA3exOoJvnZR8Gzda5XEFsKf9lzs3+iUbZYloWtgxf90DWMLIHXo3Sd9dFrVUKcdA==",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI0MTAyNzk2NC02YzkwLTRkNDAtOWFlZC1iMjUzN2VkYzFhODciLCJqdGkiOiI3MTVlNmNlNy01ZjViLTRlODMtYmVmZS0yZjdhZGI1N2FhNzMiLCJzaWQiOiJjc19lNTE2MjE1N2E4ZDg0NjM5OTU3ZDA1OWUxYzcyNmI0OSIsImNoYW5uZWwiOiJXRUIiLCJ0cmFjZUlkIjoiYjgyOTgwZTEtMjU1My00Yzg3LWJkMDgtOTE1OWZmODE4MTg5IiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiVXN1YXJpbyIsImV4cCI6MTc4MzYxOTcyOSwiaXNzIjoiQkdSRGlnaXRhbC5BdXRlbnRpY2FjaW9uIiwiYXVkIjoiQkdSRGlnaXRhbC5BdXRlbnRpY2FjaW9uIn0.rZwR8-JGvggu3yv65qdliKEATJShafYWtVleQtz5hbc",
+    "User-Agent": "PostmanRuntime/7.39.1",
+    "Cache-Control": "no-cache",
+    "Postman-Token": "37ca4a0c-c13d-4213-817e-d5b4eed97f13",
+    "Host": "d154xfyuwcyls.cloudfront.net",
+    "Accept-Encoding": "gzip, deflate, br",
+    "Connection": "keep-alive",
+    "Content-Length": "528"
+}

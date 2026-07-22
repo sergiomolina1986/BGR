@@ -1,0 +1,106 @@
+{
+  "info": {
+    "_postman_id": "d6bd0ffe-4200-47ef-96ff-f6ef0b314f21",
+    "name": "Codigo 400",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "29460625"
+  },
+  "item": [
+    {
+      "name": "03-validar-pin-tarjeta codigos 400",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});",
+              "",
+              "// Imprimir el comentario en la consola de Newman",
+              "console.log(\"Comentario del caso de prueba: \", pm.iterationData.get(\"Comentario\"));"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{BGR-DEVICE-FINGERPRINT}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{BGR-SESSION-ID}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{BGR-ID-PETICION}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{BGR-CODIGO-APLICACION}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"factorFlujoId\":\"{{FACTORFLUJOID}}\",\n  \"claveTarjeta\": \"{{CLAVETARJETA}}\",\n  \"identificacion\": \"{{IDENTIFICACION}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/authentication/api/v1/usuario/validar-pin-tarjeta",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "authentication",
+            "api",
+            "v1",
+            "usuario",
+            "validar-pin-tarjeta"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

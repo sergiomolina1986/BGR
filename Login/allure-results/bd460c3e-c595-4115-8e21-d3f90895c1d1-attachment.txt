@@ -1,0 +1,1 @@
+{"esExitoso":false,"codigo":"AUTH-API-VAL-01001","mensaje":"Usuario no encontrado","reintentoPermitido":false}

@@ -1,0 +1,5 @@
+const fechaISO = new Date().toISOString();
+
+pm.variables.set("fechaActual", fechaISO);
+
+console.log("Fecha generada:", fechaISO);

@@ -1,0 +1,53 @@
+pm.test("Login OK", function () {
+    pm.response.to.have.status(200);
+});
+
+// =========================
+// COOKIES
+// =========================
+
+const cookies = pm.response.headers
+    .all()
+    .filter(h => h.key.toLowerCase() === "set-cookie")
+    .map(h => h.value)
+    .join("; ");
+
+const refreshMatch = cookies.match(/__Secure-BGRDigital\.RefreshToken=([^;]+)/);
+const csrfMatch = cookies.match(/__Secure-BGRDigital\.RefreshCsrf=([^;]+)/);
+
+if (!refreshMatch || !csrfMatch) {
+    throw new Error("❌ Cookies de login incompletas");
+}
+
+// =========================
+// TOKENS BASE
+// =========================
+
+pm.environment.set("authCryptoReplayRefreshToken", decodeURIComponent(refreshMatch[1]));
+pm.environment.set("authCryptoLatestRefreshToken", decodeURIComponent(refreshMatch[1]));
+
+pm.environment.set("authCryptoRefreshCsrfToken", decodeURIComponent(csrfMatch[1]));
+pm.environment.set("bgr-csrf", decodeURIComponent(csrfMatch[1]));
+
+// =========================
+// 🔥 CRÍTICO: KID SINCRONIZADO
+// =========================
+
+pm.environment.set(
+    "authCryptoRefreshKid",
+    pm.environment.get("authCryptoLoginKid")
+);
+
+pm.environment.set(
+    "authCryptoActiveKid",
+    pm.environment.get("authCryptoLoginKid")
+);
+
+pm.environment.set("authCryptoRefreshReady", "true");
+
+const comentario = pm.iterationData.get("Comentario") || "Caso sin nombre";
+
+
+
+// Adjunta el comentario al reporte
+console.log("Caso de prueba:", comentario);

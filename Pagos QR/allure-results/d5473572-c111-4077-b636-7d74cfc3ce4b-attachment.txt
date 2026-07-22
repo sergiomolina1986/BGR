@@ -1,0 +1,8 @@
+{
+"operacionId":"951eb9ed-65be-46b7-af5d-8f305e49d6b0",
+"operacionDetalleId":"30af8ffe-7a33-49ae-8f48-39c99fd4c958",
+"monto":1,
+"descripcion":"National",
+"numeroCuentaOrdenante":"",
+"codigoTipoCuentaOrdenante":"CA"
+}

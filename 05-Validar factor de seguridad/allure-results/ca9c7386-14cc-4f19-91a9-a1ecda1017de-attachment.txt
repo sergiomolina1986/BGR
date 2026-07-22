@@ -1,0 +1,35 @@
+const helper = require('./BGRDigital.Autenticacion.Api/AuthCrypto/auth-crypto.js');
+const publicKey = pm.variables.get('authCryptoActivePublicKey');
+const kid = pm.variables.get('authCryptoActiveKid');
+
+if (!publicKey || !kid) {
+  throw new Error('Ejecuta 01-keyset-publico antes de 05-validar-factor-seguridad.');
+}
+
+const operacionId =
+  pm.variables.get('flujoGuardarDatosRecuperacionOperacionId') ||
+  pm.variables.get('flujoRecuperacionOperacionId');
+const operacionDetalleId =
+  pm.variables.get('flujoGuardarDatosRecuperacionOperacionDetalleId') ||
+  pm.variables.get('flujoRecuperacionOperacionDetalleId');
+
+if (!operacionId || !operacionDetalleId) {
+  throw new Error('Faltan flujoRecuperacionOperacionId y/o flujoGuardarDatosRecuperacionOperacionDetalleId. Ejecuta antes 04-guardar-datos-recuperacion-acceso.');
+}
+
+helper.applyStandardHeaders(req, bru);
+
+const identificacionPlano = '0101218006';
+const codigoOtpPlano = pm.environment.get('flujoValidarFactorSeguridadCodigoOtpPlano') || '123456';
+const factorId = Number(pm.variables.get('flujoGuardarDatosRecuperacionFactorId') || pm.environment.get('flujoValidarFactorSeguridadFactorId') || '1');
+
+const identificacionCifrada = helper.rsaEncryptUtf8(identificacionPlano, publicKey);
+const codigoOtpCifrado = helper.rsaEncryptUtf8(codigoOtpPlano, publicKey);
+
+pm.variables.set('flujoValidarFactorSeguridadOperacionId', operacionId);
+pm.variables.set('flujoValidarFactorSeguridadOperacionDetalleId', operacionDetalleId);
+pm.variables.set('flujoValidarFactorSeguridadIdentificacionPlano', identificacionPlano);
+pm.variables.set('flujoValidarFactorSeguridadCodigoOtpPlano', codigoOtpPlano);
+pm.variables.set('flujoValidarFactorSeguridadFactorId', String(factorId));
+pm.variables.set('flujoValidarFactorSeguridadIdentificacionCifrada', identificacionCifrada);
+pm.variables.set('flujoValidarFactorSeguridadCodigoOtpCifrado', codigoOtpCifrado);

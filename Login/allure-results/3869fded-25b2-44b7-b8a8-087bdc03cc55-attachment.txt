@@ -1,0 +1,2 @@
+level: log, messages: Fecha generada:,2026-07-20T14:35:12.717Z
+level: log, messages: Caso de prueba:,Enviar vacio bgr-device-fingerprint

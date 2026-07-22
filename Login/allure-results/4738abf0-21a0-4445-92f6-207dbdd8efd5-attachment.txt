@@ -1,0 +1,2 @@
+level: log, messages: Fecha generada:,2026-07-20T14:35:12.113Z
+level: log, messages: Caso de prueba:,Enviar erroneo bgr-codigo-aplicación

@@ -1,0 +1,2 @@
+level: log, messages: Nuevo operacionId:,
+level: log, messages: Nuevo operacionDetalleId:,

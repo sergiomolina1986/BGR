@@ -1,0 +1,266 @@
+{
+  "id": "auth-crypto-env",
+  "name": "Auth Crypto Environment",
+  "values": [
+    {
+      "type": "any",
+      "value": "https://d154xfyuwcyls.cloudfront.net/authentication",
+      "key": "authBaseUrl"
+    },
+    {
+      "type": "any",
+      "value": "Ccprueba65",
+      "key": "authCryptoUsuario"
+    },
+    {
+      "type": "any",
+      "value": "Bgr2026.",
+      "key": "authCryptoPassword"
+    },
+    {
+      "type": "any",
+      "value": "hdlusrtqavs@bgr.com.ec",
+      "key": "authCryptoEmail"
+    },
+    {
+      "type": "any",
+      "value": "Nicolas",
+      "key": "authCryptoAlias"
+    },
+    {
+      "type": "any",
+      "value": "0101403723",
+      "key": "authCryptoIdentificacion"
+    },
+    {
+      "type": "any",
+      "value": "Herrera Santana Hector Asuncion",
+      "key": "authCryptoNombreCompleto"
+    },
+    {
+      "type": "any",
+      "value": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA78XEfoBkITG/0cp8EWJUzVSI0Y+doIAZdR5Df8WKiy2GO3c7QxXwEPeQaTaF2yNkI3puBeApbKZpDRZtm9/JEvvIvpcnb8lBjetOI4FRzwF9rl70orSSqii+MMGPuz6RHQKA84lOMKJfmRFp4pS9eEmphRpfidJPMnsUfyDcBN13Iq8iR+5uMI3M3aBtwFDusTowjuNqn4ElVm0DVdrum0/lLwpxdUDuL7lG7KLbUCRJ4/GdejB9pAzYEyTt5uPaC/zGqcd3Fms3d1jIBnQCK7zjmXRWvFgxJFaOWB1Wc8Osul1k1xDLWyn6/ynxWhzhzuyJzpc+z76mwCuaH6GKTQIDAQAB",
+      "key": "authCryptoActivePublicKey"
+    },
+    {
+      "type": "any",
+      "value": "rsa-auth-default",
+      "key": "authCryptoActiveKid"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "authCryptoSignatureKeyId"
+    },
+    {
+      "type": "any",
+      "value": "ojBsTKOU7MPZ3Q6J9vLoDqibcBf4WVWGpYF5kBroigetAdDPgcH1OFUP+PVxlekEj9zSpe4omkRXW6wqTzH9dMTaIRvSd+73NXZpsl4n1NYPIv/N2ngC+NdMMRRfExj2iL22FUS4ZgSG/eeECsjXX6dhGr7ZCuURECC2F/aQCE92BaVA5bN4c+oG2DFMzGa6myr5vP8v4ZKOZJXWT1mte6bLFvtvXUT6LLk/0N04hc/jr3q78A+ENiHJUR3Ov7qeTrqEvqx4LAukFK+0CNrlNKnUSBJrR2vnes0jDX7lVZ0VkJlWTEnL+BrVhPtUPOigGGza5nCvcINtzG1lbJ31Yw==",
+      "key": "authCryptoLoginUsuario"
+    },
+    {
+      "type": "any",
+      "value": "G5UaQSmncto9JM27OS609bZ5PqRWot2t6I6UY+e7D8pbbAS/R9Wl15Xgzvx/oX0TD3SYLh8WJSp8rSZ7oyoo9xMYIOJN6+0e19ImfjCjojadqG9KmAKJ5VeEkws7KjtQA31zl7oGtKpYSdxUkJBKEpWsvajjRUCipwrirYqt1BFK9PH4+GSFMeamX5taBe8RpfkugTJejI9e4ZOT75gL+2CDUOQ1zYdcGMVEgrD6rLAKru8EL6MzxQ6Os3INenl71pCtf/gkr4VfUK7ar2oxKeelA9nSkKm3EwarQ+mOHh3+mSsfthNXnC127xXcRWHqUMdMDlL4ww2MsFL0DSXQNQ==",
+      "key": "authCryptoLoginPassword"
+    },
+    {
+      "type": "any",
+      "value": "rsa-auth-default",
+      "key": "authCryptoLoginKid"
+    },
+    {
+      "type": "any",
+      "value": "1RMEJuvMfC+0U/f/+3HP+sjwZe9vkUPX2M0C6EqV3Bi+QhM1OCLmOUxX8RHgvdntp547gvWb3TiFbXAELRwuUoumxOzzxmjXgKrVWtMqfcO4PxvDvCHBUUrPtGkNA+jVRQhWMweoYxCVR30WtR6A2aIHKFhwQUty5zl954ZurSCCIeRHszVv1iyx2EVy9upvFE71RF7qT8MplQgQHeBO8vb0z1Lf2trUgjpPbSfVV5FqpBWXI8jL9VJ54sXbLehicZwl8g2cKkYAVASeoL8zsbOc379YzPs3t1sMAkf3n8lLSrHB2ICqaR6QgL15KDaCoK41ZfTaUyoaMDEbshZ4hA==",
+      "key": "authCryptoLoginAesWrapped"
+    },
+    {
+      "type": "any",
+      "value": "TfhH6wl+yXTBcPOybJJPs2qkm/OC1x94MX2xV330TXc=",
+      "key": "authCryptoLoginAesRawBase64"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "authCryptoLoginAccessToken"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "authCryptoReplayRefreshToken"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "authCryptoLatestRefreshToken"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "authCryptoRefreshCsrfToken"
+    },
+    {
+      "type": "any",
+      "value": "__Secure-BGRDigital.RefreshToken",
+      "key": "authCryptoRefreshCookieName"
+    },
+    {
+      "type": "any",
+      "value": "__Secure-BGRDigital.RefreshCsrf",
+      "key": "authCryptoRefreshCsrfCookieName"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "authCryptoRefreshKid"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "authCryptoRefreshAesWrapped"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "authCryptoRefreshAesRawBase64"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "authCryptoRefreshAccessToken"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "bgr-csrf"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "fechaActual"
+    },
+    {
+      "type": "any",
+      "value": "720fcecb-6583-4a3c-a380-7ebf5f6e61e5",
+      "key": "authCryptoDispositivoId"
+    },
+    {
+      "type": "any",
+      "value": "Postman Runner",
+      "key": "authCryptoDispositivoInfo"
+    },
+    {
+      "type": "any",
+      "value": "Windows",
+      "key": "authCryptoSistemaOperativo"
+    },
+    {
+      "type": "any",
+      "value": "11",
+      "key": "authCryptoVersionSistemaOperativo"
+    },
+    {
+      "type": "any",
+      "value": "qa-auth-crypto",
+      "key": "authCryptoVersionApp"
+    },
+    {
+      "type": "any",
+      "value": "Desktop",
+      "key": "authCryptoModeloDispositivo"
+    },
+    {
+      "type": "any",
+      "value": "720fcecb-6583-4a3c-a380-7ebf5f6e61e5",
+      "key": "authCryptoSessionId"
+    },
+    {
+      "type": "any",
+      "value": "6bef8982-775e-488e-91db-67cb2af01f60",
+      "key": "authCryptoLastRequestId"
+    },
+    {
+      "type": "any",
+      "value": "fp-auth-crypto-bruno",
+      "key": "authCryptoFingerprint"
+    },
+    {
+      "type": "any",
+      "value": "1",
+      "key": "authCryptoCodigoAplicacionPlano"
+    },
+    {
+      "type": "any",
+      "value": "W9czlgqKtWPyzStBLl4ZTH18hR+jx9v1zmB835iU/dtfve4qj7PInLAgPT8pxQwo5o4eqpgaML15C0cM1tIDpRipkX4YMmQoYLmSp9531DFlZqqpUNQ559RCIT3hCIiFhxbKFZpkWr2zT/Q9whvVwxL9wk3WVNl2aPZWpHL/VwKJJs/e4Ts66pZTtJnzHPwV2T+IigYaFpK3QDgOSLYFFqMyYeNu/cPz9GaM5Dez4jW1IOZuNMyhscF/2WkAdvvO4CqgFZ71uP/gw8pbMoNadOWSGokez1Sl+5sARtgn8HRZMj3PaASrEXhFTKvb6M0BKXPwSrXCv36eNDXF9Z03UQ==",
+      "key": "authCryptoCodigoAplicacion"
+    },
+    {
+      "type": "any",
+      "value": "rsa-oaep-256",
+      "key": "authCryptoCodigoAplicacionHeaderMode"
+    },
+    {
+      "type": "any",
+      "value": "2026-05-28T21:26:39.675Z",
+      "key": "authCryptoFechaCliente"
+    },
+    {
+      "type": "any",
+      "value": "XS0o2fKptDPNkpisxB7zQj4oIbS1C2WEO5ySLZ01eg+LRbsEoJgkLrbgFrTf+DciREgz8mDewA5zbX1mfV2ICNghKz6tBTHsnrV4DBUhZjUYRuSea5G8F5qwZQYA+feALbClHcmyuM1aXj0sF3FHgx3HntWwc6NXRS/Bfd48NfIxehqDNtK2ZdEjrxP1ZLLptR2PJm9Xc4o1OkpIDrsfw0VaThu+PE56S88S1nWngMiO9hvVlSFnNmqGX8i+OXpoxxgdKzaX+48/0/WNJ1CsSoeI9H4Sz3OvxJVmdb4crDBCL9wJpoThlvvrI8PY9USh8Gw0DyTXZoTCvNSqzocJmA==",
+      "key": "flujoOpcionesRecuperacionIdentificacionCifrada"
+    },
+    {
+      "type": "any",
+      "value": "Tq8LHsDrwZ+rGNKJ02ciNKLJ+0jYG1xYJ96qadpD0eg5Y3vqoq2EdiKSztNU3Fa91ShzVTHYS33Cb7N/2FoseI5fbGvZGpdmcWfTNJ/x18ihe/CmZi0xD50ZTIeU+Qakk3egW1MLtBWzq/WTGjs5kDVfhtYyh+85GwIwEiCqVGDBTw1uw/u2nZuBpVIIoplvRsDxCztl700jey5Sek9DAl/93rCwU8PpRCy1iGviMevYIbH7WF5rmMRsZ+x/OXmReZdofUxBa5LVFxK9r6SsVu3eisWQrPZmcBKZj3JjamwSYOAQm/52YK2OG60su/5JF2yD8vc3/N2KpXpEj2e+Eg==",
+      "key": "flujoGuardarDatosUsuarioIdentificacionCifrada"
+    },
+    {
+      "type": "any",
+      "value": "1",
+      "key": "flujoValidarPinFactorFlujoId"
+    },
+    {
+      "type": "any",
+      "value": "0101403723",
+      "key": "flujoValidarPinIdentificacionPlano"
+    },
+    {
+      "type": "any",
+      "value": "1234",
+      "key": "flujoValidarPinClaveTarjetaPlano"
+    },
+    {
+      "type": "any",
+      "value": "uclja19/hn+yd5SOrzZtkct5W/hOdYYOTYCbw49Tl1N/AKBLGDzrKoA5rlG5H3Vf4+hRUrGe0q24Q67ax3QUBXTtlz6pLXq+JOKq9Vabug1JHqRmSGXhEzWXKVVMTnEA5bAaJxATroKGfuaI73OfOct/6+i/4WP77PKPG2X2ntO0aRtZAn3M4hwd3nFTSeyEaVyQKCsP/w7fl+jTWHWr7jz2U44yzlWQ23Q18UmdxtGR3RSOn63leruONFC1kQlf8wVZ18wwrFUN9UsJy32zZyKHczlfoNK0rwCXBDPmt3MSLm5sLy+vraM4fmZmTdMebSDezbJMiNEvUNSCWVZ6Vg==",
+      "key": "flujoValidarPinIdentificacionCifrada"
+    },
+    {
+      "type": "any",
+      "value": "Mi7LXUNykYaaSkOdHymwfwdmbi8gea765BeUNhEFJCYpNabaFingB5a1qMO7MSwY/rhUNqGhhTbiLiXb1TU5pp4JpWCtXjF4BdSQ6eFIr9HWkidm/rQzu04FH0WNN2lpPwj55tDKWTQ0FCNaFa2YOGvTSpewP/1rrhfnzc2MSjWotAoywj0K6I7h31tjwm87O8bu0R2r31kwgHenezkGul1OqU7lIxxupamFq1K5wzEBhalnvVSzBmYj0kp4Wymn7CnZM5x0j1kD5UmViVvMGHcKRdoH8I3iYtTRHPyryCI6lKT+cfwQ2awI5qcN2NZHAes44kBMuM0FgCb1JCTGtw==",
+      "key": "flujoValidarPinClaveTarjetaCifrada"
+    },
+    {
+      "type": "any",
+      "value": "{\"esExitoso\":false,\"codigo\":\"VPT-API-VAL-08888\",\"mensaje\":\"PIN ingresado incorrecto. Por favor verifica que estés colocando el PIN correcto, recuerda que debes colocar la clave de tu primera tarjeta de débito.\",\"reintentoPermitido\":false}",
+      "key": "flujoValidarPinLastResponseBody"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "flujoRecuperacionOperacionId"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "flujoRecuperacionOperacionDetalleId"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "flujoGuardarDatosUsuarioOperacionId"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "flujoGuardarDatosUsuarioOperacionDetalleId"
+    }
+  ]
+}

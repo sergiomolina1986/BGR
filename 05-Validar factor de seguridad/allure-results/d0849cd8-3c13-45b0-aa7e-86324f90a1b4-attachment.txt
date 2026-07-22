@@ -1,0 +1,26 @@
+const body = pm.response.json();
+const value = body.data || body.valor || body.Value || body.Valor || {};
+
+pm.variables.set('flujoValidarFactorSeguridadLastResponseBody', JSON.stringify(body));
+pm.variables.set('flujoValidarFactorSeguridadRespuestaOperacionId', value.operacionId || value.OperacionId || '');
+pm.variables.set('flujoValidarFactorSeguridadRespuestaOperacionDetalleId', value.operacionDetalleId || value.OperacionDetalleId || '');
+
+// Tests
+pm.test('validacion-factor-seguridad responde 200', function() {
+  pm.expect(pm.response.code).to.equal(200);
+});
+
+pm.test('respuesta es Resultado exitoso', function() {
+  const body = pm.response.json();
+  pm.expect(body).to.be.an('object');
+  pm.expect(body.esExitoso).to.equal(true);
+});
+
+pm.test('retorna operacionId y operacionDetalleId', function() {
+  const body = pm.response.json();
+  const value = body.data || body.valor || body.Value || body.Valor;
+
+  pm.expect(value).to.be.an('object');
+  pm.expect(value.operacionId ?? value.OperacionId).to.be.a('string');
+  pm.expect(value.operacionDetalleId ?? value.OperacionDetalleId).to.be.a('string');
+});

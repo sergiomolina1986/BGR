@@ -1,0 +1,15 @@
+{
+	"numeroCuentaOrigen": "8659300000",
+	"codigoTipoCuentaOrigen": "CC",
+	
+	"codigoTipoCuentaDestino": "CA",
+	"codigoTipoIdentificacionBeneficiario": "01",
+	"identificacionBeneficiario": "1756964779",
+	"nombreBeneficiario": "Pruebas QA",
+	"codigoBancoDestino": "1600022",
+	"nombreBancoDestino": "BANCO PICHINCHA",
+	"forzarEnvioSpi": true,
+	"conceptoTransferencia": null,
+	"valorTransaccion": 1,
+	"esPagoQr": false
+}

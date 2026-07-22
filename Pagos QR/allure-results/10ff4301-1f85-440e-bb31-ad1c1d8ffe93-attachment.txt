@@ -1,0 +1,8 @@
+{
+	"operacionId": "019f8673-5a13-7469-9f64-dc793a20c4fa",
+	"operacionDetalleId": "019f8673-5a13-7813-b7f5-1f926285a62f",
+	"monto": 1,
+	"descripcion": "Senior",
+	"numeroCuentaOrdenante": "M1K2KyuRsZeHfIMGjbjncsa764r26QOftMp/6FR2fXMbMf75IZMKmNE28pv24oPjs4do2xb0hbfizfWoPwWhNVjskeyx546KsphCYHWpB0eQT37E2/jCmW8wu7Puwja2kZsUdT7HFj2RZ43nKX7EXUXDzzjBANXlfTcYFgITOsuu0MggJ5zdGOeVmlnx897xvoCUzKUWPiGioEpaiYBnZIwcid/eMHDzCpxmspN6WTCnLFqG5a94k6kPzl5WNF/eIhiaf7ilNjp9g5fGZa5stRhuU2l6KyaHOB+pADLkp25h65RX74bKQiiW1SGuIsQ1nuJRf/MwBGBvafM0or8OwA==",
+	"codigoTipoCuentaOrdenante": "CA"
+}

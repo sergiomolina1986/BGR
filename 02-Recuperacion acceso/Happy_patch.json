@@ -1,0 +1,120 @@
+{
+  "info": {
+    "_postman_id": "532f2f42-245c-43eb-a8b5-647e9730c229",
+    "name": "Happy_patch_recuperacion_acceso",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "39885081",
+    "_collection_link": "https://go.postman.co/collection/39885081-532f2f42-245c-43eb-a8b5-647e9730c229?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "02-obtener-opciones-recuperacion-acceso",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "const body = pm.response.json();",
+              "pm.variables.set('flujoOpcionesRecuperacionLastResponseBody', JSON.stringify(body));",
+              " ",
+              "// Tests",
+              "pm.test('obtener-opciones-recuperacion-acceso responde 200', function() {",
+              "  pm.expect(pm.response.code).to.equal(200);",
+              "});",
+              " ",
+              "pm.test('respuesta es un Resultado exitoso', function() {",
+              "  const body = pm.response.json();",
+              "  pm.expect(body).to.be.an('object');",
+              "  pm.expect(body.esExitoso).to.equal(true);",
+              "  pm.expect(body.clasificacionCifrado).to.equal('C');",
+              "});",
+              " ",
+              "pm.test('incluye estructura de opciones de recuperación', function() {",
+              "  const body = pm.response.json();",
+              "  const value = body.data || body.valor || body.Value || body.Valor;",
+              " ",
+              "  pm.expect(value).to.be.an('object');",
+              "  pm.expect(value.permiteOnboarding ?? value.PermiteOnboarding).to.be.a('boolean');",
+              "  pm.expect(value.permitePin ?? value.PermitePin).to.be.a('boolean');",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          },
+          {
+            "key": "BGR-DEVICE-FINGERPRINT",
+            "value": "{{authCryptoFingerprint}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-SESSION-ID",
+            "value": "{{authCryptoSessionId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-ID-PETICION",
+            "value": "{{authCryptoLastRequestId}}",
+            "type": "default"
+          },
+          {
+            "key": "BGR-CODIGO-APLICACION",
+            "value": "{{authCryptoCodigoAplicacion}}",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"identificacion\": \"{{flujoOpcionesRecuperacionIdentificacionCifrada}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{authBaseUrl}}/api/v1/usuario/obtener-opciones-recuperacion-acceso",
+          "host": [
+            "{{authBaseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "usuario",
+            "obtener-opciones-recuperacion-acceso"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

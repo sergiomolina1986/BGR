@@ -1,0 +1,10 @@
+{
+    "Content-Length": "0",
+    "Connection": "keep-alive",
+    "Date": "Thu, 28 May 2026 21:25:58 GMT",
+    "Server": "Kestrel",
+    "X-Cache": "Error from cloudfront",
+    "Via": "1.1 137c4ac061d7fd8e01a6565b9349fdd6.cloudfront.net (CloudFront)",
+    "X-Amz-Cf-Pop": "MIA3-P5",
+    "X-Amz-Cf-Id": "j--bPb_YWIg-TWkb-br4MrO09QG5r-NaAbSC4CEF-tpAHLOaE5OlqQ=="
+}

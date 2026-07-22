@@ -1,0 +1,8 @@
+{
+"operacionId":"0d201596-adc5-4e17-97de-b327614fb27d",
+"operacionDetalleId":"1433d563-ef67-4c8d-ad63-964b4cbfbd10",
+"monto":-2,
+"descripcion":"Corporate",
+"numeroCuentaOrdenante":"tC2uYrS0YL4e26HWNAOG+hnFLP+NdKNrZxQR3Me66jB2DHRxilg2SrQ6Ygd/4QxDrpLWC+kMx8PbSGhe/SEkJVE4UfrHIIb3gombEL5dfFUrME1T68aQ+TAhUXcqtwakhGkFPXzd7gKOq9Ed11uZM5Sb0O1zUrjrPlVQlRTn6Eh6RCE3rHoyIYloVF9C6kG0bta0t5y9M5ohI+AWamTLzRg0mvf3U9d1nKqEZlS4k+pDQWC9BGvp6O5tZBpwDANtvVh02E8JiuUa5SiHVFV/YdB1mQ5/X4BAuB55i4iFQOq9vgbZPqPqXVNgUwCGFuyp7lVPk7b+9o0KubsIsRNe+g==",
+"codigoTipoCuentaOrdenante":"CA"
+}

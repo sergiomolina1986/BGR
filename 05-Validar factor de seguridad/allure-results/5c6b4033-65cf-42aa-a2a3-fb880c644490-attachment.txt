@@ -1,0 +1,7 @@
+{
+  
+  "codigoOtp": "0000",
+  "factorId": 1,
+  "operacionId": "",
+  "operacionDetalleId": ""
+}

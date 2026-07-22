@@ -1,0 +1,28 @@
+const body = pm.response.json();
+const value = body.data || body.valor || body.Value || body.Valor || {};
+
+pm.variables.set('consultarComisionCertificadoLastResponseBody', JSON.stringify(body));
+
+if (body.esExitoso && value !== null && value !== undefined) {
+	pm.environment.set('comisionCertificadoPrueba', value);
+	console.log('Comisión de certificado bancario consultada correctamente:', value);
+}
+
+// Tests
+pm.test("consultar-comision-certificado responde 200", function() {
+	pm.expect(pm.response.code).to.equal(200);
+});
+
+pm.test("respuesta es Resultado exitoso", function() {
+	const body = pm.response.json();
+	pm.expect(body).to.be.an("object");
+	pm.expect(body.esExitoso).to.equal(true);
+});
+
+pm.test("retorna comisión como número mayor o igual a cero", function() {
+	const body = pm.response.json();
+	const value = body.data || body.valor || body.Value || body.Valor;
+
+	pm.expect(value).to.be.a("number");
+	pm.expect(value).to.be.at.least(0);
+});

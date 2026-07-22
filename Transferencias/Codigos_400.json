@@ -1,0 +1,110 @@
+{
+  "info": {
+    "_postman_id": "9e61d864-f731-4f7f-9db0-215a68589be4",
+    "name": "Codigos 400",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "29460625",
+    "_collection_link": "https://go.postman.co/collection/29460625-9e61d864-f731-4f7f-9db0-215a68589be4?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Codigos 400",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "const comentario = pm.iterationData.get(\"Comentario\") || \"Caso sin nombre\";\r",
+              "\r",
+              "// Cambia el nombre que verá Allure\r",
+              "pm.test(comentario, function () {\r",
+              "    pm.response.to.have.status(400);\r",
+              "});\r",
+              "\r",
+              "// Adjunta el comentario al reporte\r",
+              "console.log(\"Caso de prueba:\", comentario);"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              "const fechaISO = new Date().toISOString();\r",
+              "\r",
+              "pm.variables.set(\"fechaActual\", fechaISO);\r",
+              "\r",
+              "console.log(\"Fecha generada:\", fechaISO);"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json"
+          },
+          {
+            "key": "bgr-codigo-aplicacion",
+            "value": "{{bgr-codigo-aplicacion}}"
+          },
+          {
+            "key": "bgr-codigo-encriptacion",
+            "value": "{{bgr-codigo-encriptacion}}"
+          },
+          {
+            "key": "bgr-device-fingerprint",
+            "value": "{{bgr-device-fingerprint}}"
+          },
+          {
+            "key": "bgr-id-peticion",
+            "value": "{{bgr-id-peticion}}"
+          },
+          {
+            "key": "bgr-session-id",
+            "value": "{{bgr-session-id}}"
+          },
+          {
+            "key": "content-type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"kid\": \"{{kid}}\",\r\n  \"usuario\": \"ogR7UUiXy57kfcbbWeSqcPY4JRszCst4I7m2t3sbdn75UzDo72+mtGfNepOgudjA3BuTeczZ7RN6yMeSK11Hb117vlhPjhyFRj2cI+Ay0QD84tSnenhRVLdce5S1I4nzaaNRYq1eZt8nyoT4XyUtUPt1tc0aK9yMS8Vq+B5m9BPc4yE7ilWQ7IeAFF6X82KNxSuHlUMQ1gx7E35mmi/KADKhftx4Wl6D58Bf5T9yVAVA+h0AQHpy2v1b7R6vscA1fyLHrEaTNkmplP2/ndlJGMIhzg4JPtRZDsqOy0zuQAV4q88CS/SnTB2Ib5LQ8XgPpIPokfF6GFv4TU0wHT7YEw==\",\r\n  \"password\": \"hVIA0OCR59/LVUwhgjUhhd8HFrOdRfyFOoTECqVDgbNE/SYWkOc+Ku2unNCP/S5rrWLbcDZK1p1qQwbKcOzqqqcmkd3vzuBGUnIsk6Y4J9buNAzXpixS+vTIKaQ6h3UMjAxsgfaJJujDQzA29yOcPGByxLRhWDBGmpUGzoXwNjdqCP7y/661FK2A8KAPbP7/tFVdombokPIRPiTsa8+mE25xQ64UEx/8ewCYbEu/QuwQKp0FW9LHGjjx7+LnKdM7LHzv5V1PPdafjCZoUZlbr16IkeuKAs8j4z4hxn4rweap5ahV22A107Zo6hGKzwJM6xp3LCJKglNeq/ytgGt5sg==\",\r\n  \"auditoria\": {\r\n    \"fechaCliente\": \"{{fechaActual}}\",\r\n    \"dispositivo\": {\r\n      \r\n    }\r\n  }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/authentication/api/v1/auth/login",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "authentication",
+            "api",
+            "v1",
+            "auth",
+            "login"
+          ]
+        },
+        "description": "Generated from cURL: curl --request POST \\\r\n  --url https://d154xfyuwcyls.cloudfront.net/authentication/api/v1/auth/login \\\r\n  --header 'accept: application/json' \\\r\n  --header 'bgr-codigo-aplicacion: eSdexAEjaUH3igOinGWa9YOSclRbkgtHV2oqR2AAzQ0KJUUrTAyDHS1O0zn6e08ZnnPwRHwWAOxMupiROTkwIHxAkySHdtj3djh9VNJ5QJk2iB/CkduHfXCBEmtof+P0kPuTxKVjQzrdqC3KXH0pqOmixh3cEEmgou+Z2/xg/eaJAqjg0B5/hQ3fXSv9iIXtD6PzS5Gy+sEptUGElDcVWEV6s919lU4y++zTNIXlcpWePN1Wqm3ZvmJRpHTH5uAYYTFATS6LvcDKsivnFb97DEauhg1FVGiwI12KJQ4xsEY4O8uBUmmucr66HXjito8bNQDdqQDvvWv/tRp6cg0YWg==' \\\r\n  --header 'bgr-codigo-encriptacion: XVV/PfCC/cqu1j9cZKSAEA11HQ544heB5h2r4Skrmow0NoEbkB/r+YiSrYrlQECVl7ZNxEpk/rpReJ/2tomgl+KX1ppFyMHT5bQWcnmOLN/iM0BG8xJfB+Cj6Py7WwK1GXERe5vQQhM1Dsgx0BV/RLhKOtaC/sg5f3LGjW8peg552v/hUKfMBs0Vqpj7r9Sw4Hwq3R0kA0srVq5cSkO1YBN7lc2SjUU11veZMSRW9JWoJHkKzF0LQZPUHhu107toyq0tcgGZzvw9RJO+OFhpMsfhv0WVgRm0dwPNGL27f3eraK/MlUBVtRdyW+DgMxdPgv+2pET6qNFNF3oFdBRe2Q==' \\\r\n  --header 'bgr-device-fingerprint: fp-auth-crypto-bruno' \\\r\n  --header 'bgr-id-peticion: b6d798e4-095b-4a05-ae4c-f7b4cd7be09b' \\\r\n  --header 'bgr-session-id: aa63047b-c702-4f6a-aaa8-79636c30c922' \\\r\n  --header 'content-type: application/json' \\\r\n  --data '{\r\n  \"kid\": \"rsa-auth-default\",\r\n  \"usuario\": \"4yqOTzm9ez6hJAQeVfNlUbNV4PXviWDMPtRj/6EhWKlJI+/EbH86X64IjueeMI6jO9GDGljWN+fHeR7v+R1tI3PJwTDcB/bUkR3lNHPGCXtSojetmcPKrYdi54k0pc7gte3Hdp1AyvSQ/Yf65vccyLQzcKsdhlhgsOqhtfSc5pD31VBN3JE+efp9xfWApk7hRC4h1+RHlkeMXpa5WU+UIVzpCPtMPhId96H/o8Ukxs/c6u203fe7Bb2xmovTFa7GsTtduWW7pkeIIYEbmPMzNRQ3PONFWBbQ7QlVejVWi3tKaiFRoctcEAeIrpQY7qp2Jmw3vfziLY/TLCdFi/CqKQ==\",\r\n  \"password\": \"mggfSIWP3DA+M2Z+Kikw4wA53MYNCLDOrK/KPpnP3JR/0iljoaSG89buBIcjnTd6S8RndxJgg01qTzQ8saxz+oV/8xCD2kCHweH7i+Cmd6+kKMcwiGjfcK+30tNjvBQQyZkSN4lOcOw5qZQzjSbYg0qbowN7P620H2WUIflxe8pWwQWNn8HNPod6uOpf+nuQMvOps4kCiOILMM9mPzj+FQId1TYz1kN9j3D7JMJkjgnGl+3A0ajcjJy3ddILvXZ7ADIMKMAXCCeNt2p6Q8qaPMqyw7zTwbD1ZuM1G4dvmvM63K54kOw6vzJqqGdwVIZapXAcViSo9DPpy/lbZ0iEQA==\",\r\n  \"auditoria\": {\r\n    \"fechaCliente\": \"2026-04-21T14:46:35.809Z\",\r\n    \"dispositivo\": {\r\n      \"deviceId\": \"bruno-auth-crypto-device\",\r\n      \"deviceInfo\": \"Bruno QA AuthCrypto\",\r\n      \"sistemaOperativo\": \"Web\",\r\n      \"versionSistemaOperativo\": \"Bruno\",\r\n      \"versionApp\": \"qa-auth-crypto\",\r\n      \"modeloDispositivo\": \"Bruno Desktop\"\r\n    }\r\n  }\r\n}'"
+      },
+      "response": []
+    }
+  ]
+}

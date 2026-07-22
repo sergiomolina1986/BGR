@@ -1,0 +1,13 @@
+level: log, messages: ================================
+level: log, messages: REQUEST:,Realizar pagos QR
+level: log, messages: STATUS:,200
+level: log, messages: TIME:,117 ms
+level: log, messages: BODY:
+level: log, messages: {
+  "esExitoso": false,
+  "codigo": "TRC-API-VAL-16002",
+  "mensaje": "la cuenta no esta activada para transferencias.",
+  "reintentoPermitido": true
+}
+level: log, messages: ================================
+level: log, messages: REINTENTO 3 DE 3

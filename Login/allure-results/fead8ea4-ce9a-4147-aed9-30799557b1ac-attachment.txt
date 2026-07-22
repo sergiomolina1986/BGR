@@ -1,0 +1,50 @@
+// UUID request id
+function uuid() {
+    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function(c) {
+        const r = Math.random() * 16 | 0;
+        const v = c === 'x' ? r : (r & 0x3 | 0x8);
+        return v.toString(16);
+    });
+}
+
+// Header request id
+pm.request.headers.upsert({
+    key: 'bgr-id-peticion',
+    value: uuid()
+});
+
+/*
+====================================================
+NORMALIZACIÓN VARIABLES DISPOSITIVO
+====================================================
+*/
+
+// CSV override
+const csvDeviceId = pm.iterationData.get("deviceIdFinal");
+const csvDeviceInfo = pm.iterationData.get("deviceInfoFinal");
+const csvSO = pm.iterationData.get("sistemaOperativoFinal");
+const csvVersionSO = pm.iterationData.get("versionSistemaOperativoFinal");
+const csvVersionApp = pm.iterationData.get("versionAppFinal");
+const csvModelo = pm.iterationData.get("modeloDispositivoFinal");
+
+// ENV fallback
+const envDeviceId = pm.environment.get("authCryptoDispositivoId");
+const envDeviceInfo = pm.environment.get("authCryptoDispositivoInfo");
+const envSO = pm.environment.get("authCryptoSistemaOperativo");
+const envVersionSO = pm.environment.get("authCryptoVersionSistemaOperativo");
+const envVersionApp = pm.environment.get("authCryptoVersionApp");
+const envModelo = pm.environment.get("authCryptoModeloDispositivo");
+
+// Variables finales
+pm.variables.set("deviceIdFinal", csvDeviceId || envDeviceId);
+pm.variables.set("deviceInfoFinal", csvDeviceInfo || envDeviceInfo);
+pm.variables.set("sistemaOperativoFinal", csvSO || envSO);
+pm.variables.set("versionSistemaOperativoFinal", csvVersionSO || envVersionSO);
+pm.variables.set("versionAppFinal", csvVersionApp || envVersionApp);
+pm.variables.set("modeloDispositivoFinal", csvModelo || envModelo);
+
+// Fecha cliente desde ENV
+pm.variables.set(
+    "fechaClienteFinal",
+    pm.environment.get("authCryptoFechaCliente")
+);

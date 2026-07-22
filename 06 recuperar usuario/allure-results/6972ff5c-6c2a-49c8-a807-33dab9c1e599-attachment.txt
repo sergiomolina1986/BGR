@@ -1,0 +1,4 @@
+{
+  "operacionId": "",
+  "operacionDetalleId": "019e5074-d97c-786e-be25-6ec71ac190d0"
+}

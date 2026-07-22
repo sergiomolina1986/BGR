@@ -1,0 +1,8 @@
+{
+	"operacionId": "019f8673-5a13-7469-9f64-dc793a20c4fa",
+	"operacionDetalleId": "019f8673-5a13-7813-b7f5-1f926285a62f",
+	"monto": 1,
+	"descripcion": "Investor",
+	
+	"codigoTipoCuentaOrdenante": "CA"
+}

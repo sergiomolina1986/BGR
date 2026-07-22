@@ -1,0 +1,216 @@
+{
+  "id": "auth-crypto-env",
+  "name": "Auth Crypto Environment",
+  "values": [
+    {
+      "key": "authBaseUrl",
+      "value": "https://d154xfyuwcyls.cloudfront.net/authentication",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoUsuario",
+      "value": "UsuarioTest4",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoPassword",
+      "value": "Bgr2026.",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoEmail",
+      "value": "hdlusrtqavs@bgr.com.ec",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoAlias",
+      "value": "Nicolas",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoIdentificacion",
+      "value": "0101672251",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoNombreCompleto",
+      "value": "Herrera Santana Hector Asuncion",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoActivePublicKey",
+      "value": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA78XEfoBkITG/0cp8EWJUzVSI0Y+doIAZdR5Df8WKiy2GO3c7QxXwEPeQaTaF2yNkI3puBeApbKZpDRZtm9/JEvvIvpcnb8lBjetOI4FRzwF9rl70orSSqii+MMGPuz6RHQKA84lOMKJfmRFp4pS9eEmphRpfidJPMnsUfyDcBN13Iq8iR+5uMI3M3aBtwFDusTowjuNqn4ElVm0DVdrum0/lLwpxdUDuL7lG7KLbUCRJ4/GdejB9pAzYEyTt5uPaC/zGqcd3Fms3d1jIBnQCK7zjmXRWvFgxJFaOWB1Wc8Osul1k1xDLWyn6/ynxWhzhzuyJzpc+z76mwCuaH6GKTQIDAQAB",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoActiveKid",
+      "value": "rsa-auth-default",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoSignatureKeyId",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoLoginUsuario",
+      "value": "7Zleloqk09zIBze7LYMsz6AI4hOueFki5AkLgOwvBCTNamnWzMxGFEoXFXn0+MtDM5K8/jaL9r6BBNrTAw83ji6B4BpC+Rcl9sNrWv23sXdHDuRCxang6yUAON5VTQ5AaJLveGgCVrjNlQ/vBr/fDFEu9/Ju8o3CSm/pHk2sR/8kb76EResvhCX8+ci3aaxUqPGRup+RY8/WhUyezuITVwP2qDlk0Mmj+SuzllU8vn+EB5Y8uzAtkjFUYYjJrQNt+44Tf3Lg8RrxFL0OasARRqFtvBlfdLkHkO4SpsFqhGI2nk/IYiPYV1GHF01bO2Sym4iXNsw8063YI+RjssydWA==",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoLoginPassword",
+      "value": "4G95/0e+Iy4CHfw1toSEGj3yoSdO3r6iyA4pY8GjgozQn5Aht9zF0+hSAsMoqPTaB0Mi1z5ZCrXEQ0s+SoLGEht/mmuK5HRctCzszq7drCYZ1TTM67xQDzmv5MoByJXi6KNlYfZqXmIs7pZXzfjnsHPNYhjt0Tl3YXavYh+4zabQmTEFMpqUudLQP/ryPCpFiDHDxKih5CUP3cko1gvF6ElLvEvD6fT9e4bs5d3HU7xF+KkG0nPVzLXuU4VAEORHz2f0ZKvdN4hESuzO++zQqgysd26ZIsKu4Xwk/9B81ktTGCAOgjhY2TvT9B4UayEHNYOvpT4myQbm/9CpfvvuLQ==",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoLoginKid",
+      "value": "rsa-auth-default",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoLoginAesWrapped",
+      "value": "qfRtJEkVZHOvj9/Ou4H7l2Y09t0cxytNKTjyWNnonwsAbteWv2XOFmtBqyf70miJzE+OvVHNRPyHvuVRTp/weoWY60FeHKqtH6MzxFv1JbMnuXPcTiDgL3IStl+vYSybWo1ale0sHQ4zygZ1C/g2+iVlKTlp5ZJls5Pb2+U1AVqFM+olu6jiHkIWWScHRvNFinoDqH5h1Vvx1NkDIG42rNJW4TNyCJUzmFVaKCg/SDMj68Uppgvf5btAs0SfEhevNo/Nb3+D1Gz4WiXz1u0Y/HTZ5QkyXvvVDTet2t2BYyyuGKkpj3puysHDB7vzDx3kJJXRCM3mbV8R8YG/C0j1lw==",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoLoginAesRawBase64",
+      "value": "JQvHI5WbejzxcT1GlK4PPObR9halS20HADp5r60Fv4Y=",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoLoginAccessToken",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI0MTAyNzk2NC02YzkwLTRkNDAtOWFlZC1iMjUzN2VkYzFhODciLCJqdGkiOiJhOTY1NmQ5ZS1hNDkyLTQxOTgtOWI0YS00OTk5Yjc0MzBiMzAiLCJzaWQiOiJjc185NmEzY2NhZWQ1OGI0ZGQ5YmU0NWI5MThiZmQxMDIzMiIsImNoYW5uZWwiOiJXRUIiLCJ0cmFjZUlkIjoiYjMwOWQ0YzItOWZjMS00NjU3LThiZmQtNjdhNzc4MWVhYzAzIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiVXN1YXJpbyIsImV4cCI6MTc4NDY1MzU5NSwiaXNzIjoiQkdSRGlnaXRhbC5BdXRlbnRpY2FjaW9uIiwiYXVkIjoiQkdSRGlnaXRhbC5BdXRlbnRpY2FjaW9uIn0.gonWsq4kQBIAag_iiEPtxMf0V39TWpaVZ4GuLOkBjck",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoReplayRefreshToken",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoLatestRefreshToken",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoRefreshCsrfToken",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoRefreshCookieName",
+      "value": "__Secure-BGRDigital.RefreshToken",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoRefreshCsrfCookieName",
+      "value": "__Secure-BGRDigital.RefreshCsrf",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoRefreshKid",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoRefreshAesWrapped",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoRefreshAesRawBase64",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoRefreshAccessToken",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "bgr-csrf",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "fechaActual",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoDispositivoId",
+      "value": "0fe77dcf-d4f9-4abd-bcf6-b87918dcc20e",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoDispositivoInfo",
+      "value": "Postman Runner",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoSistemaOperativo",
+      "value": "Windows",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoVersionSistemaOperativo",
+      "value": "11",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoVersionApp",
+      "value": "qa-auth-crypto",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoModeloDispositivo",
+      "value": "Desktop",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoSessionId",
+      "value": "0fe77dcf-d4f9-4abd-bcf6-b87918dcc20e",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoLastRequestId",
+      "value": "f169da52-2ee1-446f-b575-da67f5eadd92",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoFingerprint",
+      "value": "fp-auth-crypto-bruno",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoCodigoAplicacionPlano",
+      "value": "1",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoCodigoAplicacion",
+      "value": "JbUjQ7A12/kcbt1g7LFEf2qGXxTclVgoLlQsVdN2lgnXKIDnQBmtGXqYUWrKy0Jmbnia+SyENl/KPX8ZKEhluklmsoNPOhdDCM013sASm/RsMDeN1pCith52RdwJ0hmdDijlKn4M+D/fZZ0eUM+oSEJPIb7DUc/wWLsWX9OLuZIuAROe2gsrCUubbpFjukjAwUpkS1qyAw8uTOz/8wB4pMqlrp9EnJmCWrs0yk3VVNGOd+D+CmOGqhNyf1GyCGhF7+16tLQ0JhS75F1o1rlwRASTKbB1Rb4IXMXERlfycaaOyJWfwr3lyPJFfkzwEn6CPoTzpcmkfDlfptl6p3DJhg==",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoCodigoAplicacionHeaderMode",
+      "value": "rsa-oaep-256",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoFechaCliente",
+      "value": "2026-07-21T17:02:39.371Z",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoLoginEncryptedPayload",
+      "value": "{\"accessToken\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI0MTAyNzk2NC02YzkwLTRkNDAtOWFlZC1iMjUzN2VkYzFhODciLCJqdGkiOiJhOTY1NmQ5ZS1hNDkyLTQxOTgtOWI0YS00OTk5Yjc0MzBiMzAiLCJzaWQiOiJjc185NmEzY2NhZWQ1OGI0ZGQ5YmU0NWI5MThiZmQxMDIzMiIsImNoYW5uZWwiOiJXRUIiLCJ0cmFjZUlkIjoiYjMwOWQ0YzItOWZjMS00NjU3LThiZmQtNjdhNzc4MWVhYzAzIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiVXN1YXJpbyIsImV4cCI6MTc4NDY1MzU5NSwiaXNzIjoiQkdSRGlnaXRhbC5BdXRlbnRpY2FjaW9uIiwiYXVkIjoiQkdSRGlnaXRhbC5BdXRlbnRpY2FjaW9uIn0.gonWsq4kQBIAag_iiEPtxMf0V39TWpaVZ4GuLOkBjck\",\"expiresIn\":300}",
+      "enabled": true
+    },
+    {
+      "key": "authCryptoLoginCryptoSessionId",
+      "value": "cs_96a3ccaed58b4dd9be45b918bfd10232",
+      "enabled": true
+    }
+  ]
+}

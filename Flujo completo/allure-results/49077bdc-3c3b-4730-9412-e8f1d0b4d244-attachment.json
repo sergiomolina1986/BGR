@@ -1,0 +1,15 @@
+{
+    "accept": "application/json",
+    "bgr-codigo-aplicacion": "iWsf6eiaOac4OnMBG0g8+f4mywq9ECyFj2v98qWy6jQzvYPSVwePId+DteuUdW4DJ7reIubEu/OwxOptVaw2mM+ppJdmhXCxpxCViXhL597bKgnOG0oVgJIFN3KsHx7UntLsYaD6Qdk3zdgUYxUklejcw4oyikqo6MNDFIIQabboJYV2gG4UECHj4ZHTFTFshk1SVz4WyqdpRXxf5mlymdUEJj34b/0NwHy572kzUD6+CyFJxlw3D7MHcg3QMlweyWW0DioUVMEVsvcCLUEh2s1jwGbNSvN3cdqzjAH3o0qIX2aGzukg5PdNhA1X6VMbtOXN9fnqn/IyyMUuMr7bDg==",
+    "bgr-device-fingerprint": "fp-auth-crypto-bruno",
+    "bgr-id-peticion": "00dafdb5-9b2e-4191-88c8-cbbfb23e712a",
+    "bgr-session-id": "aa63047b-c702-4f6a-aaa8-79636c30c922",
+    "content-type": "application/json",
+    "User-Agent": "PostmanRuntime/7.39.1",
+    "Cache-Control": "no-cache",
+    "Postman-Token": "26962f19-3bbe-43ec-ba65-36b7f0b3d4db",
+    "Host": "d154xfyuwcyls.cloudfront.net",
+    "Accept-Encoding": "gzip, deflate, br",
+    "Connection": "keep-alive",
+    "Content-Length": "154"
+}

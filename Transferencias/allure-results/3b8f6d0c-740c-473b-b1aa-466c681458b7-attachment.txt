@@ -1,0 +1,12 @@
+{
+    "numeroCuentaOrigen": "8659300000",
+    "codigoTipoCuentaOrigen": "CC",
+    "numeroCuentaDestino": "8666928700",
+    "codigoTipoCuentaDestino": "CA",
+    "codigoTipoIdentificacionBeneficiario": "1",
+    "identificacionBeneficiario": "101672251",
+    "nombreBeneficiario": "HERRERA SANTANA HECTOR ASUNCION",
+    "conceptoTransferencia": "Pruebas",
+    "valorTransaccion": 0,
+    "esPagoQr": True
+}

@@ -1,0 +1,12 @@
+{
+    "cuentaDebito": "",
+    "cuentaCredito": "8666925500",
+    "fechaVencimiento": "31/07/2026",
+    "fechaInicioInversion": "30/06/2026",
+    "valorApertura": 200,
+    "impuestoRetencion": 0.03,
+    "interes": 0.87,
+    "numeroPeriodos": 31,
+    "tasaPlazo": 5.25,
+    "aceptaTerminos": true
+}

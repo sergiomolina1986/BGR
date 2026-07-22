@@ -1,0 +1,9 @@
+{
+    "NumeroCuentaAhorroListo": "l2mSmPBZ8+DTUtkjkd7hhVcgBVeuWwE8j9Zksz4iWOgDI/KN4LFDN17PXnP8eFrrFhAkLp8wJcb5KcuCUEj0eeogZcpBjQTjdLcPmXhPPT2wqBckJE1jcvHn4LaQMmfwyXhnZiF6Z1tv8hmvdovfqr8E+UKMLSB8RJRDxkqBFXuyuCna0SAUjwXM23CJWqSUMqouEHUCeoKsDTyyjdRoFD2NGVFcX5UBEblWMBHizlWedQEFtWy/r+XyS+o+iN9JIqHE099HabifrjeK+U2wFHWAj8sknkJnpLC6UqRKoswIMANp1mSADRwt7YZBAAA9IH3M+xRbEWUyvTk3ZVdTxA==",
+  "numeroCuentaDebito": "",
+  "diaDebito": 2,
+  "valorCuotaMensual": 2,
+  "debitoProgramado": True
+  
+}
+

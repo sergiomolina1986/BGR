@@ -1,0 +1,113 @@
+const body = pm.response.json();
+
+const value =
+    body.data ||
+    body.valor ||
+    body.Value ||
+    body.Valor ||
+    {};
+
+// ==========================================
+// GUARDAR VARIABLES
+// ==========================================
+
+pm.environment.set(
+    'flujoValidarPinLastResponseBody',
+    JSON.stringify(body)
+);
+
+pm.environment.set(
+    'flujoRecuperacionOperacionId',
+    value.operacionId ||
+    value.OperacionId ||
+    ''
+);
+
+pm.environment.set(
+    'flujoGuardarDatosUsuarioOperacionId',
+    value.operacionId ||
+    value.OperacionId ||
+    ''
+);
+
+pm.environment.set(
+    'flujoRecuperacionOperacionDetalleId',
+    value.operacionDetalleId ||
+    value.OperacionDetalleId ||
+    ''
+);
+
+// ==========================================
+// LOGS
+// ==========================================
+
+console.log(
+    'OPERACION ID:',
+    pm.environment.get(
+        'flujoGuardarDatosUsuarioOperacionId'
+    )
+);
+
+console.log(
+    'OPERACION DETALLE ID:',
+    pm.environment.get(
+        'flujoRecuperacionOperacionDetalleId'
+    )
+);
+
+// ==========================================
+// TESTS
+// ==========================================
+
+pm.test(
+    'validar-pin-tarjeta responde 200',
+    function () {
+
+        pm.expect(
+            pm.response.code
+        ).to.equal(200);
+    }
+);
+
+pm.test(
+    'respuesta es Resultado exitoso',
+    function () {
+
+        pm.expect(body)
+            .to.be.an('object');
+
+        pm.expect(body.esExitoso)
+            .to.equal(true);
+    }
+);
+
+pm.test(
+    'retorna operacionId y operacionDetalleId',
+    function () {
+
+        pm.expect(value)
+            .to.be.an('object');
+
+        pm.expect(
+            value.operacionId ??
+            value.OperacionId
+        ).to.be.a('string');
+
+        pm.expect(
+            value.operacionDetalleId ??
+            value.OperacionDetalleId
+        ).to.be.a('string');
+    }
+);
+
+pm.test(
+    'guarda variable flujoGuardarDatosUsuarioOperacionId',
+    function () {
+
+        pm.expect(
+            pm.environment.get(
+                'flujoGuardarDatosUsuarioOperacionId'
+            )
+        ).to.not.be.empty;
+    }
+);

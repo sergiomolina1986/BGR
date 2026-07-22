@@ -1,0 +1,9 @@
+const comentario = pm.iterationData.get("Comentario") || "Caso sin nombre";
+
+// Cambia el nombre que verá Allure
+pm.test(comentario, function () {
+    pm.response.to.have.status(400);
+});
+
+// Adjunta el comentario al reporte
+console.log("Caso de prueba:", comentario);

@@ -1,0 +1,8 @@
+{
+"operacionId":"6d84305e-9a5a-4640-89c3-1ebce5a324a9",
+"operacionDetalleId":"d4964e81-d6bb-4f3e-b875-e51df284bd05",
+"monto":1,
+"descripcion":"Regional",
+"numeroCuentaOrdenante":"tC2uYrS0YL4e26HWNAOG+hnFLP+NdKNrZxQR3Me66jB2DHRxilg2SrQ6Ygd/4QxDrpLWC+kMx8PbSGhe/SEkJVE4UfrHIIb3gombEL5dfFUrME1T68aQ+TAhUXcqtwakhGkFPXzd7gKOq9Ed11uZM5Sb0O1zUrjrPlVQlRTn6Eh6RCE3rHoyIYloVF9C6kG0bta0t5y9M5ohI+AWamTLzRg0mvf3U9d1nKqEZlS4k+pDQWC9BGvp6O5tZBpwDANtvVh02E8JiuUa5SiHVFV/YdB1mQ5/X4BAuB55i4iFQOq9vgbZPqPqXVNgUwCGFuyp7lVPk7b+9o0KubsIsRNe+g==",
+"codigoTipoCuentaOrdenante":"CA"
+}

@@ -1,0 +1,1 @@
+{"esExitoso":true,"esFallido":false,"clasificacionCifrado":"C","data":{"operacionId":"019f47e0-0de1-7ce9-abb8-6562fbbc6d40","operacionDetalleId":"019f47e0-0de1-73ba-b462-1304b0a5a7af","factor":1}}

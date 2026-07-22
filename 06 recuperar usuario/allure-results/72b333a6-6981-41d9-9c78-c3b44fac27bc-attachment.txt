@@ -1,0 +1,1 @@
+{"type":"https://tools.ietf.org/html/rfc7231#section-6.6.1","title":"Internal Server Error","status":500,"detail":"Ocurrió un error en el servidor. Reporte el traceId al soporte técnico.","traceId":"758e641f34a148c8fe35cba3954eab18","bgr_peticion_id":"21abebda-5f31-4833-be28-5913fec2c347","clientTraceId":"21abebda-5f31-4833-be28-5913fec2c347"}

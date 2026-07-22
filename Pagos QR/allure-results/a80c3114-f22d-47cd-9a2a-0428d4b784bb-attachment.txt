@@ -1,0 +1,8 @@
+{
+"operacionId":"ff208684-261b-4516-8898-8924274e708d",
+"operacionDetalleId":"f2d35f45-0e81-48ab-9911-20a6a7accd2b",
+"monto":1,
+"descripcion":"Product",
+"numeroCuentaOrdenante":"tC2uYrS0YL4e26HWNAOG+hnFLP+NdKNrZxQR3Me66jB2DHRxilg2SrQ6Ygd/4QxDrpLWC+kMx8PbSGhe/SEkJVE4UfrHIIb3gombEL5dfFUrME1T68aQ+",
+"codigoTipoCuentaOrdenante":"CA"
+}

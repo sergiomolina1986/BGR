@@ -1,0 +1,8 @@
+{
+  "numeroCuentaDebito": "",
+  "diaDebito": 2,
+  "valorCuotaMensual": 2,
+  "debitoProgramado": True,
+  "operacionId": "{{operacionId}}",
+  "operacionDetalleId": "{{operacionDetalleId}}"
+}

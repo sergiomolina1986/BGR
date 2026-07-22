@@ -1,0 +1,218 @@
+{
+  "info": {
+    "_postman_id": "a2786abf-a56a-4aa6-a830-cf0c1a3b7252",
+    "name": "Login",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "29460625",
+    "_collection_link": "https://go.postman.co/collection/29460625-a2786abf-a56a-4aa6-a830-cf0c1a3b7252?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Clave Publica",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json"
+          },
+          {
+            "key": "bgr-codigo-aplicacion",
+            "value": "eSdexAEjaUH3igOinGWa9YOSclRbkgtHV2oqR2AAzQ0KJUUrTAyDHS1O0zn6e08ZnnPwRHwWAOxMupiROTkwIHxAkySHdtj3djh9VNJ5QJk2iB/CkduHfXCBEmtof+P0kPuTxKVjQzrdqC3KXH0pqOmixh3cEEmgou+Z2/xg/eaJAqjg0B5/hQ3fXSv9iIXtD6PzS5Gy+sEptUGElDcVWEV6s919lU4y++zTNIXlcpWePN1Wqm3ZvmJRpHTH5uAYYTFATS6LvcDKsivnFb97DEauhg1FVGiwI12KJQ4xsEY4O8uBUmmucr66HXjito8bNQDdqQDvvWv/tRp6cg0YWg=="
+          },
+          {
+            "key": "bgr-device-fingerprint",
+            "value": "fp-auth-crypto-bruno"
+          },
+          {
+            "key": "bgr-id-peticion",
+            "value": "b6d798e4-095b-4a05-ae4c-f7b4cd7be09b"
+          },
+          {
+            "key": "bgr-session-id",
+            "value": "aa63047b-c702-4f6a-aaa8-79636c30c922"
+          }
+        ],
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/authentication/.well-known/jwks.json",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "authentication",
+            ".well-known",
+            "jwks.json"
+          ]
+        },
+        "description": "Generated from cURL: curl --request GET \\\r\n  --url https://d154xfyuwcyls.cloudfront.net/authentication/.well-known/jwks.json \\\r\n  --header 'accept: application/json' \\\r\n  --header 'bgr-codigo-aplicacion: eSdexAEjaUH3igOinGWa9YOSclRbkgtHV2oqR2AAzQ0KJUUrTAyDHS1O0zn6e08ZnnPwRHwWAOxMupiROTkwIHxAkySHdtj3djh9VNJ5QJk2iB/CkduHfXCBEmtof+P0kPuTxKVjQzrdqC3KXH0pqOmixh3cEEmgou+Z2/xg/eaJAqjg0B5/hQ3fXSv9iIXtD6PzS5Gy+sEptUGElDcVWEV6s919lU4y++zTNIXlcpWePN1Wqm3ZvmJRpHTH5uAYYTFATS6LvcDKsivnFb97DEauhg1FVGiwI12KJQ4xsEY4O8uBUmmucr66HXjito8bNQDdqQDvvWv/tRp6cg0YWg==' \\\r\n  --header 'bgr-device-fingerprint: fp-auth-crypto-bruno' \\\r\n  --header 'bgr-id-peticion: b6d798e4-095b-4a05-ae4c-f7b4cd7be09b' \\\r\n  --header 'bgr-session-id: aa63047b-c702-4f6a-aaa8-79636c30c922'"
+      },
+      "response": []
+    },
+    {
+      "name": "Login correcto",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Login OK\", function () {\r",
+              "    pm.response.to.have.status(200);\r",
+              "});\r",
+              "\r",
+              "// =========================\r",
+              "// COOKIES\r",
+              "// =========================\r",
+              "\r",
+              "const cookies = pm.response.headers\r",
+              "    .all()\r",
+              "    .filter(h => h.key.toLowerCase() === \"set-cookie\")\r",
+              "    .map(h => h.value)\r",
+              "    .join(\"; \");\r",
+              "\r",
+              "const refreshMatch = cookies.match(/__Secure-BGRDigital\\.RefreshToken=([^;]+)/);\r",
+              "const csrfMatch = cookies.match(/__Secure-BGRDigital\\.RefreshCsrf=([^;]+)/);\r",
+              "\r",
+              "if (!refreshMatch || !csrfMatch) {\r",
+              "    throw new Error(\"❌ Cookies de login incompletas\");\r",
+              "}\r",
+              "\r",
+              "// =========================\r",
+              "// TOKENS BASE\r",
+              "// =========================\r",
+              "\r",
+              "pm.environment.set(\"authCryptoReplayRefreshToken\", decodeURIComponent(refreshMatch[1]));\r",
+              "pm.environment.set(\"authCryptoLatestRefreshToken\", decodeURIComponent(refreshMatch[1]));\r",
+              "\r",
+              "pm.environment.set(\"authCryptoRefreshCsrfToken\", decodeURIComponent(csrfMatch[1]));\r",
+              "pm.environment.set(\"bgr-csrf\", decodeURIComponent(csrfMatch[1]));\r",
+              "\r",
+              "// =========================\r",
+              "// 🔥 CRÍTICO: KID SINCRONIZADO\r",
+              "// =========================\r",
+              "\r",
+              "pm.environment.set(\r",
+              "    \"authCryptoRefreshKid\",\r",
+              "    pm.environment.get(\"authCryptoLoginKid\")\r",
+              ");\r",
+              "\r",
+              "pm.environment.set(\r",
+              "    \"authCryptoActiveKid\",\r",
+              "    pm.environment.get(\"authCryptoLoginKid\")\r",
+              ");\r",
+              "\r",
+              "pm.environment.set(\"authCryptoRefreshReady\", \"true\");"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              "let fechaISO = new Date().toISOString();\r",
+              "\r",
+              "pm.environment.set(\"fechaActual\", fechaISO);\r",
+              "\r",
+              "console.log(\"Fecha generada:\", fechaISO);\r",
+              "\r",
+              "// UUID compatible con Newman\r",
+              "function uuid() {\r",
+              "    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function(c) {\r",
+              "        const r = Math.random() * 16 | 0;\r",
+              "        const v = c === 'x' ? r : (r & 0x3 | 0x8);\r",
+              "        return v.toString(16);\r",
+              "    });\r",
+              "}\r",
+              "\r",
+              "pm.request.headers.upsert({\r",
+              "    key: 'bgr-id-peticion',\r",
+              "    value: uuid()\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json"
+          },
+          {
+            "key": "bgr-codigo-aplicacion",
+            "value": "{{authCryptoCodigoAplicacion}}"
+          },
+          {
+            "key": "bgr-codigo-encriptacion",
+            "value": "{{authCryptoLoginAesWrapped}}"
+          },
+          {
+            "key": "bgr-device-fingerprint",
+            "value": "{{authCryptoFingerprint}}"
+          },
+          {
+            "key": "bgr-id-peticion",
+            "value": "{{authCryptoLastRequestId}}"
+          },
+          {
+            "key": "bgr-session-id",
+            "value": "{{authCryptoSessionId}}"
+          },
+          {
+            "key": "content-type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"kid\": \"{{authCryptoLoginKid}}\",\n  \"usuario\": \"{{authCryptoLoginUsuario}}\",\n  \"password\": \"{{authCryptoLoginPassword}}\",\n  \"wrappedAesKey\": \"{{authCryptoLoginAesWrapped}}\",\n  \"auditoria\": {\n    \"fechaCliente\": \"{{fechaActual}}\",\n    \"dispositivo\": {\n      \"deviceId\": \"{{authCryptoDispositivoId}}\",\n      \"deviceInfo\": \"{{authCryptoDispositivoInfo}}\",\n      \"sistemaOperativo\": \"{{authCryptoSistemaOperativo}}\",\n      \"versionSistemaOperativo\": \"{{authCryptoVersionSistemaOperativo}}\",\n      \"versionApp\": \"{{authCryptoVersionApp}}\",\n      \"modeloDispositivo\": \"{{authCryptoModeloDispositivo}}\"\n    }\n  }\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://d154xfyuwcyls.cloudfront.net/authentication/api/v1/auth/login",
+          "protocol": "https",
+          "host": [
+            "d154xfyuwcyls",
+            "cloudfront",
+            "net"
+          ],
+          "path": [
+            "authentication",
+            "api",
+            "v1",
+            "auth",
+            "login"
+          ]
+        },
+        "description": "Generated from cURL: curl --request POST \\\n  --url https://d154xfyuwcyls.cloudfront.net/authentication/api/v1/auth/login \\\n  --header 'accept: application/json' \\\n  --header 'bgr-codigo-aplicacion: 6azL6Clc1eqH07n6XebJYP4BnmDb981EwZC0xwNup7hcMTUouWxuv2AyEhBun4o52r4lXSxgvwvHaZRkEJyv5slu/OdZnv12KoSRIKovR4onzTv8bDPKkYCwg+KfQiEixphfvsfd68P6d6hb+DjyTTS50fstrR89nsVoNjLfelVAo3CnKekhQqJRfTgC1CwdWFjn2Nz0qmNkrbtmHCuzpVB4QqAnui6E6rirABAL4+Rr4Bmc1Mw/ZZQv/3N2SR4JoSsF4flpHNC86iptSBZ9wNQjzNKF1akgE5J0b8dGpL8Csx5495P4qFy6RXE8ocFVroEtcmCQIjMiEnpdKWiF3A==' \\\n  --header 'bgr-codigo-encriptacion: ASYAABHmdWkoz8epmyZKheNMts+qPx13No4lQKROEirJT/lNph3MRgSKoUf81VxLfsmbBqYkgT5O6KGsccBdGLyQytvOqRXX+1NU+yHlpAfGK53p7QETYMUWIh9T0QGPh4nyUG0y7RNh5KbniatGtxA9iuVcdOR2yIeuPapGsDZRXdeq1H4sUTX9i/pgrAyuZrPoByVcJTU/ISWEUkZnRGhcQhBcn6Ek+O5qrjEm2FjRwGhDgpeymHPZKx6JFQuCQ1iXM9k23FEJBbnVzLFNZiIzOpTGinrY0sy08p0djoIVDEEdWP6UO6OpKV9TdpWn5rSF86fQ2H0nCMcpcrLhQQ==' \\\n  --header 'bgr-device-fingerprint: fp-auth-crypto-bruno' \\\n  --header 'bgr-id-peticion: 7061ddc3-ea03-4294-83ab-5bd1ba2fa428' \\\n  --header 'bgr-session-id: 790aa020-c77a-423e-8f70-b61ea1738c83' \\\n  --header 'content-type: application/json' \\\n  --data '{\n  \"kid\": \"rsa-auth-default\",\n  \"usuario\": \"ogR7UUiXy57kfcbbWeSqcPY4JRszCst4I7m2t3sbdn75UzDo72+mtGfNepOgudjA3BuTeczZ7RN6yMeSK11Hb117vlhPjhyFRj2cI+Ay0QD84tSnenhRVLdce5S1I4nzaaNRYq1eZt8nyoT4XyUtUPt1tc0aK9yMS8Vq+B5m9BPc4yE7ilWQ7IeAFF6X82KNxSuHlUMQ1gx7E35mmi/KADKhftx4Wl6D58Bf5T9yVAVA+h0AQHpy2v1b7R6vscA1fyLHrEaTNkmplP2/ndlJGMIhzg4JPtRZDsqOy0zuQAV4q88CS/SnTB2Ib5LQ8XgPpIPokfF6GFv4TU0wHT7YEw==\",\n  \"password\": \"hVIA0OCR59/LVUwhgjUhhd8HFrOdRfyFOoTECqVDgbNE/SYWkOc+Ku2unNCP/S5rrWLbcDZK1p1qQwbKcOzqqqcmkd3vzuBGUnIsk6Y4J9buNAzXpixS+vTIKaQ6h3UMjAxsgfaJJujDQzA29yOcPGByxLRhWDBGmpUGzoXwNjdqCP7y/661FK2A8KAPbP7/tFVdombokPIRPiTsa8+mE25xQ64UEx/8ewCYbEu/QuwQKp0FW9LHGjjx7+LnKdM7LHzv5V1PPdafjCZoUZlbr16IkeuKAs8j4z4hxn4rweap5ahV22A107Zo6hGKzwJM6xp3LCJKglNeq/ytgGt5sg==\",\n  \"auditoria\": {\n    \"fechaCliente\": \"2026-05-06T20:09:12.327Z\",\n    \"dispositivo\": {\n      \"deviceId\": \"bruno-auth-crypto-device\",\n      \"deviceInfo\": \"Bruno QA AuthCrypto\",\n      \"sistemaOperativo\": \"Web\",\n      \"versionSistemaOperativo\": \"Bruno\",\n      \"versionApp\": \"qa-auth-crypto\",\n      \"modeloDispositivo\": \"Bruno Desktop\"\n    }\n  }\n}'"
+      },
+      "response": []
+    }
+  ]
+}

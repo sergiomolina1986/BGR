@@ -1,0 +1,16 @@
+{
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "Bearer {{authCryptoLog2inAccessToken}}",
+    "BGR-DEVICE-FINGERPRINT": "fp-auth-crypto-bruno",
+    "BGR-SESSION-ID": "b5cd7c71-ffa6-473d-8de8-ce3f521e1f96",
+    "BGR-ID-PETICION": "f031fa20-42e5-4861-8895-95cc9f4e928e",
+    "BGR-CODIGO-APLICACION": "eQpskDJyfPamhYae5XXOa6CWLirtILAOiBCCQaznNWGpb79gU9Am29XglcMIhqDxNguDkJ5oQCOnnPoz+yoZMfXFihyhPco+KEdMNblJGpyce92zIijsp497tizyldZ1eELb6CMKBgaVpfCnVS80iKoK7478CcQ300jrmmY+gFC5xQQli2MVQukxJ69EhIcPLPXnzV4XAeAnUge/I50aTJA6u8QvggZmyUAeVxDxmSUt/NhrGWNuqMlutDmONpPcALbcfutlHQIvdfYJrX93JyybSnSgoHHC2p2GrOn6ffPOkxQl/8SdBRx9Gyne/KNienZ9pCPzPCOJNVLH1ssPPQ==",
+    "User-Agent": "PostmanRuntime/7.39.1",
+    "Cache-Control": "no-cache",
+    "Postman-Token": "15a88871-b420-4c8a-9e4a-141022ccbb60",
+    "Host": "d154xfyuwcyls.cloudfront.net",
+    "Accept-Encoding": "gzip, deflate, br",
+    "Connection": "keep-alive",
+    "Content-Length": "568"
+}

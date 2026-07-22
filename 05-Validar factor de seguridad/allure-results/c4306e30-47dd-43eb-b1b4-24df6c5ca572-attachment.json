@@ -1,0 +1,15 @@
+{
+    "Accept": "*/*",
+    "Content-Type": "application/xml",
+    "BGR-DEVICE-FINGERPRINT": "fp-auth-crypto-bruno",
+    "BGR-SESSION-ID": "f28bfd29-d734-4127-8b66-4bbaba225627",
+    "BGR-ID-PETICION": "e13f0791-a141-41cc-89ab-a3382ac7af3a",
+    "BGR-CODIGO-APLICACION": "D9psype+jWniMmdDDLKZxG6xgPKMXWkno7DsP/bi1MBUy31nbIpSn/+1Qnk3eVggrS5DkijW8VyuLQh6sGhuJ34WmoMmqYx2gutU7GHvDne5eaqlmUbMgxOP1p2GKQsSFioWC2Pf3OR1RFJVNC5hRCsqa8uBTlMJE04sDcvs4ggtx6TEgISW26qlXTzG0VyGrE8ZvqYkam2sydxHg7GwOiDkB387Kb3zE0UU2PC/DMBNqR5/sLHqPZVyffFz0qhVVcLQ5QIWQ21uF54G64AHQ1QVjMI4T78lyiI1q0RiOVEzDHchCox1axnigan8oVhZq6Uk4NpPhTYBlggrMSikGw==",
+    "User-Agent": "PostmanRuntime/7.39.1",
+    "Cache-Control": "no-cache",
+    "Postman-Token": "f3f9a740-6953-4f91-ba39-7c4c965fac3d",
+    "Host": "d154xfyuwcyls.cloudfront.net",
+    "Accept-Encoding": "gzip, deflate, br",
+    "Connection": "keep-alive",
+    "Content-Length": "431"
+}

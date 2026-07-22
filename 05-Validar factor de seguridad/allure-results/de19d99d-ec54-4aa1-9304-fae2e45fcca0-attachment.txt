@@ -1,0 +1,2 @@
+level: log, messages: OperacionId guardado:,
+level: log, messages: OperacionDetalleId guardado:,

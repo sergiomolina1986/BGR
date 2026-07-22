@@ -1,0 +1,142 @@
+const body = pm.response.json();
+
+const value =
+    body.data ||
+    body.valor ||
+    body.Value ||
+    body.Valor ||
+    {};
+
+// ==========================================
+// GUARDAR VARIABLES
+// ==========================================
+
+pm.environment.set(
+    'flujoValidarPinLastResponseBody',
+    JSON.stringify(body)
+);
+
+const operacionId =
+    value.operacionId ||
+    value.OperacionId ||
+    '';
+
+const operacionDetalleId =
+    value.operacionDetalleId ||
+    value.OperacionDetalleId ||
+    '';
+
+// ==========================================
+// VARIABLES GENERALES
+// ==========================================
+
+pm.environment.set(
+    'flujoRecuperacionOperacionId',
+    operacionId
+);
+
+pm.environment.set(
+    'flujoRecuperacionOperacionDetalleId',
+    operacionDetalleId
+);
+
+// ==========================================
+// VARIABLES SIGUIENTE ENDPOINT
+// ==========================================
+
+pm.environment.set(
+    'flujoGuardarDatosUsuarioOperacionId',
+    operacionId
+);
+
+pm.environment.set(
+    'flujoGuardarDatosUsuarioOperacionDetalleId',
+    operacionDetalleId
+);
+
+// ==========================================
+// NUEVAS VARIABLES PARA VALIDAR FACTOR
+// ==========================================
+
+pm.environment.set(
+    'flujoValidarFactorSeguridadOperacionId',
+    operacionId
+);
+
+pm.environment.set(
+    'flujoValidarFactorSeguridadOperacionDetalleId',
+    operacionDetalleId
+);
+
+// ==========================================
+// VARIABLES RESPUESTA GUARDAR DATOS USUARIO
+// ==========================================
+
+pm.environment.set(
+    'flujoGuardarDatosUsuarioRespuestaOperacionId',
+    operacionId
+);
+
+pm.environment.set(
+    'flujoGuardarDatosUsuarioRespuestaOperacionDetalleId',
+    operacionDetalleId
+);
+
+// ==========================================
+// LOGS
+// ==========================================
+
+console.log(
+    'OperacionId guardado:',
+    operacionId
+);
+
+console.log(
+    'OperacionDetalleId guardado:',
+    operacionDetalleId
+);
+
+// ==========================================
+// TESTS
+// ==========================================
+
+pm.test(
+    'validar-pin-tarjeta responde 200',
+    function () {
+
+        pm.expect(
+            pm.response.code
+        ).to.equal(200);
+    }
+);
+
+pm.test(
+    'respuesta es Resultado exitoso',
+    function () {
+
+        pm.expect(body)
+            .to.be.an('object');
+
+        pm.expect(body.esExitoso)
+            .to.equal(true);
+    }
+);
+
+pm.test(
+    'retorna operacionId y operacionDetalleId',
+    function () {
+
+        pm.expect(value)
+            .to.be.an('object');
+
+        pm.expect(
+            value.operacionId ??
+            value.OperacionId
+        ).to.be.a('string');
+
+        pm.expect(
+            value.operacionDetalleId ??
+            value.OperacionDetalleId
+        ).to.be.a('string');
+    }
+);

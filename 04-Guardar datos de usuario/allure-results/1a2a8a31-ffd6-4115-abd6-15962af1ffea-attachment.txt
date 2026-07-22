@@ -1,0 +1,1 @@
+{"esExitoso":false,"codigo":"CFG-TRC-VAL-08703","mensaje":"La petición ya fue procesada previamente para esta operación.","reintentoPermitido":false}

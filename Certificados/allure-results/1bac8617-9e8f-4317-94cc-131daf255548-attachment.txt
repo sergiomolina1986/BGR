@@ -1,0 +1,1 @@
+{"esExitoso":false,"codigo":"8888","mensaje":"Error de conexion con el Procesador de Mensajes MS","reintentoPermitido":false}

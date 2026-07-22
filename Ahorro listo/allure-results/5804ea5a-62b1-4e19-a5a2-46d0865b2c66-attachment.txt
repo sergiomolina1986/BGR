@@ -1,0 +1,4 @@
+{
+	"numeroCuenta": "{{numeroCuentaPruebaCifrada}}",
+	"nombreDestinatario": "{{generarCertificadoNombreDestinatarioCifrado}}"
+}

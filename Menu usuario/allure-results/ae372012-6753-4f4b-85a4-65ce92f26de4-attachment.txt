@@ -1,0 +1,17 @@
+{
+  "kid": "rsa-auth-default",
+  "usuario": "XKMwKpwVBnlc+KTEF/QJ9R5BLfcO4fB4hjTVep4sxe5Z+fL2wG48+RWRvXT907M+gvnHxWOrT7RVjmUeNqhvRvFRTc3HsXGzRVDcQXB/vW8k3x5yg9YgLosiyRiWpWTS3t1beQK2Fn3QVC/3zS5WPr8UkynnyTvP5oSwTzO+18eNcTHCsrbFQCt/ES4cq2h+c5wMkRnwnBdtrAAnx6HtzhIrrEmKRx8mNCXH0g48rAO5jBn0ziz0VimrSpqBu8vLthIgONf9PktDrNbEwul/I1G2DKNpxd1LRDu3VbhYKaYeiA3hs9s84l1svrkkTclnXL10LYu+rGmy7zNKMonuoA==",
+  "password": "zYrTCGSQfjOsuKNaFkOAr48fHxfdQMIs0OPgJBrafrr7utqVjMzEmp2A/1CoQCh4tzNX9DSWwNaYVod80boMWLHBLNq6rJVF35VwoBicpAClRRZliyvhP7DK3p9W+c1ciJyjsqYpH9YOZR/6Ou2ijP5Y/nXzC+odFrpKiEVLqYkyWRMLuPEa5pgecYSUs6uOmuB0uZbmuP/re4dgAnUimLNIQ/eehSWkjt7ciie9SBznFEHEyvhrn/WMyPR6ZkTGalc/QD49IoKyIfpSh700hCQgJwmccfXctoXVmWLagE/ALfEpNz+UMVM09g1di4QxyIDLRu/BcYGzaNwVYaXR+g==",
+  "wrappedAesKey": "JZYQ4z0KXoe5q32HdJfuBqsWd6aIewhfeVT2qHdGqts6wdFSiPsw0qR24rXnNrrWqfPDKqrdKk1O6I36b9SBAHcZi6CPnjd8ifnXt92WWw7aIRm98UD2hw7vqXU4zcw6Twl0VNKz0Jj8ho+boB5dzBPmSANJOJshHZoKQ71cYqLDj5ZzG2Q2p/8w4ERO96OxAaO2r7E5CU8kNW52qMgaZu7JuAAMT2/LLuaLhWVNI9CfadmpJCfPlBSoJUDz59X4yfkqhKQ0gzV4eq6ERWSh++ErA8dv6Po6ie9I4KaffY8ezq9qGAyh6tHDu+C4j6j7/ndrvjv9RGKBBivfqcF5yg==",
+  "auditoria": {
+    "fechaCliente": "2026-07-20T22:11:28.610Z",
+    "dispositivo": {
+      "deviceId": "f1e526a5-fea7-4ba3-bdb1-cd655641d82c",
+      "deviceInfo": "Postman Runner",
+      "sistemaOperativo": "Windows",
+      "versionSistemaOperativo": "11",
+      "versionApp": "qa-auth-crypto",
+      "modeloDispositivo": "Desktop"
+    }
+  }
+}
